@@ -3,674 +3,674 @@
   "features": [
     {
       "type": "Feature",
-      "properties": {
-        "name": "Washington Union Station",
-        "code": "WAS",
-        "flagId": "us-dc",
-        "status": "completed"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           -77.0058628,
           38.8983696
         ]
+      },
+      "properties": {
+        "code": "WAS",
+        "name": "Washington Union Station",
+        "flagId": "us-dc",
+        "status": "completed"
       }
     },
     {
       "type": "Feature",
-      "properties": {
-        "name": "New York Penn Station",
-        "code": "NYP",
-        "flagId": "us-ny",
-        "status": "completed"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           -73.9928111,
           40.7502382
         ]
+      },
+      "properties": {
+        "code": "NYP",
+        "name": "New York Penn Station",
+        "flagId": "us-ny",
+        "status": "completed"
       }
     },
     {
       "type": "Feature",
-      "properties": {
-        "name": "Albany-Rensselaer",
-        "code": "ALB",
-        "flagId": "us-ny",
-        "status": "completed"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           -73.7412926,
           42.6412525
         ]
+      },
+      "properties": {
+        "code": "ALB",
+        "name": "Albany-Rensselaer",
+        "flagId": "us-ny",
+        "status": "completed"
       }
     },
     {
       "type": "Feature",
-      "properties": {
-        "name": "Springfield Union Station",
-        "code": "SPG",
-        "flagId": "us-ma",
-        "status": "completed"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           -72.5932224,
           42.1062905
         ]
+      },
+      "properties": {
+        "code": "SPG",
+        "name": "Springfield Union Station",
+        "flagId": "us-ma",
+        "status": "completed"
       }
     },
     {
       "type": "Feature",
-      "properties": {
-        "name": "Back Bay Station",
-        "code": "BBY",
-        "flagId": "us-ma",
-        "status": "completed"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           -71.0753072,
           42.3474198
         ]
+      },
+      "properties": {
+        "code": "BBY",
+        "name": "Back Bay Station",
+        "flagId": "us-ma",
+        "status": "completed"
       }
     },
     {
       "type": "Feature",
-      "properties": {
-        "name": "South Station",
-        "code": "BOS",
-        "flagId": "us-ma",
-        "status": "completed"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           -71.0555329,
           42.3507463
         ]
+      },
+      "properties": {
+        "code": "BOS",
+        "name": "South Station",
+        "flagId": "us-ma",
+        "status": "completed"
       }
     },
     {
       "type": "Feature",
-      "properties": {
-        "name": "North Station",
-        "code": "BON",
-        "flagId": "us-ma",
-        "status": "completed"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           -71.0621014,
           42.3663038
         ]
+      },
+      "properties": {
+        "code": "BON",
+        "name": "North Station",
+        "flagId": "us-ma",
+        "status": "completed"
       }
     },
     {
       "type": "Feature",
-      "properties": {
-        "name": "Portland",
-        "code": "POR",
-        "flagId": "us-me",
-        "status": "completed"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           -70.2910991,
           43.6539343
         ]
+      },
+      "properties": {
+        "code": "POR",
+        "name": "Portland",
+        "flagId": "us-me",
+        "status": "completed"
       }
     },
     {
       "type": "Feature",
-      "properties": {
-        "name": "Brunswick",
-        "code": "BRK",
-        "flagId": "us-me",
-        "status": "completed"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           -69.9655363,
           43.9114183
         ]
+      },
+      "properties": {
+        "code": "BRK",
+        "name": "Brunswick",
+        "flagId": "us-me",
+        "status": "completed"
       }
     },
     {
       "type": "Feature",
-      "properties": {
-        "name": "Atlantic Terminal",
-        "code": "ATL",
-        "flagId": "us-ny",
-        "status": "completed"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           -73.977234,
           40.684226
         ]
+      },
+      "properties": {
+        "code": "ATL",
+        "name": "Atlantic Terminal",
+        "flagId": "us-ny",
+        "status": "completed"
       }
     },
     {
       "type": "Feature",
-      "properties": {
-        "name": "Jamaica",
-        "code": "JAM",
-        "flagId": "us-ny",
-        "status": "completed"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           -73.807778,
           40.699722
         ]
+      },
+      "properties": {
+        "code": "JAM",
+        "name": "Jamaica",
+        "flagId": "us-ny",
+        "status": "completed"
       }
     },
     {
       "type": "Feature",
-      "properties": {
-        "name": "Oceanside",
-        "code": "ODE",
-        "flagId": "us-ny",
-        "status": "completed"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           -73.654613,
           40.634986
         ]
+      },
+      "properties": {
+        "code": "ODE",
+        "name": "Oceanside",
+        "flagId": "us-ny",
+        "status": "completed"
       }
     },
     {
       "type": "Feature",
-      "properties": {
-        "name": "Hicksville",
-        "code": "HVL",
-        "flagId": "us-ny",
-        "status": "completed"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           -73.528686,
           40.767101
         ]
+      },
+      "properties": {
+        "code": "HVL",
+        "name": "Hicksville",
+        "flagId": "us-ny",
+        "status": "completed"
       }
     },
     {
       "type": "Feature",
-      "properties": {
-        "name": "Ronkonkoma",
-        "code": "RON",
-        "flagId": "us-ny",
-        "status": "completed"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           -73.1059,
           40.808088
         ]
+      },
+      "properties": {
+        "code": "RON",
+        "name": "Ronkonkoma",
+        "flagId": "us-ny",
+        "status": "completed"
       }
     },
     {
       "type": "Feature",
-      "properties": {
-        "name": "Port Jefferson",
-        "code": "PJN",
-        "flagId": "us-ny",
-        "status": "completed"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           -73.053692,
           40.934719
         ]
+      },
+      "properties": {
+        "code": "PJN",
+        "name": "Port Jefferson",
+        "flagId": "us-ny",
+        "status": "completed"
       }
     },
     {
       "type": "Feature",
-      "properties": {
-        "name": "Patchogue",
-        "code": "PGE",
-        "flagId": "us-ny",
-        "status": "completed"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           -73.015735,
           40.761841
         ]
+      },
+      "properties": {
+        "code": "PGE",
+        "name": "Patchogue",
+        "flagId": "us-ny",
+        "status": "completed"
       }
     },
     {
       "type": "Feature",
-      "properties": {
-        "name": "Woodside",
-        "code": "WDD",
-        "flagId": "us-ny",
-        "status": "completed"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           -73.903201,
           40.746072
         ]
+      },
+      "properties": {
+        "code": "WDD",
+        "name": "Woodside",
+        "flagId": "us-ny",
+        "status": "completed"
       }
     },
     {
       "type": "Feature",
-      "properties": {
-        "name": "Huntington",
-        "code": "HUN",
-        "flagId": "us-ny",
-        "status": "completed"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           -73.410639,
           40.852692
         ]
+      },
+      "properties": {
+        "code": "HUN",
+        "name": "Huntington",
+        "flagId": "us-ny",
+        "status": "completed"
       }
     },
     {
       "type": "Feature",
-      "properties": {
-        "name": "Hartford Union Station",
-        "code": "HFD",
-        "flagId": "us-ct",
-        "status": "completed"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           -72.681667,
           41.768889
         ]
+      },
+      "properties": {
+        "code": "HFD",
+        "name": "Hartford Union Station",
+        "flagId": "us-ct",
+        "status": "completed"
       }
     },
     {
       "type": "Feature",
-      "properties": {
-        "name": "Windsor Locks",
-        "code": "WNL",
-        "flagId": "us-ct",
-        "status": "completed"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           -72.62746,
           41.9328
         ]
+      },
+      "properties": {
+        "code": "WNL",
+        "name": "Windsor Locks",
+        "flagId": "us-ct",
+        "status": "completed"
       }
     },
     {
       "type": "Feature",
-      "properties": {
-        "name": "London St Pancras International",
-        "code": "STP",
-        "flagId": "gb",
-        "status": "completed"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           -0.1276185,
           51.5322106
         ]
+      },
+      "properties": {
+        "code": "STP",
+        "name": "London St Pancras International",
+        "flagId": "gb",
+        "status": "completed"
       }
     },
     {
       "type": "Feature",
-      "properties": {
-        "name": "Paris Gare du Nord",
-        "code": "XPG",
-        "flagId": "fr",
-        "status": "completed"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           2.3549733,
           48.8804003
         ]
+      },
+      "properties": {
+        "code": "XPG",
+        "name": "Paris Gare du Nord",
+        "flagId": "fr",
+        "status": "completed"
       }
     },
     {
       "type": "Feature",
-      "properties": {
-        "name": "Bruxelles-Midi / Brussel-Zuid",
-        "code": "ZYR",
-        "flagId": "be",
-        "status": "completed"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           4.3360541,
           50.8357755
         ]
+      },
+      "properties": {
+        "code": "ZYR",
+        "name": "Bruxelles-Midi / Brussel-Zuid",
+        "flagId": "be",
+        "status": "completed"
       }
     },
     {
       "type": "Feature",
-      "properties": {
-        "name": "Antwerpen-Centraal",
-        "code": "ANR",
-        "flagId": "be",
-        "status": "completed"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           4.421446,
           51.2172
         ]
+      },
+      "properties": {
+        "code": "ANR",
+        "name": "Antwerpen-Centraal",
+        "flagId": "be",
+        "status": "completed"
       }
     },
     {
       "type": "Feature",
-      "properties": {
-        "name": "Amsterdam Zuid",
-        "code": "ASDZ",
-        "flagId": "nl",
-        "status": "completed"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           4.8732158,
           52.3389524
         ]
+      },
+      "properties": {
+        "code": "ASDZ",
+        "name": "Amsterdam Zuid",
+        "flagId": "nl",
+        "status": "completed"
       }
     },
     {
       "type": "Feature",
-      "properties": {
-        "name": "Amsterdam Centraal",
-        "code": "ASD",
-        "flagId": "nl",
-        "status": "completed"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           4.9005805,
           52.378901
         ]
+      },
+      "properties": {
+        "code": "ASD",
+        "name": "Amsterdam Centraal",
+        "flagId": "nl",
+        "status": "completed"
       }
     },
     {
       "type": "Feature",
-      "properties": {
-        "name": "Copenhagen Airport (Kastrup)",
-        "code": "CPH",
-        "flagId": "dk",
-        "status": "completed"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           12.649389,
           55.629611
         ]
+      },
+      "properties": {
+        "code": "CPH",
+        "name": "Copenhagen Airport (Kastrup)",
+        "flagId": "dk",
+        "status": "completed"
       }
     },
     {
       "type": "Feature",
-      "properties": {
-        "name": "Malmö Triangeln",
-        "code": "TRI",
-        "flagId": "se",
-        "status": "completed"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           13.001039,
           55.593239
         ]
+      },
+      "properties": {
+        "code": "TRI",
+        "name": "Malmö Triangeln",
+        "flagId": "se",
+        "status": "completed"
       }
     },
     {
       "type": "Feature",
-      "properties": {
-        "name": "Secaucus Junction",
-        "code": "SEC",
-        "flagId": "us-nj",
-        "status": "completed"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           -74.075556,
           40.761389
         ]
+      },
+      "properties": {
+        "code": "SEC",
+        "name": "Secaucus Junction",
+        "flagId": "us-nj",
+        "status": "completed"
       }
     },
     {
       "type": "Feature",
-      "properties": {
-        "name": "Meadowlands Rail Station",
-        "code": "MDL",
-        "flagId": "us-nj",
-        "status": "completed"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           -74.071944,
           40.812778
         ]
+      },
+      "properties": {
+        "code": "MDL",
+        "name": "Meadowlands Rail Station",
+        "flagId": "us-nj",
+        "status": "completed"
       }
     },
     {
       "type": "Feature",
-      "properties": {
-        "name": "Woodbridge",
-        "code": "WDB",
-        "flagId": "us-nj",
-        "status": "completed"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           -74.277783,
           40.557094
         ]
+      },
+      "properties": {
+        "code": "WDB",
+        "name": "Woodbridge",
+        "flagId": "us-nj",
+        "status": "completed"
       }
     },
     {
       "type": "Feature",
-      "properties": {
-        "name": "Newark Penn Station",
-        "code": "NWK",
-        "flagId": "us-nj",
-        "status": "completed"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           -74.164167,
           40.734722
         ]
+      },
+      "properties": {
+        "code": "NWK",
+        "name": "Newark Penn Station",
+        "flagId": "us-nj",
+        "status": "completed"
       }
     },
     {
       "type": "Feature",
-      "properties": {
-        "name": "Newark Liberty International Airport",
-        "code": "EWR",
-        "flagId": "us-nj",
-        "status": "completed"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           -74.190556,
           40.704444
         ]
+      },
+      "properties": {
+        "code": "EWR",
+        "name": "Newark Liberty International Airport",
+        "flagId": "us-nj",
+        "status": "completed"
       }
     },
     {
       "type": "Feature",
-      "properties": {
-        "name": "Grand Central Terminal",
-        "code": "GCT",
-        "flagId": "us-ny",
-        "status": "completed"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           -73.977222,
           40.752778
         ]
+      },
+      "properties": {
+        "code": "GCT",
+        "name": "Grand Central Terminal",
+        "flagId": "us-ny",
+        "status": "completed"
       }
     },
     {
       "type": "Feature",
-      "properties": {
-        "name": "Harlem-125th Street",
-        "code": "HLM",
-        "flagId": "us-ny",
-        "status": "completed"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           -73.939,
           40.8052
         ]
+      },
+      "properties": {
+        "code": "HLM",
+        "name": "Harlem-125th Street",
+        "flagId": "us-ny",
+        "status": "completed"
       }
     },
     {
       "type": "Feature",
-      "properties": {
-        "name": "Port Chester",
-        "code": "PCT",
-        "flagId": "us-ny",
-        "status": "completed"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           -73.6647,
           41.00178
         ]
+      },
+      "properties": {
+        "code": "PCT",
+        "name": "Port Chester",
+        "flagId": "us-ny",
+        "status": "completed"
       }
     },
     {
       "type": "Feature",
-      "properties": {
-        "name": "Stamford Transportation Center",
-        "code": "STM",
-        "flagId": "us-ct",
-        "status": "completed"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           -73.541389,
           41.046944
         ]
+      },
+      "properties": {
+        "code": "STM",
+        "name": "Stamford Transportation Center",
+        "flagId": "us-ct",
+        "status": "completed"
       }
     },
     {
       "type": "Feature",
-      "properties": {
-        "name": "New Haven Union Station",
-        "code": "NHV",
-        "flagId": "us-ct",
-        "status": "completed"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           -72.926667,
           41.2975
         ]
+      },
+      "properties": {
+        "code": "NHV",
+        "name": "New Haven Union Station",
+        "flagId": "us-ct",
+        "status": "completed"
       }
     },
     {
       "type": "Feature",
-      "properties": {
-        "name": "Fairbanks Depot",
-        "code": "FAI",
-        "flagId": "us-ak",
-        "status": "future"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           -147.7409,
           64.8513
         ]
+      },
+      "properties": {
+        "code": "FAI",
+        "name": "Fairbanks Depot",
+        "flagId": "us-ak",
+        "status": "future"
       }
     },
     {
       "type": "Feature",
-      "properties": {
-        "name": "Denali Park",
-        "code": "DEN",
-        "flagId": "us-ak",
-        "status": "future"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           -148.9108,
           63.7336
         ]
+      },
+      "properties": {
+        "code": "DEN",
+        "name": "Denali Park",
+        "flagId": "us-ak",
+        "status": "future"
       }
     },
     {
       "type": "Feature",
-      "properties": {
-        "name": "Talkeetna",
-        "code": "TKA",
-        "flagId": "us-ak",
-        "status": "future"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           -150.1119,
           62.3236
         ]
+      },
+      "properties": {
+        "code": "TKA",
+        "name": "Talkeetna",
+        "flagId": "us-ak",
+        "status": "future"
       }
     },
     {
       "type": "Feature",
-      "properties": {
-        "name": "Anchorage Depot",
-        "code": "ANC",
-        "flagId": "us-ak",
-        "status": "future"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           -149.8861,
           61.2216
         ]
+      },
+      "properties": {
+        "code": "ANC",
+        "name": "Anchorage Depot",
+        "flagId": "us-ak",
+        "status": "future"
       }
     }
   ]

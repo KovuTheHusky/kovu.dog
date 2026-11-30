@@ -47,6 +47,32 @@ terminals:
     flagId: us-me
     coordinates: [-70.199214, 43.655361]
 
+  # New York City - NYC Ferry
+  - code: E90
+    name: East 90th Street
+    flagId: us-ny
+    coordinates: [-73.942100, 40.777333]
+  - code: E34
+    name: East 34th Street
+    flagId: us-ny
+    coordinates: [-73.970833, 40.743889]
+  - code: P11
+    name: Wall Street/Pier 11
+    flagId: us-ny
+    coordinates: [-74.006065, 40.703473]
+  - code: DMB
+    name: DUMBO/Fulton Ferry
+    flagId: us-ny
+    coordinates: [-73.995800, 40.703553]
+  - code: BB6
+    name: Atlantic Avenue/BBP Pier 6
+    flagId: us-ny
+    coordinates: [-74.002104, 40.692350]
+  - code: RHK
+    name: Red Hook/Atlantic Basin
+    flagId: us-ny
+    coordinates: [-74.011674, 40.682325]
+
 routes:
   - id: ferry-bridgeport-port-jefferson
     operator: Bridgeport & Port Jefferson Steamboat Co.
@@ -92,3 +118,23 @@ routes:
     source:
       type: osm_way
       way_id: 30770334
+
+  - id: ferry-nyc-soundview
+    operator: NYC Ferry
+    route: Soundview (East 90th St - Wall St/Pier 11)
+    from: E90
+    via: [E34]
+    to: P11
+    source:
+      type: osm_relation
+      relation_id: 20252289 # Rockaway-Soundview; sliced E90 -> E34 -> P11
+
+  - id: ferry-nyc-south-brooklyn
+    operator: NYC Ferry
+    route: South Brooklyn (Wall St/Pier 11 - Red Hook)
+    from: P11
+    via: [DMB, BB6]
+    to: RHK
+    source:
+      type: osm_relation
+      relation_ids: [20252288, 14396567] # South Brooklyn + East River Local (Pier 11-DUMBO hop)

@@ -196,7 +196,7 @@ routes:
     to: BOS
     source:
       type: osm_relation
-      relation_id: 9796352 # Acela (BOS -> WAS)
+      relation_id: 9796352
 
   - id: amtrak-empire-nyc-albany
     operator: Amtrak
@@ -205,7 +205,7 @@ routes:
     to: ALB
     source:
       type: osm_relation
-      relation_id: 10322902 # Empire Service 230 (ALB -> NYP)
+      relation_id: 10322902
 
   - id: amtrak-boston-springfield
     operator: Amtrak
@@ -214,18 +214,25 @@ routes:
     to: SPG
     source:
       type: osm_relation
-      relation_id: 10946019 # Lake Shore Limited 449 (BOS -> CHI)
-      clip_to_endpoints: true
-      clip_padding: 0.02 # Tight pad so the clip stops cleanly at Springfield
+      relation_id: 10946019
 
-  - id: amtrak-downeaster
+  - id: amtrak-downeaster-south
     operator: Amtrak Downeaster
-    route: Boston North - Brunswick
-    from: BON
+    route: Portland - Boston North
+    from: POR
+    to: BON
+    source:
+      type: osm_relation
+      relation_id: 10322756
+
+  - id: amtrak-downeaster-north
+    operator: Amtrak Downeaster
+    route: Portland - Brunswick
+    from: POR
     to: BRK
     source:
       type: osm_relation
-      relation_id: 10322756 # Downeaster route_master
+      relation_id: 10322756
 
   # US - LIRR (Commuter)
   - id: lirr-ronkonkoma
@@ -233,41 +240,33 @@ routes:
     route: New York Penn - Ronkonkoma
     tier: commuter
     from: NYP
+    via: [JAM, HVL]
     to: RON
     source:
-      type: overpass_query
-      # Penn->Ronkonkoma branch + Main Line east of Jamaica to fill the Third Track gap (avoids LIC stub)
-      query: |
-        [out:json][timeout:60];
-        relation(8325874)->.branch;
-        relation(3898476)->.mainline;
-        (
-          way(r.branch);
-          way(r.mainline)(40.69,-73.82,40.82,-73.10);
-        );
-        out geom;
-      clip_bbox: [-74.00, 40.69, -73.105, 40.83]
+      type: osm_relation
+      relation_ids: [8325874, 3898476] # Branch + Main Line patch (sliced NYP -> RON)
 
   - id: lirr-port-jefferson
     operator: Long Island Rail Road
     route: New York Penn - Port Jefferson
     tier: commuter
     from: NYP
+    via: [HVL]
     to: PJN
     source:
       type: osm_relation
-      relation_id: 1255264 # Port Jefferson Branch
+      relation_ids: [8325874, 3898476, 1255264]
 
   - id: lirr-montauk-patchogue
     operator: Long Island Rail Road
     route: New York Penn - Patchogue
     tier: commuter
     from: NYP
+    via: [JAM]
     to: PGE
     source:
       type: osm_relation
-      relation_ids: [4509484, 4501572] # Babylon (NYP-Babylon) + Montauk (Jamaica-Montauk)
-      clip_bbox: [-74.00, 40.63, -73.015, 40.78]
+      relation_ids: [4509484, 4501572]
 
   - id: lirr-long-beach-oceanside
     operator: Long Island Rail Road
@@ -277,8 +276,7 @@ routes:
     to: ODE
     source:
       type: osm_relation
-      relation_id: 8712202 # Long Beach Branch (NYP -> Long Beach)
-      clip_bbox: [-74.00, 40.6345, -73.64, 40.76]
+      relation_id: 8712202
 
   - id: lirr-atlantic
     operator: Long Island Rail Road
@@ -288,8 +286,7 @@ routes:
     to: JAM
     source:
       type: osm_relation
-      relation_id: 21156462 # Far Rockaway Branch (Atlantic Terminal -> Jamaica -> Far Rockaway)
-      clip_bbox: [-73.985, 40.665, -73.807, 40.710]
+      relation_id: 21156462
 
   # Europe - Scandinavia
   - id: oresundstag-cph-triangeln
@@ -299,16 +296,8 @@ routes:
     from: CPH
     to: TRI
     source:
-      type: overpass_query
-      # Match train relations crossing the Øresund Bridge, then split bbox to stop at Triangeln (excludes Malmö C)
-      query: |
-        [out:json][timeout:60];
-        relation["route"="train"](55.56,12.75,55.61,12.90)->.bridge;
-        (
-          way(r.bridge)(55.55,12.648,55.635,12.95);
-          way(r.bridge)(55.55,12.94,55.5945,13.01);
-        );
-        out geom;
+      type: osm_relation
+      relation_id: 3345660
 
   # US - NJ Transit (Commuter)
   - id: njt-njcl-woodbridge
@@ -319,8 +308,7 @@ routes:
     to: WDB
     source:
       type: osm_relation
-      relation_id: 207401 # North Jersey Coast Line
-      clip_bbox: [-74.30, 40.555, -73.98, 40.78]
+      relation_id: 207401
 
   - id: njt-meadowlands
     operator: NJ Transit
@@ -330,7 +318,7 @@ routes:
     to: MDL
     source:
       type: overpass_query
-      # Finds the Meadowlands shuttle relation by stadium terminus bbox (resilient to sponsorship renames)
+      single_track: false # Preserves the full stadium balloon loop
       query: |
         [out:json][timeout:60];
         relation["route"="train"](40.805,-74.080,40.818,-74.065);
@@ -346,20 +334,8 @@ routes:
     from: GCT
     to: NHV
     source:
-      type: overpass_query
-      # 11021730 starts at Woodlawn Junction (Bronx border);
-      # stitch in New Haven passenger train ways through Manhattan and the Bronx into Grand Central
-      query: |
-        [out:json][timeout:60];
-        relation(11021730);
-        (._; rel(r);)->.nh_infra;
-        relation["route"="train"]["name"~"New Haven",i](40.75,-73.985,40.81,-73.93)->.nh_gct;
-        (
-          way(r.nh_infra);
-          way(r.nh_gct)(40.748,-73.99,40.92,-73.80);
-        );
-        out geom;
-      clip_bbox: [-74.00, 40.74, -72.925, 41.305]
+      type: osm_relation
+      relation_id: 1260624
 
   # US - CTrail (Commuter)
   - id: ctrail-hartford-line
@@ -370,8 +346,7 @@ routes:
     to: WNL
     source:
       type: osm_relation
-      relation_id: 9704911 # Hartford Line (NHV -> SPG)
-      clip_bbox: [-72.95, 41.293, -72.60, 41.934]
+      relation_id: 9704911
 
   # Europe
   - id: eurostar-london-brussels
@@ -381,7 +356,7 @@ routes:
     to: ZYR
     source:
       type: osm_relation
-      relation_id: 5951792 # Eurostar London - Brussels
+      relation_id: 5951792
 
   - id: eurostar-amsterdam-brussels
     operator: Eurostar
@@ -390,9 +365,7 @@ routes:
     to: ZYR
     source:
       type: osm_relation
-      relation_id: 5189990 # Eurostar Paris - Brussels - Amsterdam
-      clip_to_endpoints: true
-      clip_padding: 0.02
+      relation_id: 5189990
 
   - id: ouigo-brussels-paris
     operator: OUIGO
@@ -401,7 +374,7 @@ routes:
     to: XPG
     source:
       type: osm_relation
-      relation_id: 19302065 # OUIGO Train Classique (Paris-Nord - Mons - Brussels)
+      relation_id: 19302065
 
   - id: ns-brussels-amsterdam-zuid
     operator: NS International / EuroCity Direct
@@ -410,9 +383,7 @@ routes:
     to: ASDZ
     source:
       type: osm_relation
-      relation_id: 18413470 # EuroCity Direct 9500
-      clip_to_endpoints: true
-      clip_padding: 0.02
+      relation_id: 18413470
 
   # Future
   - id: alaska-denali-star
@@ -423,4 +394,4 @@ routes:
     status: future
     source:
       type: osm_relation
-      relation_id: 6824342 # Denali Star (full mainline)
+      relation_id: 6824342
