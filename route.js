@@ -5,8 +5,11 @@ import { execSync } from "child_process";
 import osmtogeojson from "osmtogeojson";
 
 const OVERPASS_MIRRORS = [
+  "https://overpass.private.coffee/api/interpreter",
   "https://overpass.openstreetmap.fr/api/interpreter",
+  "https://maps.vk.com/osm/tools/overpass/api/interpreter",
   "https://overpass-api.de/api/interpreter",
+  "https://overpass.osm.jp/api/interpreter",
 ];
 
 const PIPELINE_VERSION = 3;
@@ -87,10 +90,16 @@ export async function fetchOverpass(
         body: "data=" + encodeURIComponent(query),
         signal: AbortSignal.timeout(30000),
       });
-      if (res.ok) return await res.json();
-      console.warn(
-        `   ⚠️ ${new URL(url).host} returned ${res.status}, trying next mirror...`,
-      );
+      if (res.ok) {
+        const data = await res.json();
+        if (data.remark && (!data.elements || data.elements.length === 0)) {
+          console.warn(
+            `   ⚠️ ${new URL(url).host} returned remark: ${data.remark}`,
+          );
+        } else {
+          return data;
+        }
+      }
     } catch (err) {
       console.warn(`   ⚠️ ${new URL(url).host} failed: ${err.message}`);
     }
