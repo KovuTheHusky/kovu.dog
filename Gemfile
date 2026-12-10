@@ -25,3 +25,5 @@ gem "logger"
 gem "nokogiri", "~> 1.16"
 gem "webrick", "~> 1.9"
 gem "mini_magick"
+
+gem "bigdecimal", "~> 4.1"
