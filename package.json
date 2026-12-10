@@ -17,7 +17,7 @@
     "chartjs-plugin-annotation": "^3.1.0",
     "circle-flags": "^2.8.3",
     "clipboard": "^2.0.11",
-    "glob": "^15.0.2",
+    "glob": "^15.0.3",
     "imagesloaded": "^5.0.0",
     "jquery": "^4.1.0",
     "mapbox-gl": "^3.36.1",
@@ -29,7 +29,7 @@
   "devDependencies": {
     "@shopify/prettier-plugin-liquid": "^1.11.8",
     "axios": "^1.22.0",
-    "js-yaml": "^5.5.1",
+    "js-yaml": "^5.6.0",
     "prettier": "^3.10.2",
     "searoute-ts": "^2.3.1",
     "sharp": "^0.35.6",
