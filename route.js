@@ -14,7 +14,10 @@ const OVERPASS_MIRRORS = [
 
 const PIPELINE_VERSION = 3;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-const escapeSingle = (str) => String(str ?? "").replace(/'/g, "\\'");
+const escapeSingle = (str) =>
+  String(str ?? "")
+    .replace(/\\/g, "\\\\")
+    .replace(/'/g, "\\'");
 const roundCoord = ([lon, lat]) => [
   Math.round(lon * 1e5) / 1e5,
   Math.round(lat * 1e5) / 1e5,
