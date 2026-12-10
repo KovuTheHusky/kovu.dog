@@ -1,14 +1,17 @@
 import fs from "fs";
 import * as yaml from "js-yaml";
-import { seaRoute } from "searoute-ts";
-import { DEFAULT_MARNET } from "searoute-ts/marnet-20km";
+import { loadWpiPorts, matchWpiPort } from "./wpi.js";
+
+const FORCE_REFRESH = process.argv.includes("--refresh");
+const DIRECT_ONLY = process.argv.includes("--direct");
+const WARN_SHIFT_KM = 3;
+const MAX_SHIFT_KM = 15;
 
 const roundCoords = ([lon, lat]) => [
   Math.round(lon * 1e5) / 1e5,
   Math.round(lat * 1e5) / 1e5,
 ];
 
-// Keep consecutive points continuous across the antimeridian for Mapbox
 function unwrapAntimeridian(coords) {
   if (coords.length === 0) return coords;
   const out = [coords[0].slice()];
@@ -22,41 +25,103 @@ function unwrapAntimeridian(coords) {
   return out;
 }
 
-function routeHop(startCoords, endCoords, label) {
+async function loadSeaRouter() {
+  if (DIRECT_ONLY) return null;
   try {
-    const routed = seaRoute(startCoords, endCoords, {
-      network: DEFAULT_MARNET,
-    });
-    const coords = routed.geometry.coordinates.map(roundCoords);
+    const [{ seaRoute }, { DEFAULT_MARNET }] = await Promise.all([
+      import("searoute-ts"),
+      import("searoute-ts/marnet-20km"),
+    ]);
+    return (startCoords, endCoords, label) => {
+      try {
+        const routed = seaRoute(startCoords, endCoords, {
+          network: DEFAULT_MARNET,
+        });
+        const coords = routed.geometry.coordinates.map(roundCoords);
 
-    // Anchor both ends directly to your port pins so lines never stop offshore
-    const start = roundCoords(startCoords);
-    const end = roundCoords(endCoords);
-    if (coords[0][0] !== start[0] || coords[0][1] !== start[1])
-      coords.unshift(start);
-    const last = coords[coords.length - 1];
-    if (last[0] !== end[0] || last[1] !== end[1]) coords.push(end);
+        const start = roundCoords(startCoords);
+        const end = roundCoords(endCoords);
+        if (coords[0][0] !== start[0] || coords[0][1] !== start[1])
+          coords.unshift(start);
+        const last = coords[coords.length - 1];
+        if (last[0] !== end[0] || last[1] !== end[1]) coords.push(end);
 
-    return {
-      coords,
-      lengthNm: Math.round(routed.properties.length),
+        return { coords, lengthNm: Math.round(routed.properties.length) };
+      } catch (err) {
+        console.warn(`   ⚠️ Direct fallback for ${label} (${err.message})`);
+        return {
+          coords: [roundCoords(startCoords), roundCoords(endCoords)],
+          lengthNm: null,
+        };
+      }
     };
-  } catch (err) {
-    // Expected on short hops (< ~20 km) where both ports snap to the same MARNET vertex
-    console.warn(`   ⚠️ Direct fallback for ${label} (${err.message})`);
-    return {
-      coords: [roundCoords(startCoords), roundCoords(endCoords)],
-      lengthNm: null,
-    };
+  } catch {
+    return null;
   }
 }
 
-function routeLeg(start, end) {
-  // Optional: add `waypoints: [[lon, lat], ...]` on a destination stop in cruises.yml
-  // to steer narrow fjords (e.g., Skagway or Hubbard Glacier) if needed
-  const points = [start.coordinates, ...(end.waypoints || []), end.coordinates];
+function resolvePortCatalog(portEntries, wpiPorts) {
+  const portByCode = new Map();
 
-  let combinedCoords = [];
+  for (const entry of portEntries) {
+    const country = (entry.country || "").toUpperCase();
+    const state = (entry.state || "").toLowerCase();
+    const flagId =
+      entry.flagId ||
+      (country === "US" && state ? `us-${state}` : country.toLowerCase());
+
+    let coordinates = entry.coordinates;
+
+    if (!coordinates) {
+      const { match } = matchWpiPort(entry, wpiPorts, { maxShiftKm: Infinity });
+      if (!match) {
+        throw new Error(
+          `Port "${entry.code}" (${entry.name}) has no coordinates and no WPI match — add coordinates manually in _data/cruises.yml`,
+        );
+      }
+      coordinates = match.coords;
+      console.log(
+        `   🧭 Auto-filled ${entry.code} (${entry.name}) from WPI ${match.name} (${match.locode || "no locode"}): ${JSON.stringify(coordinates)}`,
+      );
+    } else if (!entry.skip_wpi_check) {
+      const { match, shiftKm } = matchWpiPort(entry, wpiPorts, {
+        maxShiftKm: MAX_SHIFT_KM,
+      });
+      if (match && shiftKm !== null && shiftKm > WARN_SHIFT_KM) {
+        console.warn(
+          `   ⚠️ ${entry.code} (${entry.name}) is ${shiftKm.toFixed(1)} km from WPI ${match.name} (${JSON.stringify(match.coords)})`,
+        );
+      }
+    }
+
+    portByCode.set(entry.code, {
+      code: entry.code,
+      name: entry.name,
+      state: entry.state || "",
+      country: entry.country || "",
+      flagId,
+      coordinates,
+    });
+  }
+
+  return portByCode;
+}
+
+function routeLeg(startPort, endPort, waypoints, routeHop) {
+  const points = [
+    startPort.coordinates,
+    ...(waypoints || []),
+    endPort.coordinates,
+  ];
+
+  if (!routeHop) {
+    return {
+      coords: unwrapAntimeridian(points.map(roundCoords)),
+      lengthNm: null,
+    };
+  }
+
+  const combinedCoords = [];
   let totalNm = 0;
   let hasDistance = true;
 
@@ -64,12 +129,10 @@ function routeLeg(start, end) {
     const hop = routeHop(
       points[i],
       points[i + 1],
-      `${start.port} → ${end.port}`,
+      `${startPort.name} → ${endPort.name}`,
     );
     if (hop.lengthNm === null) hasDistance = false;
     else totalNm += hop.lengthNm;
-
-    // Avoid duplicating the shared waypoint coordinate between hops
     combinedCoords.push(...(i === 0 ? hop.coords : hop.coords.slice(1)));
   }
 
@@ -79,57 +142,69 @@ function routeLeg(start, end) {
   };
 }
 
-function build() {
-  const cruises =
-    yaml.load(fs.readFileSync("_data/cruises.yml", "utf-8")) || [];
+async function build() {
+  const config = yaml.load(fs.readFileSync("_data/cruises.yml", "utf-8")) || {};
+  const portEntries = config.ports || [];
+  const cruises = config.cruises || [];
+
+  const wpiPorts = await loadWpiPorts({ forceRefresh: FORCE_REFRESH });
+  const portByCode = resolvePortCatalog(portEntries, wpiPorts);
+  const routeHop = await loadSeaRouter();
+
   const features = [];
   let portCount = 0;
   let legCount = 0;
 
   for (const cruise of cruises) {
     if (!cruise.route || cruise.route.length === 0) continue;
-    console.log(`🚢 Routing ${cruise.vessel} (${cruise.departure_date})...`);
+    console.log(`🚢 Processing ${cruise.vessel} (${cruise.departure_date})...`);
+
+    const resolvedStops = cruise.route.map((stop) => {
+      const port = portByCode.get(stop.port);
+      if (!port)
+        throw new Error(`Unknown port code "${stop.port}" on ${cruise.vessel}`);
+      return { ...stop, portData: port };
+    });
 
     // 1. Port points
-    for (const stop of cruise.route) {
-      const country = (stop.country || "").toUpperCase();
-      const state = (stop.state || "").toLowerCase();
-      const flagId =
-        country === "US" && state ? `us-${state}` : country.toLowerCase();
-
+    for (const stop of resolvedStops) {
+      const p = stop.portData;
       features.push({
         type: "Feature",
-        geometry: { type: "Point", coordinates: stop.coordinates },
+        geometry: { type: "Point", coordinates: p.coordinates },
         properties: {
-          port: stop.port,
-          state: stop.state || "",
-          country: stop.country || "",
+          code: p.code,
+          port: p.name,
+          state: p.state,
+          country: p.country,
           date: stop.date,
           vessel: cruise.vessel,
-          flagId,
+          flagId: p.flagId,
         },
       });
       portCount++;
     }
 
-    // 2. Sea-routed voyage legs
-    for (let i = 0; i < cruise.route.length - 1; i++) {
-      const start = cruise.route[i];
-      const end = cruise.route[i + 1];
-      const { coords, lengthNm } = routeLeg(start, end);
+    // 2. Voyage legs
+    for (let i = 0; i < resolvedStops.length - 1; i++) {
+      const start = resolvedStops[i];
+      const end = resolvedStops[i + 1];
+      const { coords, lengthNm } = routeLeg(
+        start.portData,
+        end.portData,
+        end.waypoints,
+        routeHop,
+      );
 
       features.push({
         type: "Feature",
-        geometry: {
-          type: "LineString",
-          coordinates: coords,
-        },
+        geometry: { type: "LineString", coordinates: coords },
         properties: {
           vessel: cruise.vessel,
           operator: cruise.operator,
           date: end.date,
-          origin_port: start.port,
-          destination_port: end.port,
+          origin_port: start.portData.name,
+          destination_port: end.portData.name,
           length_nm: lengthNm,
         },
       });
@@ -142,7 +217,7 @@ function build() {
     JSON.stringify({ type: "FeatureCollection", features }, null, 2),
   );
   console.log(
-    `✅ Wrote ${portCount} port visits and ${legCount} sea-routed legs to cruises.geojson.`,
+    `✅ Wrote ${portCount} port visits and ${legCount} legs (${routeHop ? "sea-routed" : "direct"}) to cruises.geojson.`,
   );
 }
 

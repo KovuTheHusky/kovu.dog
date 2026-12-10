@@ -1,107 +1,143 @@
-- vessel: "Norwegian Jade"
-  operator: "Norwegian Cruise Line"
-  departure_date: "2027-05-17"
-  return_date: "2027-05-24"
-  route:
-    - port: "Port of Whittier"
-      state: "AK"
-      country: "US"
-      date: "2027-05-17"
-      coordinates: [-148.701389, 60.776111]
-    - port: "Hubbard Glacier"
-      state: "AK"
-      country: "US"
-      date: "2027-05-18"
-      coordinates: [-139.370833, 60.313889]
-    - port: "Icy Strait Point"
-      state: "AK"
-      country: "US"
-      date: "2027-05-19"
-      coordinates: [-135.4632, 58.12933]
-    - port: "Juneau"
-      state: "AK"
-      country: "US"
-      date: "2027-05-20"
-      coordinates: [-134.416111, 58.3]
-    - port: "Skagway"
-      state: "AK"
-      country: "US"
-      date: "2027-05-21"
-      coordinates: [-135.313889, 59.458333]
-    - port: "Ketchikan"
-      state: "AK"
-      country: "US"
-      date: "2027-05-22"
-      coordinates: [-131.648, 55.342]
-    - port: "Inside Passage"
-      state: "AK"
-      country: "US"
-      date: "2027-05-23"
-      coordinates: [-131.440431, 54.800686]
-    - port: "Port of Vancouver"
-      state: "BC"
-      country: "CA"
-      date: "2027-05-24"
-      coordinates: [-123.120833, 49.276944]
-- vessel: "Norwegian Aqua"
-  operator: "Norwegian Cruise Line"
-  departure_date: "2026-11-15"
-  return_date: "2026-11-22"
-  route:
-    - port: "Port Miami"
-      state: "FL"
-      country: "US"
-      date: "2026-11-15"
-      coordinates: [-80.171111, 25.774167]
-    - port: "Puerto Plata"
-      country: "DO"
-      date: "2026-11-17"
-      coordinates: [-70.683333, 19.8]
-    - port: "Saint Thomas"
-      country: "VI"
-      date: "2026-11-18"
-      coordinates: [-64.916667, 18.333333]
-    - port: "Tortola"
-      country: "VG"
-      date: "2026-11-19"
-      coordinates: [-64.618056, 18.423333]
-    - port: "Great Stirrup Cay"
-      country: "BS"
-      date: "2026-11-21"
-      coordinates: [-77.9, 25.833333]
-    - port: "Port Miami"
-      state: "FL"
-      country: "US"
-      date: "2026-11-22"
-      coordinates: [-80.171111, 25.774167]
-- vessel: "Norwegian Prima"
-  operator: "Norwegian Cruise Line"
-  departure_date: "2026-04-26"
-  return_date: "2026-05-03"
-  route:
-    - port: "Port Canaveral"
-      state: "FL"
-      country: "US"
-      date: "2026-04-26"
-      coordinates: [-80.61, 28.41]
-    - port: "Great Stirrup Cay"
-      country: "BS"
-      date: "2026-04-27"
-      coordinates: [-77.9, 25.833333]
-    - port: "Montego Bay"
-      country: "JM"
-      date: "2026-04-29"
-      coordinates: [-77.916667, 18.466667]
-    - port: "George Town"
-      country: "KY"
-      date: "2026-04-30"
-      coordinates: [-81.381667, 19.296389]
-    - port: "Cozumel"
-      country: "MX"
-      date: "2026-05-01"
-      coordinates: [-86.92, 20.42]
-    - port: "Port Canaveral"
-      state: "FL"
-      country: "US"
-      date: "2026-05-03"
-      coordinates: [-80.61, 28.41]
+ports:
+  # Alaska & Pacific Northwest
+  - code: WHT
+    name: Port of Whittier
+    state: AK
+    country: US
+    coordinates: [-148.701389, 60.776111]
+  - code: HBG
+    name: Hubbard Glacier
+    state: AK
+    country: US
+    coordinates: [-139.370833, 60.313889]
+  - code: ISP
+    name: Icy Strait Point
+    state: AK
+    country: US
+    coordinates: [-135.4632, 58.12933]
+  - code: JNU
+    name: Juneau
+    state: AK
+    country: US
+    coordinates: [-134.416111, 58.3]
+  - code: SGY
+    name: Skagway
+    state: AK
+    country: US
+    coordinates: [-135.313889, 59.458333]
+  - code: KTN
+    name: Ketchikan
+    state: AK
+    country: US
+    coordinates: [-131.648, 55.342]
+  - code: INP
+    name: Inside Passage
+    state: AK
+    country: US
+    coordinates: [-131.440431, 54.800686]
+  - code: VAN
+    name: Port of Vancouver
+    state: BC
+    country: CA
+    coordinates: [-123.120833, 49.276944]
+
+  # Florida & Caribbean
+  - code: MIA
+    name: Port Miami
+    state: FL
+    country: US
+    coordinates: [-80.171111, 25.774167]
+  - code: PCV
+    name: Port Canaveral
+    state: FL
+    country: US
+    coordinates: [-80.61, 28.41]
+  - code: GSC
+    name: Great Stirrup Cay
+    country: BS
+    coordinates: [-77.9, 25.833333]
+  - code: POP
+    name: Puerto Plata
+    country: DO
+    coordinates: [-70.683333, 19.8]
+  - code: STT
+    name: Saint Thomas
+    country: VI
+    locode: VISTT
+    coordinates: [-64.916667, 18.333333]
+  - code: TOR
+    name: Tortola
+    country: VG
+    locode: VGRAD
+    coordinates: [-64.618056, 18.423333]
+  - code: MBJ
+    name: Montego Bay
+    country: JM
+    coordinates: [-77.916667, 18.466667]
+  - code: GCM
+    name: George Town
+    country: KY
+    coordinates: [-81.381667, 19.296389]
+  - code: CZM
+    name: Cozumel
+    country: MX
+    coordinates: [-86.954, 20.5086]
+
+cruises:
+  - vessel: "Norwegian Jade"
+    operator: "Norwegian Cruise Line"
+    departure_date: "2027-05-17"
+    return_date: "2027-05-24"
+    route:
+      - port: WHT
+        date: "2027-05-17"
+      - port: HBG
+        date: "2027-05-18"
+      - port: ISP
+        date: "2027-05-19"
+      - port: JNU
+        date: "2027-05-20"
+      - port: SGY
+        date: "2027-05-21"
+      - port: KTN
+        date: "2027-05-22"
+      - port: INP
+        date: "2027-05-23"
+      - port: VAN
+        date: "2027-05-24"
+
+  - vessel: "Norwegian Aqua"
+    operator: "Norwegian Cruise Line"
+    departure_date: "2026-11-15"
+    return_date: "2026-11-22"
+    route:
+      - port: MIA
+        date: "2026-11-15"
+      - port: POP
+        date: "2026-11-17"
+      - port: STT
+        date: "2026-11-18"
+      - port: TOR
+        date: "2026-11-19"
+      - port: GSC
+        date: "2026-11-21"
+      - port: MIA
+        date: "2026-11-22"
+
+  - vessel: "Norwegian Prima"
+    operator: "Norwegian Cruise Line"
+    departure_date: "2026-04-26"
+    return_date: "2026-05-03"
+    route:
+      - port: PCV
+        date: "2026-04-26"
+      - port: GSC
+        date: "2026-04-27"
+      - port: MBJ
+        date: "2026-04-29"
+      - port: GCM
+        date: "2026-04-30"
+      - port: CZM
+        date: "2026-05-01"
+      - port: PCV
+        date: "2026-05-03"
