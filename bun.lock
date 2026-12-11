@@ -19,7 +19,7 @@
         "glob": "^15.0.3",
         "imagesloaded": "^5.0.0",
         "jquery": "^4.1.0",
-        "mapbox-gl": "^3.36.1",
+        "mapbox-gl": "^3.37.0",
         "masonry-layout": "^4.2.2",
         "pokemon-medals": "github:KovuTheHusky/pokemon-medals#main",
         "qr-code-styling": "^1.9.2",
@@ -334,7 +334,7 @@
 
     "line-column": ["line-column@1.0.2", "", { "dependencies": { "isarray": "^1.0.0", "isobject": "^2.0.0" } }, "sha512-Ktrjk5noGYlHsVnYWh62FLVs4hTb8A3e+vucNZMgPeAOITdshMSgv4cCZQeRDjm7+goqmo6+liZwTXo+U3sVww=="],
 
-    "mapbox-gl": ["mapbox-gl@3.36.1", "", {}, "sha512-u63tzNky/o/jGaWEVQaq4EcZbHZ2kNwLngRvoPcxygqWibwq2s2D8BiauAg4BIc9kWoo4mdSyuNbYZ1KBuQrHw=="],
+    "mapbox-gl": ["mapbox-gl@3.37.0", "", {}, "sha512-+OC3aGCImqryLYWetWKZSWKwzXg67C597+WySrq+yIDga4rixHa/M2yGfAvHLSEqRtCL4/sm12QTqTlrUnpSOw=="],
 
     "masonry-layout": ["masonry-layout@4.2.2", "", { "dependencies": { "get-size": "^2.0.2", "outlayer": "^2.1.0" } }, "sha512-iGtAlrpHNyxaR19CvKC3npnEcAwszXoyJiI8ARV2ePi7fmYhIud25MHK8Zx4P0LCC4d3TNO9+rFa1KoK1OEOaA=="],
 

@@ -20,7 +20,7 @@
     "glob": "^15.0.3",
     "imagesloaded": "^5.0.0",
     "jquery": "^4.1.0",
-    "mapbox-gl": "^3.36.1",
+    "mapbox-gl": "^3.37.0",
     "masonry-layout": "^4.2.2",
     "pokemon-medals": "github:KovuTheHusky/pokemon-medals#main",
     "qr-code-styling": "^1.9.2",
