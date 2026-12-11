@@ -106,6 +106,20 @@ cruises:
       - port: VAN
         date: "2027-05-24"
 
+  - vessel: "Norwegian Getaway"
+    operator: "Norwegian Cruise Line"
+    departure_date: "2027-01-29"
+    return_date: "2027-02-03"
+    route:
+      - port: PCV
+        date: "2027-01-29"
+      - port: CZM
+        date: "2027-01-31"
+      - port: GSC
+        date: "2027-02-02"
+      - port: PCV
+        date: "2027-02-03"
+
   - vessel: "Norwegian Aqua"
     operator: "Norwegian Cruise Line"
     departure_date: "2026-11-15"

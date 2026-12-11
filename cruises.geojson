@@ -506,6 +506,282 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -80.61,
+          28.41
+        ]
+      },
+      "properties": {
+        "code": "PCV",
+        "port": "Port Canaveral",
+        "state": "FL",
+        "country": "US",
+        "date": "2027-01-29",
+        "vessel": "Norwegian Getaway",
+        "flagId": "us-fl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.954,
+          20.5086
+        ]
+      },
+      "properties": {
+        "code": "CZM",
+        "port": "Cozumel",
+        "state": "",
+        "country": "MX",
+        "date": "2027-01-31",
+        "vessel": "Norwegian Getaway",
+        "flagId": "mx"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.9,
+          25.833333
+        ]
+      },
+      "properties": {
+        "code": "GSC",
+        "port": "Great Stirrup Cay",
+        "state": "",
+        "country": "BS",
+        "date": "2027-02-02",
+        "vessel": "Norwegian Getaway",
+        "flagId": "bs"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.61,
+          28.41
+        ]
+      },
+      "properties": {
+        "code": "PCV",
+        "port": "Port Canaveral",
+        "state": "FL",
+        "country": "US",
+        "date": "2027-02-03",
+        "vessel": "Norwegian Getaway",
+        "flagId": "us-fl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -80.61,
+            28.41
+          ],
+          [
+            -80.435,
+            28.425
+          ],
+          [
+            -80.099,
+            27.582
+          ],
+          [
+            -79.89,
+            26.793
+          ],
+          [
+            -79.939,
+            25.981
+          ],
+          [
+            -79.956,
+            25.792
+          ],
+          [
+            -79.815,
+            25.79
+          ],
+          [
+            -80.029,
+            25.115
+          ],
+          [
+            -80.797,
+            24.513
+          ],
+          [
+            -81.825,
+            24.219
+          ],
+          [
+            -82.066,
+            24.077
+          ],
+          [
+            -82.478,
+            23.834
+          ],
+          [
+            -85.695,
+            21.942
+          ],
+          [
+            -85.8755,
+            21.836
+          ],
+          [
+            -86.05619,
+            21.76544
+          ],
+          [
+            -86.954,
+            20.5086
+          ]
+        ]
+      },
+      "properties": {
+        "vessel": "Norwegian Getaway",
+        "operator": "Norwegian Cruise Line",
+        "date": "2027-01-31",
+        "origin_port": "Port Canaveral",
+        "destination_port": "Cozumel",
+        "length_nm": 603
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -86.954,
+            20.5086
+          ],
+          [
+            -86.05619,
+            21.76544
+          ],
+          [
+            -85.8755,
+            21.836
+          ],
+          [
+            -85.695,
+            21.942
+          ],
+          [
+            -82.478,
+            23.834
+          ],
+          [
+            -82.066,
+            24.077
+          ],
+          [
+            -81.825,
+            24.219
+          ],
+          [
+            -80.797,
+            24.513
+          ],
+          [
+            -80.029,
+            25.115
+          ],
+          [
+            -78.255,
+            25.567
+          ],
+          [
+            -78.145,
+            25.595
+          ],
+          [
+            -77.9,
+            25.83333
+          ]
+        ]
+      },
+      "properties": {
+        "vessel": "Norwegian Getaway",
+        "operator": "Norwegian Cruise Line",
+        "date": "2027-02-02",
+        "origin_port": "Cozumel",
+        "destination_port": "Great Stirrup Cay",
+        "length_nm": 497
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -77.9,
+            25.83333
+          ],
+          [
+            -78.145,
+            25.595
+          ],
+          [
+            -78.255,
+            25.567
+          ],
+          [
+            -79.214,
+            26.341
+          ],
+          [
+            -79.458,
+            26.34
+          ],
+          [
+            -79.8,
+            26.4
+          ],
+          [
+            -79.89,
+            26.793
+          ],
+          [
+            -80.099,
+            27.582
+          ],
+          [
+            -80.435,
+            28.425
+          ],
+          [
+            -80.61,
+            28.41
+          ]
+        ]
+      },
+      "properties": {
+        "vessel": "Norwegian Getaway",
+        "operator": "Norwegian Cruise Line",
+        "date": "2027-02-03",
+        "origin_port": "Great Stirrup Cay",
+        "destination_port": "Port Canaveral",
+        "length_nm": 234
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -80.171111,
           25.774167
         ]
