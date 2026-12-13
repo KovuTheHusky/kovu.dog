@@ -16,9 +16,12 @@ permalink: /travel
     vertical-align: bottom !important;
   }
 </style>
-<link href="/node_modules/mapbox-gl/dist/mapbox-gl.css" rel="stylesheet" />
+<link
+  href="{{ 'mapbox-gl/dist/mapbox-gl.css' | node_module_url }}"
+  rel="stylesheet"
+/>
 <script
-  src="/node_modules/mapbox-gl/dist/mapbox-gl.js"
+  src="{{ 'mapbox-gl/dist/mapbox-gl.js' | node_module_url }}"
   data-cfasync="false"
 ></script>
 <div

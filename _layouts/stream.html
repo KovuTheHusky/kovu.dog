@@ -3,16 +3,15 @@
   <head>
     <meta charset="utf-8" />
     <link rel="stylesheet" href="/assets/main.css" />
-    <script src="/node_modules/jquery/dist/jquery.min.js"></script>
+    <script src="{{ 'jquery/dist/jquery.min.js' | node_module_url }}"></script>
     <script
-      src="/node_modules/@popperjs/core/dist/umd/popper.min.js"
+      src="{{ 'bootstrap/dist/js/bootstrap.bundle.min.js' | node_module_url }}"
       defer
     ></script>
     <script
-      src="/node_modules/bootstrap/dist/js/bootstrap.min.js"
+      src="{{ '@twemoji/api/dist/twemoji.min.js' | node_module_url }}"
       defer
     ></script>
-    <script src="/node_modules/twemoji/dist/twemoji.min.js" defer></script>
     <script>
       $(document).ready(function () {
         document.body = twemoji.parse(document.body, {

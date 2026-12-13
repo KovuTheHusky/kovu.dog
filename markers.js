@@ -1,6 +1,5 @@
 // generate-sprite.js
 import Spritesmith from "spritesmith";
-import { glob } from "glob";
 import fs from "fs/promises";
 import path from "path";
 import { promisify } from "util";
@@ -11,7 +10,9 @@ const outputFile = "sprite";
 async function buildSprite() {
   try {
     // 1. Find all .png files in the markers directory
-    const files = await glob(`${inputDir}/*.png`);
+    const files = (await fs.readdir(inputDir))
+      .filter((f) => f.endsWith(".png"))
+      .map((f) => path.join(inputDir, f));
     if (files.length === 0) {
       console.log(
         `No images found in '${inputDir}', skipping sprite generation.`,

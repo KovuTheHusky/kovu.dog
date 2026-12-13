@@ -37,38 +37,37 @@
     <link rel="stylesheet" href="/assets/main.css" />
     <link
       rel="stylesheet"
-      href="/node_modules/@fancyapps/fancybox/dist/jquery.fancybox.min.css"
+      href="{{ '@fancyapps/fancybox/dist/jquery.fancybox.min.css' | node_module_url }}"
     />
     <link
       rel="stylesheet"
       href="/node_modules/@fortawesome/fontawesome-free/css/all.min.css"
     />
     {% feed_meta %}
-    <script src="/node_modules/jquery/dist/jquery.min.js"></script>
+    <script src="{{ 'jquery/dist/jquery.min.js' | node_module_url }}"></script>
     <script
-      src="/node_modules/@popperjs/core/dist/umd/popper.min.js"
+      src="{{ 'bootstrap/dist/js/bootstrap.bundle.min.js' | node_module_url }}"
+      defer
+    ></script>
+    <script src="{{ 'clipboard/dist/clipboard.min.js' | node_module_url }}"></script>
+    <script
+      src="{{ '@fancyapps/fancybox/dist/jquery.fancybox.min.js' | node_module_url }}"
       defer
     ></script>
     <script
-      src="/node_modules/bootstrap/dist/js/bootstrap.min.js"
-      defer
-    ></script>
-    <script src="/node_modules/clipboard/dist/clipboard.min.js"></script>
-    <script
-      src="/node_modules/@fancyapps/fancybox/dist/jquery.fancybox.min.js"
+      src="{{ 'masonry-layout/dist/masonry.pkgd.min.js' | node_module_url }}"
       defer
     ></script>
     <script
-      src="/node_modules/masonry-layout/dist/masonry.pkgd.min.js"
+      src="{{ '@twemoji/api/dist/twemoji.min.js' | node_module_url }}"
       defer
     ></script>
-    <script src="/node_modules/@twemoji/api/dist/twemoji.min.js" defer></script>
-    <script src="/node_modules/imagesloaded/imagesloaded.pkgd.min.js"></script>
+    <script src="{{ 'imagesloaded/imagesloaded.pkgd.min.js' | node_module_url }}"></script>
     {% if page.url != '/qr' %}
     <script>
       var exports = {};
     </script>
-    <script src="/node_modules/balloons-js/dist/index.js"></script>
+    <script src="{{ 'balloons-js/dist/index.js' | node_module_url }}"></script>
     {% endif %} {% if page.url != '/pokemon-go' %}
     <script>
       $(document).ready(function () {

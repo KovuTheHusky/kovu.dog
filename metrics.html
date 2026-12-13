@@ -15,8 +15,8 @@ permalink: /metrics
   <h5>YouTube</h5>
   <canvas id="youtube" height="150"></canvas>
 </div>
-<script src="/node_modules/chart.js/dist/chart.umd.js"></script>
-<script src="/node_modules/chartjs-plugin-annotation/dist/chartjs-plugin-annotation.min.js"></script>
+<script src="{{ 'chart.js/dist/chart.umd.js' | node_module_url }}"></script>
+<script src="{{ 'chartjs-plugin-annotation/dist/chartjs-plugin-annotation.min.js' | node_module_url }}"></script>
 <script>
   var options = {
     animation: {

@@ -1,10 +1,10 @@
 import fs from "fs";
 import path from "path";
+import { Readable } from "stream";
+import { pipeline } from "stream/promises";
 import { fileURLToPath } from "url";
-import axios from "axios";
 import unzipper from "unzipper";
 import Spritesmith from "spritesmith";
-import { glob } from "glob";
 import sharp from "sharp";
 
 const __filename = fileURLToPath(import.meta.url);
@@ -30,23 +30,22 @@ async function downloadRepo() {
     return;
   }
   console.log("⬇️  Downloading PokeAPI...");
-  const writer = fs.createWriteStream("repo.zip");
-  const response = await axios({
-    url: REPO_URL,
-    method: "GET",
-    responseType: "stream",
-  });
-  response.data.pipe(writer);
-  return new Promise((resolve, reject) => {
-    writer.on("finish", resolve);
-    writer.on("error", reject);
-  });
+  const response = await fetch(REPO_URL);
+  if (!response.ok) {
+    throw new Error(`Failed to download PokeAPI: ${response.status}`);
+  }
+  await pipeline(
+    Readable.fromWeb(response.body),
+    fs.createWriteStream("repo.zip"),
+  );
 }
 
 async function getReleasedIds() {
   console.log("📡 Fetching Pokemon GO release list...");
   try {
-    const { data } = await axios.get(GO_LIST_URL);
+    const response = await fetch(GO_LIST_URL);
+    if (!response.ok) return null;
+    const data = await response.json();
     const ids = Object.keys(data).map((id) => parseInt(id));
     return new Set(ids);
   } catch (e) {
@@ -89,7 +88,10 @@ async function normalizeImages() {
     fs.rmSync(TEMP_PROCESSED, { recursive: true, force: true });
   fs.mkdirSync(TEMP_PROCESSED, { recursive: true });
 
-  const files = glob.sync(`${TEMP_RAW}/*.png`);
+  const files = fs
+    .readdirSync(TEMP_RAW)
+    .filter((f) => f.endsWith(".png"))
+    .map((f) => path.join(TEMP_RAW, f));
 
   for (const file of files) {
     const name = path.basename(file);
@@ -113,7 +115,10 @@ async function normalizeImages() {
 
 async function generateSheet() {
   console.log(`🎨 Generating Sprite Sheet...`);
-  const sprites = glob.sync(`${TEMP_PROCESSED}/*.png`);
+  const sprites = fs
+    .readdirSync(TEMP_PROCESSED)
+    .filter((f) => f.endsWith(".png"))
+    .map((f) => path.join(TEMP_PROCESSED, f));
 
   return new Promise((resolve, reject) => {
     Spritesmith.run({ src: sprites, padding: 1 }, function (err, result) {
@@ -143,12 +148,13 @@ async function updateJson(foundIds, releasedGoIds) {
 
   let nameMap = {};
   try {
-    const { data } = await axios.get(
-      "https://pokeapi.co/api/v2/pokemon?limit=2000",
-    );
-    data.results.forEach(
-      (p) => (nameMap[p.url.split("/").filter(Boolean).pop()] = p.name),
-    );
+    const response = await fetch("https://pokeapi.co/api/v2/pokemon?limit=2000");
+    if (response.ok) {
+      const data = await response.json();
+      data.results.forEach(
+        (p) => (nameMap[p.url.split("/").filter(Boolean).pop()] = p.name),
+      );
+    }
   } catch (e) {}
 
   let existingData = [];
