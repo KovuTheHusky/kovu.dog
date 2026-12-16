@@ -260,6 +260,38 @@
     {
       "type": "Feature",
       "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.899192,
+          52.380846
+        ]
+      },
+      "properties": {
+        "code": "ASD",
+        "name": "Amsterdam Centraal Ferry Terminal",
+        "flagId": "nl",
+        "status": "completed"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.891213,
+          52.40101
+        ]
+      },
+      "properties": {
+        "code": "NDSM",
+        "name": "NDSM Ferry Terminal",
+        "flagId": "nl",
+        "status": "completed"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
         "type": "LineString",
         "coordinates": [
           [
@@ -1304,6 +1336,68 @@
         "id": "ferry-nyc-south-brooklyn",
         "operator": "NYC Ferry",
         "route": "South Brooklyn (Wall St/Pier 11 - Red Hook)",
+        "status": "completed"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            4.89919,
+            52.38085
+          ],
+          [
+            4.8996,
+            52.38118
+          ],
+          [
+            4.89973,
+            52.38135
+          ],
+          [
+            4.89975,
+            52.38161
+          ],
+          [
+            4.8997,
+            52.38182
+          ],
+          [
+            4.89031,
+            52.39741
+          ],
+          [
+            4.8899,
+            52.39809
+          ],
+          [
+            4.88955,
+            52.39892
+          ],
+          [
+            4.8895,
+            52.39933
+          ],
+          [
+            4.88967,
+            52.39963
+          ],
+          [
+            4.89101,
+            52.40084
+          ],
+          [
+            4.89121,
+            52.40101
+          ]
+        ]
+      },
+      "properties": {
+        "id": "ferry-amsterdam-ndsm",
+        "operator": "GVB",
+        "route": "F4 (Amsterdam Centraal - NDSM)",
         "status": "completed"
       }
     }

@@ -73,6 +73,16 @@ terminals:
     flagId: us-ny
     coordinates: [-74.011674, 40.682325]
 
+  # Amsterdam - GVB
+  - code: ASD
+    name: Amsterdam Centraal Ferry Terminal
+    flagId: nl
+    coordinates: [4.899192, 52.380846]
+  - code: NDSM
+    name: NDSM Ferry Terminal
+    flagId: nl
+    coordinates: [4.891213, 52.401010]
+
 routes:
   - id: ferry-bridgeport-port-jefferson
     operator: Bridgeport & Port Jefferson Steamboat Co.
@@ -138,3 +148,12 @@ routes:
     source:
       type: osm_relation
       relation_ids: [20252288, 14396567] # South Brooklyn + East River Local (Pier 11-DUMBO hop)
+
+  - id: ferry-amsterdam-ndsm
+    operator: GVB
+    route: F4 (Amsterdam Centraal - NDSM)
+    from: ASD
+    to: NDSM
+    source:
+      type: osm_way
+      way_id: 38196067
