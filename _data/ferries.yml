@@ -83,6 +83,16 @@ terminals:
     flagId: nl
     coordinates: [4.891213, 52.401010]
 
+  # Venice Lagoon - ACTV
+  - code: PSB
+    name: Punta Sabbioni Ferry Terminal
+    flagId: it
+    coordinates: [12.424658, 45.447629]
+  - code: VSM
+    name: Venice (San Marco / Riva degli Schiavoni)
+    flagId: it
+    coordinates: [12.344953, 45.433370]
+
 routes:
   - id: ferry-bridgeport-port-jefferson
     operator: Bridgeport & Port Jefferson Steamboat Co.
@@ -157,3 +167,12 @@ routes:
     source:
       type: osm_way
       way_id: 38196067
+
+  - id: ferry-venice-punta-sabbioni
+    operator: ACTV
+    route: Punta Sabbioni - Venice (San Marco / Riva degli Schiavoni)
+    from: PSB
+    to: VSM
+    source:
+      type: osm_way
+      way_id: 198934510

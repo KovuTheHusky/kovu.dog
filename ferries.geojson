@@ -292,6 +292,38 @@
     {
       "type": "Feature",
       "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.424658,
+          45.447629
+        ]
+      },
+      "properties": {
+        "code": "PSB",
+        "name": "Punta Sabbioni Ferry Terminal",
+        "flagId": "it",
+        "status": "completed"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.344953,
+          45.43337
+        ]
+      },
+      "properties": {
+        "code": "VSM",
+        "name": "Venice (San Marco / Riva degli Schiavoni)",
+        "flagId": "it",
+        "status": "completed"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
         "type": "LineString",
         "coordinates": [
           [
@@ -1398,6 +1430,120 @@
         "id": "ferry-amsterdam-ndsm",
         "operator": "GVB",
         "route": "F4 (Amsterdam Centraal - NDSM)",
+        "status": "completed"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.42466,
+            45.44763
+          ],
+          [
+            12.42257,
+            45.44822
+          ],
+          [
+            12.41574,
+            45.44101
+          ],
+          [
+            12.41089,
+            45.43585
+          ],
+          [
+            12.41011,
+            45.43536
+          ],
+          [
+            12.40915,
+            45.43493
+          ],
+          [
+            12.40801,
+            45.43468
+          ],
+          [
+            12.40663,
+            45.43454
+          ],
+          [
+            12.40614,
+            45.43457
+          ],
+          [
+            12.40094,
+            45.43497
+          ],
+          [
+            12.39428,
+            45.43634
+          ],
+          [
+            12.39172,
+            45.43687
+          ],
+          [
+            12.38826,
+            45.43684
+          ],
+          [
+            12.38677,
+            45.43652
+          ],
+          [
+            12.38055,
+            45.43235
+          ],
+          [
+            12.37375,
+            45.42626
+          ],
+          [
+            12.36836,
+            45.42182
+          ],
+          [
+            12.3645,
+            45.42182
+          ],
+          [
+            12.36023,
+            45.42373
+          ],
+          [
+            12.3573,
+            45.42644
+          ],
+          [
+            12.35542,
+            45.42811
+          ],
+          [
+            12.35262,
+            45.4297
+          ],
+          [
+            12.3483,
+            45.43184
+          ],
+          [
+            12.34612,
+            45.43241
+          ],
+          [
+            12.34495,
+            45.43337
+          ]
+        ]
+      },
+      "properties": {
+        "id": "ferry-venice-punta-sabbioni",
+        "operator": "ACTV",
+        "route": "Punta Sabbioni - Venice (San Marco / Riva degli Schiavoni)",
         "status": "completed"
       }
     }
