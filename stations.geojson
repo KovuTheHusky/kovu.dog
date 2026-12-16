@@ -630,38 +630,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -148.9108,
-          63.7336
-        ]
-      },
-      "properties": {
-        "code": "DEN",
-        "name": "Denali Park",
-        "flagId": "us-ak",
-        "status": "future"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -150.1119,
-          62.3236
-        ]
-      },
-      "properties": {
-        "code": "TKA",
-        "name": "Talkeetna",
-        "flagId": "us-ak",
-        "status": "future"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -149.8861,
           61.2216
         ]
@@ -669,6 +637,38 @@
       "properties": {
         "code": "ANC",
         "name": "Anchorage Depot",
+        "flagId": "us-ak",
+        "status": "future"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -149.9802,
+          61.1745
+        ]
+      },
+      "properties": {
+        "code": "ANCA",
+        "name": "Anchorage Airport Depot",
+        "flagId": "us-ak",
+        "status": "future"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -148.6972,
+          60.7768
+        ]
+      },
+      "properties": {
+        "code": "WHT",
+        "name": "Whittier Depot",
         "flagId": "us-ak",
         "status": "future"
       }

@@ -171,21 +171,21 @@ stations:
     flagId: us-ak
     status: future
     coordinates: [-147.7409, 64.8513]
-  - code: DEN
-    name: Denali Park
-    flagId: us-ak
-    status: future
-    coordinates: [-148.9108, 63.7336]
-  - code: TKA
-    name: Talkeetna
-    flagId: us-ak
-    status: future
-    coordinates: [-150.1119, 62.3236]
   - code: ANC
     name: Anchorage Depot
     flagId: us-ak
     status: future
     coordinates: [-149.8861, 61.2216]
+  - code: ANCA
+    name: Anchorage Airport Depot
+    flagId: us-ak
+    status: future
+    coordinates: [-149.9802, 61.1745]
+  - code: WHT
+    name: Whittier Depot
+    flagId: us-ak
+    status: future
+    coordinates: [-148.6972, 60.7768]
 
 routes:
   # US - Amtrak
@@ -395,3 +395,12 @@ routes:
     source:
       type: osm_relation
       relation_id: 6824342
+  - id: alaska-glacier-discovery
+    operator: Alaska Railroad
+    route: Anchorage Airport - Whittier
+    from: ANCA
+    to: WHT
+    status: future
+    source:
+      type: osm_relation
+      relation_ids: [6836180, 6824341]
