@@ -50,7 +50,7 @@
     label: "Archived"
   description: >-
     An experimental creative mode world used for versions 1.8β-1.1. Only substantial build is by
-    <img src="/images/minecraft/NightWolf1298.webp" alt="NightWolf1298" class="rounded" style="image-rendering: pixelated;">
+    <img src="/assets/images/minecraft/NightWolf1298.webp" alt="NightWolf1298" class="rounded" style="image-rendering: pixelated;">
     NightWolf1298.
   buttons:
     - label: "Download"
@@ -65,11 +65,11 @@
     label: "Archived"
   description: >-
     An interim world used for versions 1.8β-1.1. Only builds are by
-    <img src="/images/minecraft/KovuTheHusky.webp" alt="KovuTheHusky" class="rounded" style="image-rendering: pixelated;">
+    <img src="/assets/images/minecraft/KovuTheHusky.webp" alt="KovuTheHusky" class="rounded" style="image-rendering: pixelated;">
     KovuTheHusky,
-    <img src="/images/minecraft/NightWolf1298.webp" alt="NightWolf1298" class="rounded" style="image-rendering: pixelated;">
+    <img src="/assets/images/minecraft/NightWolf1298.webp" alt="NightWolf1298" class="rounded" style="image-rendering: pixelated;">
     NightWolf1298, and
-    <img src="/images/minecraft/Cujo27.webp" alt="Cujo27" class="rounded" style="image-rendering: pixelated;">
+    <img src="/assets/images/minecraft/Cujo27.webp" alt="Cujo27" class="rounded" style="image-rendering: pixelated;">
     Cujo27.
   buttons:
     - label: "Download"

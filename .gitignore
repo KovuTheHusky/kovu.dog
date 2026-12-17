@@ -4,6 +4,6 @@ _site
 .jekyll-cache
 .jekyll-metadata
 .sass-cache
-images/markers
+assets/images/markers
 node_modules
 vendor

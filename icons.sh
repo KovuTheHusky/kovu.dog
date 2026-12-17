@@ -1,6 +1,6 @@
 #!/bin/sh
 
-ICON="images/avatar.webp"
+ICON="assets/images/avatar.webp"
 
 WIDTH=$(identify -ping -format "%w" $ICON)
 HEIGHT=$(identify -ping -format "%h" $ICON)

@@ -17,4 +17,4 @@ I'm particularly excited about the pre-con party at Arcadia on Thursday and the 
 
 Thank you to all our volunteers, staff, sponsors, and most importantly, you, the attendees. Together, we'll make Furcationland 2024: Fireside Tails a roaring success! Welcome, one and all, to the warmth of our furry community. May your weekend be filled with laughter, connection, and unforgettable tales by the fire.
 
-<img src="/images/signature.svg" alt="Signature" style="filter: invert(1); height: 2.5rem; margin-left: 0 !important;">
+<img src="/assets/images/signature.svg" alt="Signature" style="filter: invert(1); height: 2.5rem; margin-left: 0 !important;">

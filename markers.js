@@ -4,7 +4,7 @@ import fs from "fs/promises";
 import path from "path";
 import { promisify } from "util";
 
-const inputDir = "images/markers";
+const inputDir = "assets/images/markers";
 const outputFile = "sprite";
 
 async function buildSprite() {

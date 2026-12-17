@@ -12,7 +12,7 @@ There's something uniquely fascinating about this fandom. It allows us to explor
 The friends I've made and the deeper connections I've forged this past year have helped me dig out of the hole I had found myself in. Even when it doesn’t feel like it, it’s going to be okay.
 
 <div class="col-md-4 col-6 float-start text-center ps-1 pe-1 ms-1 me-1">
-  <img src="/images/letter-from-the-chairperson-for-furcationland-2025-2.webp" alt="letter-from-the-chairperson-for-furcationland-2025-1" class="w-100 rounded">
+  <img src="/assets/images/letter-from-the-chairperson-for-furcationland-2025-2.webp" alt="letter-from-the-chairperson-for-furcationland-2025-1" class="w-100 rounded">
 </div>
 
 Despite the challenges of the past year, my excitement for this year’s convention remains incredibly high. This year's theme, Fuzzytown Fair, has inspired us to expand beyond the hotel and embrace Portland as our very own town fair or carnival.
@@ -23,4 +23,4 @@ Beyond just enjoying the planned activities, let's all take this opportunity to 
 
 As always, I cannot thank our volunteers, staff, sponsors, and all our attendees enough. Together, we'll make Furcationland 2025 an event to remember! Welcome, one and all, to the Fuzzytown Fair!
 
-<img src="/images/signature.svg" alt="Signature" style="filter: invert(1); height: 2.5rem; margin-left: 0 !important;">
+<img src="/assets/images/signature.svg" alt="Signature" style="filter: invert(1); height: 2.5rem; margin-left: 0 !important;">

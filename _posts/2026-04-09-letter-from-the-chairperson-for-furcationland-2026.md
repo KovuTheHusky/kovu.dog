@@ -14,7 +14,7 @@ The New England furry community is truly special. I felt that magic before I eve
 Putting together an event like this as an unpaid volunteer is a massive undertaking. There are moments when the sheer amount of blood, sweat, and tears can feel overwhelming. I’ve certainly gotten emotional, and I’ve watched my staff—my family—push themselves to the limit because of how much they love what they do. In the hardest moments, it’s easy to ask, “Is it really worth it? Will anyone notice the effort?” But the second we are on the ground making this convention happen for all of you, the answer becomes incredibly clear.
 
 <div class="col-md-4 col-6 float-start text-center ps-1 pe-1 ms-1 me-1">
-  <img src="/images/letter-from-the-chairperson-for-furcationland-2026-2.webp" alt="letter-from-the-chairperson-for-furcationland-2026-2" class="w-100 rounded">
+  <img src="/assets/images/letter-from-the-chairperson-for-furcationland-2026-2.webp" alt="letter-from-the-chairperson-for-furcationland-2026-2" class="w-100 rounded">
 </div>
 
 I hope it shows just how much heart our team has poured into making this the most fun event possible! We’re keeping our pawdigits crossed for good weather this weekend. We can’t wait to see all you animals playing games, relaxing in the beer garden, listening to live music, sampling treats from the food trucks, and checking out our expanded car show. Furthermore, I'm delighted to announce that we are returning to Monument Square, where the Fursuit Parade will proceed directly this year, weather permitting. (Déjà vu!)
@@ -25,4 +25,4 @@ I hope this letter conveys just how invaluable our staff and volunteers are. If 
 
 Without further ado, I’d like to welcome everyone to Furcationland 2026: Harbor Howl!
 
-<img src="/images/signature.svg" alt="Signature" style="filter: invert(1); height: 2.5rem; margin-left: 0 !important;">
+<img src="/assets/images/signature.svg" alt="Signature" style="filter: invert(1); height: 2.5rem; margin-left: 0 !important;">

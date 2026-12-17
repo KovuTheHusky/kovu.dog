@@ -152,10 +152,10 @@ permalink: /projects
       <div class="card">
         {% if project.preview_video %}
         <video class="card-img-top" autoplay loop muted playsinline>
-          <source src="{{ project.preview_video }}" type="video/mp4" />
+          <source src="{{ project.preview_video | replace_first: '/assets/videos/', '/videos/' | replace_first: '/videos/', '/assets/videos/' }}" type="video/mp4" />
         </video>
         {% elsif project.preview_image %}
-        <img src="{{ project.preview_image }}" class="card-img-top" alt="" />
+        <img src="{{ project.preview_image | replace_first: '/assets/images/', '/images/' | replace_first: '/images/', '/assets/images/' }}" class="card-img-top" alt="" />
         {% endif %}
         <div class="card-body">
           <h5 class="card-title d-flex justify-content-between">
@@ -169,7 +169,7 @@ permalink: /projects
             {% if project.icon %}
             <img
               class="float-right"
-              src="{{ project.icon }}"
+              src="{{ project.icon | replace_first: '/assets/images/', '/images/' | replace_first: '/images/', '/assets/images/' }}"
               alt="{{ project.name }}"
               style="width: 24px; height: 24px; vertical-align: top"
             />

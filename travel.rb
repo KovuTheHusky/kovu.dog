@@ -10,7 +10,7 @@ require 'fileutils'
 FOURSQUARE_SECRET = ENV['FOURSQUARE_SECRET']
 API_VERSION = '20200303'.freeze
 BASE_MARKER_PATH = 'marker.png'.freeze
-OUTPUT_DIR = 'images/markers'.freeze
+OUTPUT_DIR = 'assets/images/markers'.freeze
 
 # --- HELPER METHODS ---
 

@@ -15,4 +15,4 @@ To my fellow directors, department heads, staff, and volunteers: you are the hea
 
 As we come together, let's celebrate our unique community and all that it represents. Let's have some fun and make unforgettable memories together!
 
-<img src="/images/signature.svg" alt="Signature" style="filter: invert(1); height: 2.5rem; margin-left: 0 !important;">
+<img src="/assets/images/signature.svg" alt="Signature" style="filter: invert(1); height: 2.5rem; margin-left: 0 !important;">
