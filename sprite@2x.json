@@ -1,1223 +1,1223 @@
 {
-  "travel-travelagency": {
+  "arts_entertainment-aquarium": {
     "x": 0,
     "y": 0,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "travel-trainstation": {
+  "arts_entertainment-arcade": {
     "x": 64,
     "y": 0,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "travel-touristinformation": {
+  "arts_entertainment-artgallery": {
     "x": 0,
     "y": 64,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "travel-taxi": {
+  "arts_entertainment-billiards": {
     "x": 64,
     "y": 64,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "travel-subway": {
+  "arts_entertainment-bowling": {
     "x": 128,
     "y": 0,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "travel-restarea": {
+  "arts_entertainment-casino": {
     "x": 128,
     "y": 64,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "travel-resort": {
+  "arts_entertainment-comedyclub": {
     "x": 0,
     "y": 128,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "travel-movingtarget": {
+  "arts_entertainment-default": {
     "x": 64,
     "y": 128,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "travel-lightrail": {
+  "arts_entertainment-historicsite": {
     "x": 128,
     "y": 128,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "travel-hotel_roofdeck": {
+  "arts_entertainment-movietheater": {
     "x": 192,
     "y": 0,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "travel-hotel_bar": {
+  "arts_entertainment-museum": {
     "x": 192,
     "y": 64,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "travel-hotel": {
+  "arts_entertainment-museum_art": {
     "x": 192,
     "y": 128,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "travel-hostel": {
+  "arts_entertainment-museum_history": {
     "x": 0,
     "y": 192,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "travel-highway": {
+  "arts_entertainment-museum_planetarium": {
     "x": 64,
     "y": 192,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "travel-ferry_pier": {
+  "arts_entertainment-museum_science": {
     "x": 128,
     "y": 192,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "travel-embassy": {
+  "arts_entertainment-musicvenue": {
     "x": 192,
     "y": 192,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "travel-default": {
+  "arts_entertainment-musicvenue_jazzclub": {
     "x": 256,
     "y": 0,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "travel-busstation": {
+  "arts_entertainment-musicvenue_pianobar": {
     "x": 256,
     "y": 64,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "travel-boat": {
+  "arts_entertainment-musicvenue_rockclub": {
     "x": 256,
     "y": 128,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "travel-bedandbreakfast": {
+  "arts_entertainment-performingarts": {
     "x": 256,
     "y": 192,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "travel-airport_tram": {
+  "arts_entertainment-performingarts_dancestudio": {
     "x": 0,
     "y": 256,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "travel-airport_gate": {
+  "arts_entertainment-performingarts_operahouse": {
     "x": 64,
     "y": 256,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "travel-airport": {
+  "arts_entertainment-performingarts_theater": {
     "x": 128,
     "y": 256,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-videogames": {
+  "arts_entertainment-racetrack": {
     "x": 192,
     "y": 256,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-video": {
+  "arts_entertainment-stadium": {
     "x": 256,
     "y": 256,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-toys": {
+  "arts_entertainment-stadium_baseball": {
     "x": 320,
     "y": 0,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-tobacco": {
+  "arts_entertainment-stadium_basketball": {
     "x": 320,
     "y": 64,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-technology": {
+  "arts_entertainment-stadium_cricket": {
     "x": 320,
     "y": 128,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-tattoos": {
+  "arts_entertainment-stadium_football": {
     "x": 320,
     "y": 192,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-tanning_salon": {
+  "arts_entertainment-stadium_hockey": {
     "x": 320,
     "y": 256,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-storage": {
+  "arts_entertainment-stadium_soccer": {
     "x": 0,
     "y": 320,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-sports_outdoors": {
+  "arts_entertainment-stadium_tennis": {
     "x": 64,
     "y": 320,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-spa": {
+  "arts_entertainment-stadium_track": {
     "x": 128,
     "y": 320,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-salon_barber": {
+  "arts_entertainment-themepark": {
     "x": 192,
     "y": 320,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-recycling": {
+  "arts_entertainment-waterpark": {
     "x": 256,
     "y": 320,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-record_shop": {
+  "arts_entertainment-zoo": {
     "x": 320,
     "y": 320,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-realestate": {
+  "building-animalshelter": {
     "x": 384,
     "y": 0,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-piercing": {
+  "building-apartment": {
     "x": 384,
     "y": 64,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-photographylab": {
+  "building-auditorium": {
     "x": 384,
     "y": 128,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-pharmacy": {
+  "building-cityhall": {
     "x": 384,
     "y": 192,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-pet_store": {
+  "building-conventioncenter": {
     "x": 384,
     "y": 256,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-papergoods": {
+  "building-conventioncenter_meetingroom": {
     "x": 384,
     "y": 320,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-newsstand": {
+  "building-default": {
     "x": 0,
     "y": 384,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-nailsalon": {
+  "building-eventspace": {
     "x": 64,
     "y": 384,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-music_instruments": {
+  "building-factory": {
     "x": 128,
     "y": 384,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-motorcycle": {
+  "building-fair": {
     "x": 192,
     "y": 384,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-mobilephoneshop": {
+  "building-funeralhome": {
     "x": 256,
     "y": 384,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-market": {
+  "building-government": {
     "x": 320,
     "y": 384,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-mall": {
+  "building-government_capitolbuilding": {
     "x": 384,
     "y": 384,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-laundry": {
+  "building-government_courthouse": {
     "x": 448,
     "y": 0,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-jewelry": {
+  "building-government_firestation": {
     "x": 448,
     "y": 64,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-internetcafe": {
+  "building-government_monument": {
     "x": 448,
     "y": 128,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-hobbyshop": {
+  "building-government_policestation": {
     "x": 448,
     "y": 192,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-hardware": {
+  "building-gym": {
     "x": 448,
     "y": 256,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-gym_yogastudio": {
+  "building-home": {
     "x": 448,
     "y": 320,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-gym_martialarts": {
+  "building-housingdevelopment": {
     "x": 448,
     "y": 384,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-giftshop": {
+  "building-library": {
     "x": 0,
     "y": 448,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-gas": {
+  "building-medical": {
     "x": 64,
     "y": 448,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-gamingcafe": {
+  "building-medical_dentist": {
     "x": 128,
     "y": 448,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-furniture": {
+  "building-medical_doctorsoffice": {
     "x": 192,
     "y": 448,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-foodanddrink": {
+  "building-medical_ems": {
     "x": 256,
     "y": 448,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-food_wineshop": {
+  "building-medical_opticalshop": {
     "x": 320,
     "y": 448,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-food_liquor": {
+  "building-medical_veterinarian": {
     "x": 384,
     "y": 448,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-food_grocery": {
+  "building-militarybase": {
     "x": 448,
     "y": 448,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-food_gourmet": {
+  "building-office_conferenceroom": {
     "x": 512,
     "y": 0,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-food_foodcourt": {
+  "building-office_coworkingspace": {
     "x": 512,
     "y": 64,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-food_fishmarket": {
+  "building-parking": {
     "x": 512,
     "y": 128,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-food_farmersmarket": {
+  "building-postoffice": {
     "x": 512,
     "y": 192,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-food_cheese": {
+  "building-religious": {
     "x": 512,
     "y": 256,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-food_butcher": {
+  "building-religious_church": {
     "x": 512,
     "y": 320,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-flowershop": {
+  "building-religious_mosque": {
     "x": 512,
     "y": 384,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-fleamarket": {
+  "building-religious_shrine": {
     "x": 512,
     "y": 448,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-financial": {
+  "building-religious_synagogue": {
     "x": 0,
     "y": 512,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-drycleaner": {
+  "building-religious_temple": {
     "x": 64,
     "y": 512,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-dispensary": {
+  "building-school": {
     "x": 128,
     "y": 512,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-discountstore": {
+  "building-school_music": {
     "x": 192,
     "y": 512,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-design": {
+  "building-votingbooth": {
     "x": 256,
     "y": 512,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-departmentstore": {
+  "default": {
     "x": 320,
     "y": 512,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-default": {
+  "education-academicbuilding": {
     "x": 384,
     "y": 512,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-daycare": {
+  "education-administrativebuilding": {
     "x": 448,
     "y": 512,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-conveniencestore": {
+  "education-cafeteria": {
     "x": 512,
     "y": 512,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-comic": {
+  "education-classroom": {
     "x": 576,
     "y": 0,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-carwash": {
+  "education-collegeacademicbuildings_communications": {
     "x": 576,
     "y": 64,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-candystore": {
+  "education-collegeacademicbuildings_engineering": {
     "x": 576,
     "y": 128,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-camerastore": {
+  "education-collegeacademicbuildings_history": {
     "x": 576,
     "y": 192,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-bridal": {
+  "education-collegeacademicbuildings_math": {
     "x": 576,
     "y": 256,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-bookstore": {
+  "education-collegeacademicbuildings_science": {
     "x": 576,
     "y": 320,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-bikeshop": {
+  "education-collegeacademicbuildings_technology": {
     "x": 576,
     "y": 384,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-beauty_cosmetic": {
+  "education-communitycollege": {
     "x": 576,
     "y": 448,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-automotive": {
+  "education-default": {
     "x": 576,
     "y": 512,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-artstore": {
+  "education-frathouse": {
     "x": 0,
     "y": 576,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-apparel_women": {
+  "education-lab": {
     "x": 64,
     "y": 576,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-apparel_shoestore": {
+  "education-lawschool": {
     "x": 128,
     "y": 576,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-apparel_men": {
+  "education-quad": {
     "x": 192,
     "y": 576,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-apparel_lingerie": {
+  "education-reccenter": {
     "x": 256,
     "y": 576,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-apparel_kids": {
+  "education-residencehall": {
     "x": 320,
     "y": 576,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-apparel_boutique": {
+  "education-studentcenter": {
     "x": 384,
     "y": 576,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-apparel_accessories": {
+  "education-tradeschool": {
     "x": 448,
     "y": 576,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-apparel": {
+  "event-default": {
     "x": 512,
     "y": 576,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-antique": {
+  "food-afghan": {
     "x": 576,
     "y": 576,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "shops-airport_rentalcar": {
+  "food-african": {
     "x": 640,
     "y": 0,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "parks_outdoors-well": {
+  "food-arepas": {
     "x": 640,
     "y": 64,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "parks_outdoors-volleyballcourt": {
+  "food-argentinian": {
     "x": 640,
     "y": 128,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "parks_outdoors-vineyard": {
+  "food-asian": {
     "x": 640,
     "y": 192,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "parks_outdoors-surfspot": {
+  "food-australian": {
     "x": 640,
     "y": 256,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "parks_outdoors-stable": {
+  "food-austrian": {
     "x": 640,
     "y": 320,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "parks_outdoors-ski_trail": {
+  "food-bagels": {
     "x": 640,
     "y": 384,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "parks_outdoors-ski_snowboard": {
+  "food-bakery": {
     "x": 640,
     "y": 448,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "parks_outdoors-ski_lodge": {
+  "food-bbqalt": {
     "x": 640,
     "y": 512,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "parks_outdoors-ski_chalet": {
+  "food-breakfast": {
     "x": 640,
     "y": 576,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "parks_outdoors-ski_chairlift": {
+  "food-brewery": {
     "x": 0,
     "y": 640,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "parks_outdoors-ski_apresskibar": {
+  "food-bubble": {
     "x": 64,
     "y": 640,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "parks_outdoors-skatingrink": {
+  "food-burger": {
     "x": 128,
     "y": 640,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "parks_outdoors-skate_park": {
+  "food-burrito": {
     "x": 192,
     "y": 640,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "parks_outdoors-sculpture": {
+  "food-cafe": {
     "x": 256,
     "y": 640,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "parks_outdoors-sceniclookout": {
+  "food-cajun": {
     "x": 320,
     "y": 640,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "parks_outdoors-rockclimbing": {
+  "food-caribbean": {
     "x": 384,
     "y": 640,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "parks_outdoors-river": {
+  "food-caucasian": {
     "x": 448,
     "y": 640,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "parks_outdoors-rafting": {
+  "food-coffeeshop": {
     "x": 512,
     "y": 640,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "parks_outdoors-pool": {
+  "food-creperie": {
     "x": 576,
     "y": 640,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "parks_outdoors-plaza": {
+  "food-cuban": {
     "x": 640,
     "y": 640,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "parks_outdoors-playground": {
+  "food-cupcakes": {
     "x": 704,
     "y": 0,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "parks_outdoors-park": {
+  "food-default": {
     "x": 704,
     "y": 64,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "parks_outdoors-outdoors": {
+  "food-deli": {
     "x": 704,
     "y": 128,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "parks_outdoors-neighborhood": {
+  "food-dessert": {
     "x": 704,
     "y": 192,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "parks_outdoors-naturepreserve": {
+  "food-dimsum": {
     "x": 704,
     "y": 256,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "parks_outdoors-mountain": {
+  "food-diner": {
     "x": 704,
     "y": 320,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "parks_outdoors-lighthouse": {
+  "food-donuts": {
     "x": 704,
     "y": 384,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "parks_outdoors-lake": {
+  "food-dumplings": {
     "x": 704,
     "y": 448,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "parks_outdoors-hotspring": {
+  "food-ethiopian": {
     "x": 704,
     "y": 512,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "parks_outdoors-hikingtrail": {
+  "food-falafel": {
     "x": 704,
     "y": 576,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "parks_outdoors-harbor": {
+  "food-fastfood": {
     "x": 704,
     "y": 640,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "parks_outdoors-gun": {
+  "food-filipino": {
     "x": 0,
     "y": 704,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "parks_outdoors-golfcourse": {
+  "food-fishandchips": {
     "x": 64,
     "y": 704,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "parks_outdoors-gardencenter": {
+  "food-french": {
     "x": 128,
     "y": 704,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "parks_outdoors-garden": {
+  "food-friedchicken": {
     "x": 192,
     "y": 704,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "parks_outdoors-field": {
+  "food-frozenyogurt": {
     "x": 256,
     "y": 704,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "parks_outdoors-farm": {
+  "food-gastropub": {
     "x": 320,
     "y": 704,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "parks_outdoors-dogrun": {
+  "food-german": {
     "x": 384,
     "y": 704,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "parks_outdoors-divespot": {
+  "food-glutenfree": {
     "x": 448,
     "y": 704,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "parks_outdoors-default": {
+  "food-greek": {
     "x": 512,
     "y": 704,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "parks_outdoors-cemetery": {
+  "food-halal": {
     "x": 576,
     "y": 704,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "parks_outdoors-campground": {
+  "food-hotdog": {
     "x": 640,
     "y": 704,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "parks_outdoors-bridge": {
+  "food-icecream": {
     "x": 704,
     "y": 704,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "parks_outdoors-botanicalgarden": {
+  "food-indian": {
     "x": 768,
     "y": 0,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "parks_outdoors-beach": {
+  "food-indonesian": {
     "x": 768,
     "y": 64,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "parks_outdoors-basketballcourt": {
+  "food-italian": {
     "x": 768,
     "y": 128,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "parks_outdoors-baseballfield": {
+  "food-japanese": {
     "x": 768,
     "y": 192,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "nightlife-whiskey": {
+  "food-juicebar": {
     "x": 768,
     "y": 256,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "nightlife-stripclub": {
+  "food-korean": {
     "x": 768,
     "y": 320,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "nightlife-sportsbar": {
+  "food-latinamerican": {
     "x": 768,
     "y": 384,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "nightlife-secretbar": {
+  "food-macandcheese": {
     "x": 768,
     "y": 448,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "nightlife-sake": {
+  "food-malaysian": {
     "x": 768,
     "y": 512,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "nightlife-pub": {
+  "food-mediterranean": {
     "x": 768,
     "y": 576,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "nightlife-nightclub": {
+  "food-mexican": {
     "x": 768,
     "y": 640,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "nightlife-karaoke": {
+  "food-middleeastern": {
     "x": 768,
     "y": 704,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "nightlife-hookahbar": {
+  "food-moleculargastronomy": {
     "x": 0,
     "y": 768,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "nightlife-gaybar": {
+  "food-mongolian": {
     "x": 64,
     "y": 768,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "nightlife-divebar": {
+  "food-moroccan": {
     "x": 128,
     "y": 768,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "nightlife-default": {
+  "food-newamerican": {
     "x": 192,
     "y": 768,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "nightlife-cocktails": {
+  "food-paella": {
     "x": 256,
     "y": 768,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "nightlife-beergarden": {
+  "food-peruvian": {
     "x": 320,
     "y": 768,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-wings": {
+  "food-pieshop": {
     "x": 384,
     "y": 768,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-winery": {
+  "food-pizza": {
     "x": 448,
     "y": 768,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-vietnamese": {
+  "food-portuguese": {
     "x": 512,
     "y": 768,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-vegetarian": {
+  "food-ramen": {
     "x": 576,
     "y": 768,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-turkish": {
+  "food-russian": {
     "x": 640,
     "y": 768,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-tibetan": {
+  "food-salad": {
     "x": 704,
     "y": 768,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-thai": {
+  "food-scandinavian": {
     "x": 768,
     "y": 768,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-tearoom": {
+  "food-seafood": {
     "x": 832,
     "y": 0,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-tapas": {
+  "food-snacks": {
     "x": 832,
     "y": 64,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-taco": {
+  "food-soup": {
     "x": 832,
     "y": 128,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-swiss": {
+  "food-southern": {
     "x": 832,
     "y": 192,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-sushi": {
+  "food-souvlaki": {
     "x": 832,
     "y": 256,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-streetfood": {
+  "food-spanish": {
     "x": 832,
     "y": 320,
     "width": 64,
@@ -1231,1225 +1231,1225 @@
     "height": 64,
     "pixelRatio": 1
   },
-  "food-spanish": {
+  "food-streetfood": {
     "x": 832,
     "y": 448,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-souvlaki": {
+  "food-sushi": {
     "x": 832,
     "y": 512,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-southern": {
+  "food-swiss": {
     "x": 832,
     "y": 576,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-soup": {
+  "food-taco": {
     "x": 832,
     "y": 640,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-snacks": {
+  "food-tapas": {
     "x": 832,
     "y": 704,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-seafood": {
+  "food-tearoom": {
     "x": 832,
     "y": 768,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-scandinavian": {
+  "food-thai": {
     "x": 0,
     "y": 832,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-salad": {
+  "food-tibetan": {
     "x": 64,
     "y": 832,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-russian": {
+  "food-turkish": {
     "x": 128,
     "y": 832,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-ramen": {
+  "food-vegetarian": {
     "x": 192,
     "y": 832,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-portuguese": {
+  "food-vietnamese": {
     "x": 256,
     "y": 832,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-pizza": {
+  "food-winery": {
     "x": 320,
     "y": 832,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-pieshop": {
+  "food-wings": {
     "x": 384,
     "y": 832,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-peruvian": {
+  "nightlife-beergarden": {
     "x": 448,
     "y": 832,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-paella": {
+  "nightlife-cocktails": {
     "x": 512,
     "y": 832,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-newamerican": {
+  "nightlife-default": {
     "x": 576,
     "y": 832,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-moroccan": {
+  "nightlife-divebar": {
     "x": 640,
     "y": 832,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-mongolian": {
+  "nightlife-gaybar": {
     "x": 704,
     "y": 832,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-moleculargastronomy": {
+  "nightlife-hookahbar": {
     "x": 768,
     "y": 832,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-middleeastern": {
+  "nightlife-karaoke": {
     "x": 832,
     "y": 832,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-mexican": {
+  "nightlife-nightclub": {
     "x": 896,
     "y": 0,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-mediterranean": {
+  "nightlife-pub": {
     "x": 896,
     "y": 64,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-malaysian": {
+  "nightlife-sake": {
     "x": 896,
     "y": 128,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-macandcheese": {
+  "nightlife-secretbar": {
     "x": 896,
     "y": 192,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-latinamerican": {
+  "nightlife-sportsbar": {
     "x": 896,
     "y": 256,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-korean": {
+  "nightlife-stripclub": {
     "x": 896,
     "y": 320,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-juicebar": {
+  "nightlife-whiskey": {
     "x": 896,
     "y": 384,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-japanese": {
+  "parks_outdoors-baseballfield": {
     "x": 896,
     "y": 448,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-italian": {
+  "parks_outdoors-basketballcourt": {
     "x": 896,
     "y": 512,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-indonesian": {
+  "parks_outdoors-beach": {
     "x": 896,
     "y": 576,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-indian": {
+  "parks_outdoors-botanicalgarden": {
     "x": 896,
     "y": 640,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-icecream": {
+  "parks_outdoors-bridge": {
     "x": 896,
     "y": 704,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-hotdog": {
+  "parks_outdoors-campground": {
     "x": 896,
     "y": 768,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-halal": {
+  "parks_outdoors-cemetery": {
     "x": 896,
     "y": 832,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-greek": {
+  "parks_outdoors-default": {
     "x": 0,
     "y": 896,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-glutenfree": {
+  "parks_outdoors-divespot": {
     "x": 64,
     "y": 896,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-german": {
+  "parks_outdoors-dogrun": {
     "x": 128,
     "y": 896,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-gastropub": {
+  "parks_outdoors-farm": {
     "x": 192,
     "y": 896,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-frozenyogurt": {
+  "parks_outdoors-field": {
     "x": 256,
     "y": 896,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-friedchicken": {
+  "parks_outdoors-garden": {
     "x": 320,
     "y": 896,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-french": {
+  "parks_outdoors-gardencenter": {
     "x": 384,
     "y": 896,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-fishandchips": {
+  "parks_outdoors-golfcourse": {
     "x": 448,
     "y": 896,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-filipino": {
+  "parks_outdoors-gun": {
     "x": 512,
     "y": 896,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-fastfood": {
+  "parks_outdoors-harbor": {
     "x": 576,
     "y": 896,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-falafel": {
+  "parks_outdoors-hikingtrail": {
     "x": 640,
     "y": 896,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-ethiopian": {
+  "parks_outdoors-hotspring": {
     "x": 704,
     "y": 896,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-dumplings": {
+  "parks_outdoors-lake": {
     "x": 768,
     "y": 896,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-donuts": {
+  "parks_outdoors-lighthouse": {
     "x": 832,
     "y": 896,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-diner": {
+  "parks_outdoors-mountain": {
     "x": 896,
     "y": 896,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-dimsum": {
+  "parks_outdoors-naturepreserve": {
     "x": 960,
     "y": 0,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-dessert": {
+  "parks_outdoors-neighborhood": {
     "x": 960,
     "y": 64,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-deli": {
+  "parks_outdoors-outdoors": {
     "x": 960,
     "y": 128,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-default": {
+  "parks_outdoors-park": {
     "x": 960,
     "y": 192,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-cupcakes": {
+  "parks_outdoors-playground": {
     "x": 960,
     "y": 256,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-cuban": {
+  "parks_outdoors-plaza": {
     "x": 960,
     "y": 320,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-creperie": {
+  "parks_outdoors-pool": {
     "x": 960,
     "y": 384,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-coffeeshop": {
+  "parks_outdoors-rafting": {
     "x": 960,
     "y": 448,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-caucasian": {
+  "parks_outdoors-river": {
     "x": 960,
     "y": 512,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-caribbean": {
+  "parks_outdoors-rockclimbing": {
     "x": 960,
     "y": 576,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-cajun": {
+  "parks_outdoors-sceniclookout": {
     "x": 960,
     "y": 640,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-cafe": {
+  "parks_outdoors-sculpture": {
     "x": 960,
     "y": 704,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-burrito": {
+  "parks_outdoors-skate_park": {
     "x": 960,
     "y": 768,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-burger": {
+  "parks_outdoors-skatingrink": {
     "x": 960,
     "y": 832,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-bubble": {
+  "parks_outdoors-ski_apresskibar": {
     "x": 960,
     "y": 896,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-brewery": {
+  "parks_outdoors-ski_chairlift": {
     "x": 0,
     "y": 960,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-breakfast": {
+  "parks_outdoors-ski_chalet": {
     "x": 64,
     "y": 960,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-bbqalt": {
+  "parks_outdoors-ski_lodge": {
     "x": 128,
     "y": 960,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-bakery": {
+  "parks_outdoors-ski_snowboard": {
     "x": 192,
     "y": 960,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-bagels": {
+  "parks_outdoors-ski_trail": {
     "x": 256,
     "y": 960,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-austrian": {
+  "parks_outdoors-stable": {
     "x": 320,
     "y": 960,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-australian": {
+  "parks_outdoors-surfspot": {
     "x": 384,
     "y": 960,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-asian": {
+  "parks_outdoors-vineyard": {
     "x": 448,
     "y": 960,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-argentinian": {
+  "parks_outdoors-volleyballcourt": {
     "x": 512,
     "y": 960,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-arepas": {
+  "parks_outdoors-well": {
     "x": 576,
     "y": 960,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-african": {
+  "shops-airport_rentalcar": {
     "x": 640,
     "y": 960,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "food-afghan": {
+  "shops-antique": {
     "x": 704,
     "y": 960,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "event-default": {
+  "shops-apparel": {
     "x": 768,
     "y": 960,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "education-tradeschool": {
+  "shops-apparel_accessories": {
     "x": 832,
     "y": 960,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "education-studentcenter": {
+  "shops-apparel_boutique": {
     "x": 896,
     "y": 960,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "education-residencehall": {
+  "shops-apparel_kids": {
     "x": 960,
     "y": 960,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "education-reccenter": {
+  "shops-apparel_lingerie": {
     "x": 1024,
     "y": 0,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "education-quad": {
+  "shops-apparel_men": {
     "x": 1024,
     "y": 64,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "education-lawschool": {
+  "shops-apparel_shoestore": {
     "x": 1024,
     "y": 128,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "education-lab": {
+  "shops-apparel_women": {
     "x": 1024,
     "y": 192,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "education-frathouse": {
+  "shops-artstore": {
     "x": 1024,
     "y": 256,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "education-default": {
+  "shops-automotive": {
     "x": 1024,
     "y": 320,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "education-communitycollege": {
+  "shops-beauty_cosmetic": {
     "x": 1024,
     "y": 384,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "education-collegeacademicbuildings_technology": {
+  "shops-bikeshop": {
     "x": 1024,
     "y": 448,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "education-collegeacademicbuildings_science": {
+  "shops-bookstore": {
     "x": 1024,
     "y": 512,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "education-collegeacademicbuildings_math": {
+  "shops-bridal": {
     "x": 1024,
     "y": 576,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "education-collegeacademicbuildings_history": {
+  "shops-camerastore": {
     "x": 1024,
     "y": 640,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "education-collegeacademicbuildings_engineering": {
+  "shops-candystore": {
     "x": 1024,
     "y": 704,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "education-collegeacademicbuildings_communications": {
+  "shops-carwash": {
     "x": 1024,
     "y": 768,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "education-classroom": {
+  "shops-comic": {
     "x": 1024,
     "y": 832,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "education-cafeteria": {
+  "shops-conveniencestore": {
     "x": 1024,
     "y": 896,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "education-administrativebuilding": {
+  "shops-daycare": {
     "x": 1024,
     "y": 960,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "education-academicbuilding": {
+  "shops-default": {
     "x": 0,
     "y": 1024,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "default": {
+  "shops-departmentstore": {
     "x": 64,
     "y": 1024,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "building-votingbooth": {
+  "shops-design": {
     "x": 128,
     "y": 1024,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "building-school_music": {
+  "shops-discountstore": {
     "x": 192,
     "y": 1024,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "building-school": {
+  "shops-dispensary": {
     "x": 256,
     "y": 1024,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "building-religious_temple": {
+  "shops-drycleaner": {
     "x": 320,
     "y": 1024,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "building-religious_synagogue": {
+  "shops-financial": {
     "x": 384,
     "y": 1024,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "building-religious_shrine": {
+  "shops-fleamarket": {
     "x": 448,
     "y": 1024,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "building-religious_mosque": {
+  "shops-flowershop": {
     "x": 512,
     "y": 1024,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "building-religious_church": {
+  "shops-food_butcher": {
     "x": 576,
     "y": 1024,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "building-religious": {
+  "shops-food_cheese": {
     "x": 640,
     "y": 1024,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "building-postoffice": {
+  "shops-food_farmersmarket": {
     "x": 704,
     "y": 1024,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "building-parking": {
+  "shops-food_fishmarket": {
     "x": 768,
     "y": 1024,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "building-office_coworkingspace": {
+  "shops-food_foodcourt": {
     "x": 832,
     "y": 1024,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "building-office_conferenceroom": {
+  "shops-food_gourmet": {
     "x": 896,
     "y": 1024,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "building-militarybase": {
+  "shops-food_grocery": {
     "x": 960,
     "y": 1024,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "building-medical_veterinarian": {
+  "shops-food_liquor": {
     "x": 1024,
     "y": 1024,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "building-medical_opticalshop": {
+  "shops-food_wineshop": {
     "x": 1088,
     "y": 0,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "building-medical_ems": {
+  "shops-foodanddrink": {
     "x": 1088,
     "y": 64,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "building-medical_doctorsoffice": {
+  "shops-furniture": {
     "x": 1088,
     "y": 128,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "building-medical_dentist": {
+  "shops-gamingcafe": {
     "x": 1088,
     "y": 192,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "building-medical": {
+  "shops-gas": {
     "x": 1088,
     "y": 256,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "building-library": {
+  "shops-giftshop": {
     "x": 1088,
     "y": 320,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "building-housingdevelopment": {
+  "shops-gym_martialarts": {
     "x": 1088,
     "y": 384,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "building-home": {
+  "shops-gym_yogastudio": {
     "x": 1088,
     "y": 448,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "building-gym": {
+  "shops-hardware": {
     "x": 1088,
     "y": 512,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "building-government_policestation": {
+  "shops-hobbyshop": {
     "x": 1088,
     "y": 576,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "building-government_monument": {
+  "shops-internetcafe": {
     "x": 1088,
     "y": 640,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "building-government_firestation": {
+  "shops-jewelry": {
     "x": 1088,
     "y": 704,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "building-government_courthouse": {
+  "shops-laundry": {
     "x": 1088,
     "y": 768,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "building-government_capitolbuilding": {
+  "shops-mall": {
     "x": 1088,
     "y": 832,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "building-government": {
+  "shops-market": {
     "x": 1088,
     "y": 896,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "building-funeralhome": {
+  "shops-mobilephoneshop": {
     "x": 1088,
     "y": 960,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "building-fair": {
+  "shops-motorcycle": {
     "x": 1088,
     "y": 1024,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "building-factory": {
+  "shops-music_instruments": {
     "x": 0,
     "y": 1088,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "building-eventspace": {
+  "shops-nailsalon": {
     "x": 64,
     "y": 1088,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "building-default": {
+  "shops-newsstand": {
     "x": 128,
     "y": 1088,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "building-conventioncenter_meetingroom": {
+  "shops-papergoods": {
     "x": 192,
     "y": 1088,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "building-conventioncenter": {
+  "shops-pet_store": {
     "x": 256,
     "y": 1088,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "building-cityhall": {
+  "shops-pharmacy": {
     "x": 320,
     "y": 1088,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "building-auditorium": {
+  "shops-photographylab": {
     "x": 384,
     "y": 1088,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "building-apartment": {
+  "shops-piercing": {
     "x": 448,
     "y": 1088,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "building-animalshelter": {
+  "shops-realestate": {
     "x": 512,
     "y": 1088,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "arts_entertainment-zoo": {
+  "shops-record_shop": {
     "x": 576,
     "y": 1088,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "arts_entertainment-waterpark": {
+  "shops-recycling": {
     "x": 640,
     "y": 1088,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "arts_entertainment-themepark": {
+  "shops-salon_barber": {
     "x": 704,
     "y": 1088,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "arts_entertainment-stadium_track": {
+  "shops-spa": {
     "x": 768,
     "y": 1088,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "arts_entertainment-stadium_tennis": {
+  "shops-sports_outdoors": {
     "x": 832,
     "y": 1088,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "arts_entertainment-stadium_soccer": {
+  "shops-storage": {
     "x": 896,
     "y": 1088,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "arts_entertainment-stadium_hockey": {
+  "shops-tanning_salon": {
     "x": 960,
     "y": 1088,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "arts_entertainment-stadium_football": {
+  "shops-tattoos": {
     "x": 1024,
     "y": 1088,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "arts_entertainment-stadium_cricket": {
+  "shops-technology": {
     "x": 1088,
     "y": 1088,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "arts_entertainment-stadium_basketball": {
+  "shops-tobacco": {
     "x": 1152,
     "y": 0,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "arts_entertainment-stadium_baseball": {
+  "shops-toys": {
     "x": 1152,
     "y": 64,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "arts_entertainment-stadium": {
+  "shops-video": {
     "x": 1152,
     "y": 128,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "arts_entertainment-racetrack": {
+  "shops-videogames": {
     "x": 1152,
     "y": 192,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "arts_entertainment-performingarts_theater": {
+  "travel-airport": {
     "x": 1152,
     "y": 256,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "arts_entertainment-performingarts_operahouse": {
+  "travel-airport_gate": {
     "x": 1152,
     "y": 320,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "arts_entertainment-performingarts_dancestudio": {
+  "travel-airport_tram": {
     "x": 1152,
     "y": 384,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "arts_entertainment-performingarts": {
+  "travel-bedandbreakfast": {
     "x": 1152,
     "y": 448,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "arts_entertainment-musicvenue_rockclub": {
+  "travel-boat": {
     "x": 1152,
     "y": 512,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "arts_entertainment-musicvenue_pianobar": {
+  "travel-busstation": {
     "x": 1152,
     "y": 576,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "arts_entertainment-musicvenue_jazzclub": {
+  "travel-default": {
     "x": 1152,
     "y": 640,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "arts_entertainment-musicvenue": {
+  "travel-embassy": {
     "x": 1152,
     "y": 704,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "arts_entertainment-museum_science": {
+  "travel-ferry_pier": {
     "x": 1152,
     "y": 768,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "arts_entertainment-museum_planetarium": {
+  "travel-highway": {
     "x": 1152,
     "y": 832,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "arts_entertainment-museum_history": {
+  "travel-hostel": {
     "x": 1152,
     "y": 896,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "arts_entertainment-museum_art": {
+  "travel-hotel": {
     "x": 1152,
     "y": 960,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "arts_entertainment-museum": {
+  "travel-hotel_bar": {
     "x": 1152,
     "y": 1024,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "arts_entertainment-movietheater": {
+  "travel-hotel_roofdeck": {
     "x": 1152,
     "y": 1088,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "arts_entertainment-historicsite": {
+  "travel-lightrail": {
     "x": 0,
     "y": 1152,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "arts_entertainment-default": {
+  "travel-movingtarget": {
     "x": 64,
     "y": 1152,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "arts_entertainment-comedyclub": {
+  "travel-resort": {
     "x": 128,
     "y": 1152,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "arts_entertainment-casino": {
+  "travel-restarea": {
     "x": 192,
     "y": 1152,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "arts_entertainment-bowling": {
+  "travel-subway": {
     "x": 256,
     "y": 1152,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "arts_entertainment-billiards": {
+  "travel-taxi": {
     "x": 320,
     "y": 1152,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "arts_entertainment-artgallery": {
+  "travel-touristinformation": {
     "x": 384,
     "y": 1152,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "arts_entertainment-arcade": {
+  "travel-trainstation": {
     "x": 448,
     "y": 1152,
     "width": 64,
     "height": 64,
     "pixelRatio": 1
   },
-  "arts_entertainment-aquarium": {
+  "travel-travelagency": {
     "x": 512,
     "y": 1152,
     "width": 64,
