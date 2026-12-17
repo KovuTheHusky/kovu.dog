@@ -12,6 +12,7 @@ async function buildSprite() {
     // 1. Find all .png files in the markers directory
     const files = (await fs.readdir(inputDir))
       .filter((f) => f.endsWith(".png"))
+      .sort()
       .map((f) => path.join(inputDir, f));
     if (files.length === 0) {
       console.log(

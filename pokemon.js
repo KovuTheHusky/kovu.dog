@@ -91,6 +91,7 @@ async function normalizeImages() {
   const files = fs
     .readdirSync(TEMP_RAW)
     .filter((f) => f.endsWith(".png"))
+    .sort()
     .map((f) => path.join(TEMP_RAW, f));
 
   for (const file of files) {
@@ -118,6 +119,7 @@ async function generateSheet() {
   const sprites = fs
     .readdirSync(TEMP_PROCESSED)
     .filter((f) => f.endsWith(".png"))
+    .sort()
     .map((f) => path.join(TEMP_PROCESSED, f));
 
   return new Promise((resolve, reject) => {
