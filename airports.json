@@ -1216,14 +1216,6 @@
     "iata_code": "ASZ"
   },
   {
-    "name": "[Duplicate] Wolf's Fang Runway",
-    "latitude_deg": -71.5264,
-    "longitude_deg": 8.799459,
-    "iso_country": "AQ",
-    "iso_region": "AQ-U-A",
-    "iata_code": "WFR"
-  },
-  {
     "name": "Lady Elliot Island Airstrip",
     "latitude_deg": -24.1129,
     "longitude_deg": 152.7156,
@@ -1244,7 +1236,7 @@
     "latitude_deg": -33.883461,
     "longitude_deg": 150.712981,
     "iso_country": "AU",
-    "iso_region": "AU-WA",
+    "iso_region": "AU-NSW",
     "iata_code": "WSI"
   },
   {
@@ -2136,14 +2128,6 @@
     "iata_code": "KIE"
   },
   {
-    "name": "Ialibu Airport",
-    "latitude_deg": -6.2782,
-    "longitude_deg": 143.9944,
-    "iso_country": "PG",
-    "iso_region": "PG-SHM",
-    "iata_code": "IAL"
-  },
-  {
     "name": "Wasua Airport",
     "latitude_deg": -8.2836,
     "longitude_deg": 142.8697,
@@ -2714,7 +2698,7 @@
   {
     "name": "Ogeranang Airport",
     "latitude_deg": -6.46675,
-    "longitude_deg": 147.364166667,
+    "longitude_deg": 147.364167,
     "iso_country": "PG",
     "iso_region": "PG-MPL",
     "iata_code": "OGE"
@@ -3865,8 +3849,8 @@
   },
   {
     "name": "Ilulissat Airport",
-    "latitude_deg": 69.243202,
-    "longitude_deg": -51.057098,
+    "latitude_deg": 69.245641,
+    "longitude_deg": -51.052243,
     "iso_country": "GL",
     "iso_region": "GL-AV",
     "iata_code": "JAV"
@@ -4446,6 +4430,14 @@
     "iso_country": "PG",
     "iso_region": "PG-MPL",
     "iata_code": "BNV"
+  },
+  {
+    "name": "Parai(Puerto Rico) Airport",
+    "latitude_deg": -17.690612,
+    "longitude_deg": -63.199016,
+    "iso_country": "BO",
+    "iso_region": "BO-U-A",
+    "iata_code": "PUR"
   },
   {
     "name": "Baures Airport",
@@ -5392,6 +5384,14 @@
     "iata_code": "CHP"
   },
   {
+    "name": "Ferkessédougou Airport [CLOSED]",
+    "latitude_deg": 9.592774,
+    "longitude_deg": -5.23344,
+    "iso_country": "CI",
+    "iso_region": "CI-SV",
+    "iata_code": "FEK"
+  },
+  {
     "name": "Laurie River Airport",
     "latitude_deg": 56.2486000061,
     "longitude_deg": -101.304000854,
@@ -5808,7 +5808,23 @@
     "iata_code": "JBK"
   },
   {
-    "name": "Zhaotong Zhaoyang Airport （Not fully opened)",
+    "name": "Hohhot Shengle International Airport",
+    "latitude_deg": 40.479722,
+    "longitude_deg": 111.573056,
+    "iso_country": "CN",
+    "iso_region": "CN-15",
+    "iata_code": "HET"
+  },
+  {
+    "name": "Zaozhuang Yiyun Airport",
+    "latitude_deg": 34.9074,
+    "longitude_deg": 117.408,
+    "iso_country": "CN",
+    "iso_region": "CN-37",
+    "iata_code": "ZZH"
+  },
+  {
+    "name": "Zhaotong Zhaoyang Airport",
     "latitude_deg": 27.205843,
     "longitude_deg": 103.691511,
     "iso_country": "CN",
@@ -6424,6 +6440,14 @@
     "iata_code": "YCW"
   },
   {
+    "name": "CFB Gagetown Heliport",
+    "latitude_deg": 45.837766,
+    "longitude_deg": -66.436729,
+    "iso_country": "CA",
+    "iso_region": "CA-NB",
+    "iata_code": "YCX"
+  },
+  {
     "name": "Clyde River Airport",
     "latitude_deg": 70.486099,
     "longitude_deg": -68.516701,
@@ -6857,8 +6881,8 @@
   },
   {
     "name": "John C. Munro Hamilton International Airport",
-    "latitude_deg": 43.17348,
-    "longitude_deg": -79.931185,
+    "latitude_deg": 43.171308,
+    "longitude_deg": -79.929416,
     "iso_country": "CA",
     "iso_region": "CA-ON",
     "iata_code": "YHM"
@@ -6998,14 +7022,6 @@
     "iso_country": "CA",
     "iso_region": "CA-QC",
     "iata_code": "YJN"
-  },
-  {
-    "name": "Stephenville Dymond International Airport",
-    "latitude_deg": 48.54339,
-    "longitude_deg": -58.552892,
-    "iso_country": "CA",
-    "iso_region": "CA-NL",
-    "iata_code": "YJT"
   },
   {
     "name": "Kamloops John Moose Fulton Field Regional Airport",
@@ -8424,9 +8440,9 @@
     "iata_code": "YYE"
   },
   {
-    "name": "Penticton Airport",
-    "latitude_deg": 49.46310043334961,
-    "longitude_deg": -119.60199737548828,
+    "name": "Penticton Regional Airport",
+    "latitude_deg": 49.4631,
+    "longitude_deg": -119.601997,
     "iso_country": "CA",
     "iso_region": "CA-BC",
     "iata_code": "YYF"
@@ -9065,8 +9081,8 @@
   },
   {
     "name": "Mecheria Airport",
-    "latitude_deg": 33.535900116,
-    "longitude_deg": -0.242353007197,
+    "latitude_deg": 33.5359,
+    "longitude_deg": -0.242353,
     "iso_country": "DZ",
     "iso_region": "DZ-45",
     "iata_code": "MZW"
@@ -9712,14 +9728,6 @@
     "iata_code": "DHG"
   },
   {
-    "name": "Ad-Dali Airport",
-    "latitude_deg": 13.73846,
-    "longitude_deg": 44.72719,
-    "iso_country": "YE",
-    "iso_region": "YE-DA",
-    "iata_code": "DHL"
-  },
-  {
     "name": "Aboisso Airport",
     "latitude_deg": 5.461944,
     "longitude_deg": -3.234722,
@@ -9897,8 +9905,8 @@
   },
   {
     "name": "Yamoussoukro International Airport",
-    "latitude_deg": 6.90317,
-    "longitude_deg": -5.36558,
+    "latitude_deg": 6.903143,
+    "longitude_deg": -5.366098,
     "iso_country": "CI",
     "iso_region": "CI-YM",
     "iata_code": "ASK"
@@ -10217,8 +10225,8 @@
   },
   {
     "name": "Gafsa Ksar International Airport",
-    "latitude_deg": 34.422000885009766,
-    "longitude_deg": 8.822500228881836,
+    "latitude_deg": 34.422001,
+    "longitude_deg": 8.8225,
     "iso_country": "TN",
     "iso_region": "TN-71",
     "iata_code": "GAF"
@@ -12592,7 +12600,7 @@
     "iata_code": "FRO"
   },
   {
-    "name": "Oslo-Gardermoen International Airport",
+    "name": "Oslo Airport",
     "latitude_deg": 60.193901,
     "longitude_deg": 11.1004,
     "iso_country": "NO",
@@ -13328,14 +13336,6 @@
     "iata_code": "HLF"
   },
   {
-    "name": "Gävle Sandviken Airport",
-    "latitude_deg": 60.5933,
-    "longitude_deg": 16.951401,
-    "iso_country": "SE",
-    "iso_region": "SE-X",
-    "iata_code": "GVX"
-  },
-  {
     "name": "Linköping City Airport",
     "latitude_deg": 58.404909,
     "longitude_deg": 15.684499,
@@ -13628,7 +13628,7 @@
     "latitude_deg": -22.679001,
     "longitude_deg": 29.0555,
     "iso_country": "ZA",
-    "iso_region": "ZA-NP",
+    "iso_region": "ZA-LP",
     "iata_code": "ADY"
   },
   {
@@ -13660,7 +13660,7 @@
     "latitude_deg": -24.740527,
     "longitude_deg": 31.517973,
     "iso_country": "ZA",
-    "iso_region": "ZA-NP",
+    "iso_region": "ZA-LP",
     "iata_code": "ASS"
   },
   {
@@ -13681,16 +13681,16 @@
   },
   {
     "name": "Mubatuba Airport",
-    "latitude_deg": -28.36840057373047,
-    "longitude_deg": 32.24810028076172,
+    "latitude_deg": -28.366957,
+    "longitude_deg": 32.246701,
     "iso_country": "ZA",
     "iso_region": "ZA-NL",
     "iata_code": "DUK"
   },
   {
     "name": "Zulu Inyala Airport",
-    "latitude_deg": -27.84939956665039,
-    "longitude_deg": 32.30970001220703,
+    "latitude_deg": -27.8494,
+    "longitude_deg": 32.3097,
     "iso_country": "ZA",
     "iso_region": "ZA-NL",
     "iata_code": "PZL"
@@ -13705,18 +13705,18 @@
   },
   {
     "name": "Empangeni Airport",
-    "latitude_deg": -28.719999313354492,
-    "longitude_deg": 31.889999389648438,
+    "latitude_deg": -28.719517,
+    "longitude_deg": 31.892727,
     "iso_country": "ZA",
     "iso_region": "ZA-NL",
     "iata_code": "EMG"
   },
   {
     "name": "Ellisras Matimba Airport",
-    "latitude_deg": -23.726699829101563,
-    "longitude_deg": 27.68829917907715,
+    "latitude_deg": -23.7267,
+    "longitude_deg": 27.688299,
     "iso_country": "ZA",
-    "iso_region": "ZA-NP",
+    "iso_region": "ZA-LP",
     "iata_code": "ELL"
   },
   {
@@ -13748,7 +13748,7 @@
     "latitude_deg": -23.2833,
     "longitude_deg": 30.65,
     "iso_country": "ZA",
-    "iso_region": "ZA-NP",
+    "iso_region": "ZA-LP",
     "iata_code": "GIY"
   },
   {
@@ -13769,8 +13769,8 @@
   },
   {
     "name": "Harrismith Airport",
-    "latitude_deg": -28.2351,
-    "longitude_deg": 29.106199,
+    "latitude_deg": -28.234936,
+    "longitude_deg": 29.106361,
     "iso_country": "ZA",
     "iso_region": "ZA-FS",
     "iata_code": "HRS"
@@ -13780,7 +13780,7 @@
     "latitude_deg": -24.361864,
     "longitude_deg": 31.052921,
     "iso_country": "ZA",
-    "iso_region": "ZA-NP",
+    "iso_region": "ZA-LP",
     "iata_code": "HDS"
   },
   {
@@ -13809,8 +13809,8 @@
   },
   {
     "name": "Komatipoort Airport",
-    "latitude_deg": -25.44029998779297,
-    "longitude_deg": 31.93000030517578,
+    "latitude_deg": -25.4403,
+    "longitude_deg": 31.93,
     "iso_country": "ZA",
     "iso_region": "ZA-MP",
     "iata_code": "KOF"
@@ -13852,13 +13852,13 @@
     "latitude_deg": -24.7478,
     "longitude_deg": 31.4743,
     "iso_country": "ZA",
-    "iso_region": "ZA-NP",
+    "iso_region": "ZA-LP",
     "iata_code": "LDZ"
   },
   {
     "name": "King Shaka International Airport",
-    "latitude_deg": -29.6144444444,
-    "longitude_deg": 31.1197222222,
+    "latitude_deg": -29.613381,
+    "longitude_deg": 31.117942,
     "iso_country": "ZA",
     "iso_region": "ZA-NL",
     "iata_code": "DUR"
@@ -13868,13 +13868,13 @@
     "latitude_deg": -23.061899185180664,
     "longitude_deg": 29.864700317382813,
     "iso_country": "ZA",
-    "iso_region": "ZA-NP",
+    "iso_region": "ZA-LP",
     "iata_code": "LCD"
   },
   {
-    "name": "Langebaanweg Airport",
-    "latitude_deg": -32.968898773199996,
-    "longitude_deg": 18.1602993011,
+    "name": "Langebaanweg Air Force Base",
+    "latitude_deg": -32.968899,
+    "longitude_deg": 18.160299,
     "iso_country": "ZA",
     "iso_region": "ZA-WC",
     "iata_code": "SDB"
@@ -13908,13 +13908,13 @@
     "latitude_deg": -22.355672,
     "longitude_deg": 29.9862,
     "iso_country": "ZA",
-    "iso_region": "ZA-NP",
+    "iso_region": "ZA-LP",
     "iata_code": "MEZ"
   },
   {
-    "name": "Mmabatho International Airport",
-    "latitude_deg": -25.798400878900004,
-    "longitude_deg": 25.548000335699996,
+    "name": "George Dick Montshioa Airport",
+    "latitude_deg": -25.798401,
+    "longitude_deg": 25.548,
     "iso_country": "ZA",
     "iso_region": "ZA-NW",
     "iata_code": "MBD"
@@ -13977,8 +13977,8 @@
   },
   {
     "name": "Oudtshoorn Airport",
-    "latitude_deg": -33.6069984436,
-    "longitude_deg": 22.188999176,
+    "latitude_deg": -33.606998,
+    "longitude_deg": 22.188999,
     "iso_country": "ZA",
     "iso_region": "ZA-WC",
     "iata_code": "OUH"
@@ -14020,7 +14020,7 @@
     "latitude_deg": -23.937200546299998,
     "longitude_deg": 31.1553993225,
     "iso_country": "ZA",
-    "iso_region": "ZA-NP",
+    "iso_region": "ZA-LP",
     "iata_code": "PHW"
   },
   {
@@ -14060,7 +14060,7 @@
     "latitude_deg": -23.845269,
     "longitude_deg": 29.458615,
     "iso_country": "ZA",
-    "iso_region": "ZA-NP",
+    "iso_region": "ZA-LP",
     "iata_code": "PTG"
   },
   {
@@ -14121,8 +14121,8 @@
   },
   {
     "name": "Sabi Sabi Airport",
-    "latitude_deg": -24.947375434199998,
-    "longitude_deg": 31.4488477707,
+    "latitude_deg": -24.947375,
+    "longitude_deg": 31.448848,
     "iso_country": "ZA",
     "iso_region": "ZA-MP",
     "iata_code": "GSS"
@@ -14148,7 +14148,7 @@
     "latitude_deg": -23.0769,
     "longitude_deg": 30.3836,
     "iso_country": "ZA",
-    "iso_region": "ZA-NP",
+    "iso_region": "ZA-LP",
     "iata_code": "THY"
   },
   {
@@ -14161,10 +14161,10 @@
   },
   {
     "name": "Tzaneen Airport",
-    "latitude_deg": -23.8244,
-    "longitude_deg": 30.3293,
+    "latitude_deg": -23.822341,
+    "longitude_deg": 30.327244,
     "iso_country": "ZA",
-    "iso_region": "ZA-NP",
+    "iso_region": "ZA-LP",
     "iata_code": "LTA"
   },
   {
@@ -14188,7 +14188,7 @@
     "latitude_deg": -24.7854003906,
     "longitude_deg": 31.3549003601,
     "iso_country": "ZA",
-    "iso_region": "ZA-NP",
+    "iso_region": "ZA-LP",
     "iata_code": "ULX"
   },
   {
@@ -14596,7 +14596,7 @@
     "latitude_deg": 10.23639965057373,
     "longitude_deg": 22.716899871826172,
     "iso_country": "CF",
-    "iso_region": "CF-VR",
+    "iso_region": "CF-VK",
     "iata_code": "IRO"
   },
   {
@@ -14708,7 +14708,7 @@
     "latitude_deg": 8.899999618530273,
     "longitude_deg": 22.783000946044922,
     "iso_country": "CF",
-    "iso_region": "CF-VR",
+    "iso_region": "CF-VK",
     "iata_code": "ODJ"
   },
   {
@@ -14793,8 +14793,8 @@
   },
   {
     "name": "Sir Charles Gaetan Duval Airport",
-    "latitude_deg": -19.756696,
-    "longitude_deg": 63.359326,
+    "latitude_deg": -19.757668,
+    "longitude_deg": 63.36103,
     "iso_country": "MU",
     "iso_region": "MU-RO",
     "iata_code": "RRG"
@@ -15145,8 +15145,8 @@
   },
   {
     "name": "Flat Airport",
-    "latitude_deg": 62.452598571799996,
-    "longitude_deg": -157.988998413,
+    "latitude_deg": 62.452599,
+    "longitude_deg": -157.988998,
     "iso_country": "US",
     "iso_region": "US-AK",
     "iata_code": "FLT"
@@ -17040,14 +17040,6 @@
     "iata_code": "OPW"
   },
   {
-    "name": "Oshakati Airport",
-    "latitude_deg": -17.797,
-    "longitude_deg": 15.6993,
-    "iso_country": "NA",
-    "iso_region": "NA-ON",
-    "iata_code": "OHI"
-  },
-  {
     "name": "Otjiwarongo Airport",
     "latitude_deg": -20.433012,
     "longitude_deg": 16.660801,
@@ -17678,6 +17670,14 @@
     "iso_country": "ML",
     "iso_region": "ML-1",
     "iata_code": "NIX"
+  },
+  {
+    "name": "Sikasso (Dignangan) Airport",
+    "latitude_deg": 11.598382,
+    "longitude_deg": -5.798896,
+    "iso_country": "ML",
+    "iso_region": "ML-3",
+    "iata_code": "KSS"
   },
   {
     "name": "Tombouktou Airport",
@@ -18598,14 +18598,6 @@
     "iso_country": "CV",
     "iso_region": "CV-B",
     "iata_code": "SID"
-  },
-  {
-    "name": "Agostinho Neto Airport",
-    "latitude_deg": 17.202800750732422,
-    "longitude_deg": -25.090599060058594,
-    "iso_country": "CV",
-    "iso_region": "CV-B",
-    "iata_code": "NTO"
   },
   {
     "name": "Aristides Pereira International Airport",
@@ -19833,8 +19825,8 @@
   },
   {
     "name": "Ghat Airport",
-    "latitude_deg": 25.1455993652,
-    "longitude_deg": 10.142600059500001,
+    "latitude_deg": 25.145599,
+    "longitude_deg": 10.1426,
     "iso_country": "LY",
     "iso_region": "LY-GT",
     "iata_code": "GHT"
@@ -20769,8 +20761,8 @@
   },
   {
     "name": "Mentawai Airport",
-    "latitude_deg": -2.094167,
-    "longitude_deg": 99.699167,
+    "latitude_deg": -2.1001,
+    "longitude_deg": 99.7044,
     "iso_country": "ID",
     "iso_region": "ID-SB",
     "iata_code": "RKI"
@@ -20824,6 +20816,14 @@
     "iata_code": "AYJ"
   },
   {
+    "name": "Amravati  Airport",
+    "latitude_deg": 20.814608,
+    "longitude_deg": 77.717765,
+    "iso_country": "IN",
+    "iso_region": "IN-MM",
+    "iata_code": "AVR"
+  },
+  {
     "name": "Sindhudurg Airport",
     "latitude_deg": 16.002552,
     "longitude_deg": 73.529846,
@@ -20872,6 +20872,14 @@
     "iata_code": "AHA"
   },
   {
+    "name": "Datia Airport",
+    "latitude_deg": 25.649972,
+    "longitude_deg": 78.503167,
+    "iso_country": "IN",
+    "iso_region": "IN-MP",
+    "iata_code": "DPP"
+  },
+  {
     "name": "Jagdalpur Airport",
     "latitude_deg": 19.074301,
     "longitude_deg": 82.036797,
@@ -20886,14 +20894,6 @@
     "iso_country": "IN",
     "iso_region": "IN-JK",
     "iata_code": "RJI"
-  },
-  {
-    "name": "Chinde Airport",
-    "latitude_deg": -18.59,
-    "longitude_deg": 36.4489,
-    "iso_country": "MZ",
-    "iso_region": "MZ-Q",
-    "iata_code": "INE"
   },
   {
     "name": "Iokea Airport",
@@ -21913,8 +21913,8 @@
   },
   {
     "name": "Naples Municipal Airport",
-    "latitude_deg": 26.1525993347,
-    "longitude_deg": -81.7752990723,
+    "latitude_deg": 26.152599,
+    "longitude_deg": -81.775299,
     "iso_country": "US",
     "iso_region": "US-FL",
     "iata_code": "APF"
@@ -22361,8 +22361,8 @@
   },
   {
     "name": "Virginia Tech Montgomery Executive Airport",
-    "latitude_deg": 37.207599639899996,
-    "longitude_deg": -80.4077987671,
+    "latitude_deg": 37.2076,
+    "longitude_deg": -80.407799,
     "iso_country": "US",
     "iso_region": "US-VA",
     "iata_code": "BCB"
@@ -23888,7 +23888,7 @@
     "iata_code": "CON"
   },
   {
-    "name": "City of Colorado Springs Municipal Airport",
+    "name": "Colorado Springs Airport",
     "latitude_deg": 38.805801,
     "longitude_deg": -104.700996,
     "iso_country": "US",
@@ -26040,9 +26040,9 @@
     "iata_code": "GBD"
   },
   {
-    "name": "Galesburg Municipal Airport",
-    "latitude_deg": 40.937999725299996,
-    "longitude_deg": -90.431098938,
+    "name": "Galesburg Regional HW Timmons  Airport",
+    "latitude_deg": 40.938,
+    "longitude_deg": -90.431099,
     "iso_country": "US",
     "iso_region": "US-IL",
     "iata_code": "GBG"
@@ -26145,8 +26145,8 @@
   },
   {
     "name": "Malmstrom Air Force Base",
-    "latitude_deg": 47.504699707,
-    "longitude_deg": -111.18699646,
+    "latitude_deg": 47.5047,
+    "longitude_deg": -111.186996,
     "iso_country": "US",
     "iso_region": "US-MT",
     "iata_code": "GFA"
@@ -26401,8 +26401,8 @@
   },
   {
     "name": "Gray Army Air Field",
-    "latitude_deg": 47.07920074,
-    "longitude_deg": -122.5810013,
+    "latitude_deg": 47.079201,
+    "longitude_deg": -122.581001,
     "iso_country": "US",
     "iso_region": "US-WA",
     "iata_code": "GRF"
@@ -26560,9 +26560,9 @@
     "iata_code": "GWO"
   },
   {
-    "name": "Glenwood Springs Municipal Airport",
-    "latitude_deg": 39.5083007812,
-    "longitude_deg": -107.310997009,
+    "name": "Sumers Airpark",
+    "latitude_deg": 39.506083,
+    "longitude_deg": -107.309232,
     "iso_country": "US",
     "iso_region": "US-CO",
     "iata_code": "GWS"
@@ -27417,8 +27417,8 @@
   },
   {
     "name": "Imperial Municipal Airport",
-    "latitude_deg": 40.50930023,
-    "longitude_deg": -101.6210022,
+    "latitude_deg": 40.5093,
+    "longitude_deg": -101.621002,
     "iso_country": "US",
     "iso_region": "US-NE",
     "iata_code": "IML"
@@ -27432,9 +27432,9 @@
     "iata_code": "IMM"
   },
   {
-    "name": "Madison Municipal Airport",
-    "latitude_deg": 38.75889969,
-    "longitude_deg": -85.46549988,
+    "name": "Madison Regional Airport",
+    "latitude_deg": 38.7589,
+    "longitude_deg": -85.4655,
     "iso_country": "US",
     "iso_region": "US-IN",
     "iata_code": "MDN"
@@ -28872,7 +28872,7 @@
     "iata_code": "MEI"
   },
   {
-    "name": "Memphis International Airport",
+    "name": "Frederick W. Smith International Airport",
     "latitude_deg": 35.043845,
     "longitude_deg": -89.97634,
     "iso_country": "US",
@@ -30177,8 +30177,8 @@
   },
   {
     "name": "Warren Field",
-    "latitude_deg": 35.570499420166,
-    "longitude_deg": -77.049797058105,
+    "latitude_deg": 35.570499,
+    "longitude_deg": -77.049797,
     "iso_country": "US",
     "iso_region": "US-NC",
     "iata_code": "OCW"
@@ -30190,14 +30190,6 @@
     "iso_country": "US",
     "iso_region": "US-TX",
     "iata_code": "ODT"
-  },
-  {
-    "name": "O'Neal Airport",
-    "latitude_deg": 38.68521,
-    "longitude_deg": -87.543138,
-    "iso_country": "US",
-    "iso_region": "US-IL",
-    "iata_code": "OEA"
   },
   {
     "name": "L O Simenstad Municipal Airport",
@@ -30829,7 +30821,7 @@
     "longitude_deg": -80.095596,
     "iso_country": "US",
     "iso_region": "US-FL",
-    "iata_code": "PBI"
+    "iata_code": "DJT"
   },
   {
     "name": "Pike County Airport Hatcher Field",
@@ -32200,7 +32192,7 @@
     "iata_code": "SAV"
   },
   {
-    "name": "Marquette/Sawyer International Airport",
+    "name": "Marquette Sawyer Regional Airport",
     "latitude_deg": 46.351498,
     "longitude_deg": -87.395884,
     "iso_country": "US",
@@ -32536,7 +32528,7 @@
     "iata_code": "SIY"
   },
   {
-    "name": "Norman Y. Mineta San Jose International Airport",
+    "name": "Mineta San Jose International Airport",
     "latitude_deg": 37.362452,
     "longitude_deg": -121.929188,
     "iso_country": "US",
@@ -33353,8 +33345,8 @@
   },
   {
     "name": "Tonopah Test Range Airport",
-    "latitude_deg": 37.7988014221,
-    "longitude_deg": -116.78099823,
+    "latitude_deg": 37.798801,
+    "longitude_deg": -116.780998,
     "iso_country": "US",
     "iso_region": "US-NV",
     "iata_code": "XSD"
@@ -34448,7 +34440,7 @@
     "iata_code": "ECN"
   },
   {
-    "name": "Lefkoniko Airport / Geçitkale Air Base",
+    "name": "Geçitkale Airbase",
     "latitude_deg": 35.23591,
     "longitude_deg": 33.720088,
     "iso_country": "CY",
@@ -34729,8 +34721,8 @@
   },
   {
     "name": "Málaga-Costa del Sol Airport",
-    "latitude_deg": 36.6749,
-    "longitude_deg": -4.49911,
+    "latitude_deg": 36.678234,
+    "longitude_deg": -4.500208,
     "iso_country": "ES",
     "iso_region": "ES-AN",
     "iata_code": "AGP"
@@ -35976,9 +35968,9 @@
     "iata_code": "KIT"
   },
   {
-    "name": "Kefallinia Airport",
-    "latitude_deg": 38.12009811401367,
-    "longitude_deg": 20.500499725341797,
+    "name": "Kefalonia International Airport \"Anna Pollatou\"",
+    "latitude_deg": 38.120098,
+    "longitude_deg": 20.5005,
     "iso_country": "GR",
     "iso_region": "GR-F",
     "iata_code": "EFL"
@@ -36224,7 +36216,7 @@
     "iata_code": "SKG"
   },
   {
-    "name": "Zakynthos International Airport Dionysios Solomos",
+    "name": "Zakynthos International Airport \"Dionysios Solomos\"",
     "latitude_deg": 37.7509,
     "longitude_deg": 20.8843,
     "iso_country": "GR",
@@ -36673,8 +36665,8 @@
   },
   {
     "name": "Maribor Edvard Rusjan Airport",
-    "latitude_deg": 46.4799,
-    "longitude_deg": 15.6861,
+    "latitude_deg": 46.479861,
+    "longitude_deg": 15.686131,
     "iso_country": "SI",
     "iso_region": "SI-160",
     "iata_code": "MBX"
@@ -36985,8 +36977,8 @@
   },
   {
     "name": "Innsbruck Airport",
-    "latitude_deg": 47.260201,
-    "longitude_deg": 11.344,
+    "latitude_deg": 47.260278,
+    "longitude_deg": 11.343889,
     "iso_country": "AT",
     "iso_region": "AT-7",
     "iata_code": "INN"
@@ -38985,8 +38977,8 @@
   },
   {
     "name": "Hinthada Airport",
-    "latitude_deg": 17.633329391500002,
-    "longitude_deg": 95.4666976929,
+    "latitude_deg": 17.633329,
+    "longitude_deg": 95.466698,
     "iso_country": "MM",
     "iso_region": "MM-07",
     "iata_code": "HEB"
@@ -39704,6 +39696,14 @@
     "iata_code": "ZLO"
   },
   {
+    "name": "Bulagtai Resort Airport",
+    "latitude_deg": 43.749167,
+    "longitude_deg": 104.114722,
+    "iso_country": "MN",
+    "iso_region": "MN-U-A",
+    "iata_code": "UGT"
+  },
+  {
     "name": "Bluefields Airport",
     "latitude_deg": 11.991,
     "longitude_deg": -83.774101,
@@ -39952,7 +39952,7 @@
     "iata_code": "BCL"
   },
   {
-    "name": "Barra del Tortuguero",
+    "name": "Tortuguero Airport",
     "latitude_deg": 10.569,
     "longitude_deg": -83.5149,
     "iso_country": "CR",
@@ -40681,8 +40681,8 @@
   },
   {
     "name": "Treasure Cay Airport",
-    "latitude_deg": 26.745300293,
-    "longitude_deg": -77.3912963867,
+    "latitude_deg": 26.7453,
+    "longitude_deg": -77.391296,
     "iso_country": "BS",
     "iso_region": "BS-CO",
     "iata_code": "TCB"
@@ -40849,8 +40849,8 @@
   },
   {
     "name": "Stella Maris Airport",
-    "latitude_deg": 23.582317,
-    "longitude_deg": -75.268621,
+    "latitude_deg": 23.58303,
+    "longitude_deg": -75.268873,
     "iso_country": "BS",
     "iso_region": "BS-LI",
     "iata_code": "SML"
@@ -40952,14 +40952,6 @@
     "iata_code": "PLJ"
   },
   {
-    "name": "Ine Airport",
-    "latitude_deg": 7.005553,
-    "longitude_deg": 171.656959,
-    "iso_country": "MH",
-    "iso_region": "MH-ARN",
-    "iata_code": "IMI"
-  },
-  {
     "name": "Bagani Airport",
     "latitude_deg": -18.11848,
     "longitude_deg": 21.623296,
@@ -40969,8 +40961,8 @@
   },
   {
     "name": "Aitutaki Airport",
-    "latitude_deg": -18.8309,
-    "longitude_deg": -159.764008,
+    "latitude_deg": -18.837091,
+    "longitude_deg": -159.761008,
     "iso_country": "CK",
     "iso_region": "CK-U-A",
     "iata_code": "AIT"
@@ -41641,16 +41633,16 @@
   },
   {
     "name": "Rurutu Airport",
-    "latitude_deg": -22.434099197387695,
-    "longitude_deg": -151.36099243164063,
+    "latitude_deg": -22.433593,
+    "longitude_deg": -151.36073,
     "iso_country": "PF",
     "iso_region": "PF-U-A",
     "iata_code": "RUR"
   },
   {
     "name": "Tubuai Airport",
-    "latitude_deg": -23.365400314331055,
-    "longitude_deg": -149.5240020751953,
+    "latitude_deg": -23.3654,
+    "longitude_deg": -149.524002,
     "iso_country": "PF",
     "iso_region": "PF-U-A",
     "iata_code": "TUB"
@@ -41689,8 +41681,8 @@
   },
   {
     "name": "Apataki Airport",
-    "latitude_deg": -15.5736,
-    "longitude_deg": -146.414993,
+    "latitude_deg": -15.57544,
+    "longitude_deg": -146.41313,
     "iso_country": "PF",
     "iso_region": "PF-U-A",
     "iata_code": "APK"
@@ -41705,8 +41697,8 @@
   },
   {
     "name": "Fakarava Airport",
-    "latitude_deg": -16.054100036621094,
-    "longitude_deg": -145.65699768066406,
+    "latitude_deg": -16.054697,
+    "longitude_deg": -145.657934,
     "iso_country": "PF",
     "iso_region": "PF-U-A",
     "iata_code": "FAV"
@@ -41721,16 +41713,16 @@
   },
   {
     "name": "Manihi Airport",
-    "latitude_deg": -14.436800003051758,
-    "longitude_deg": -146.07000732421875,
+    "latitude_deg": -14.43536,
+    "longitude_deg": -146.068433,
     "iso_country": "PF",
     "iso_region": "PF-U-A",
     "iata_code": "XMH"
   },
   {
     "name": "Totegegie Airport",
-    "latitude_deg": -23.07990074157715,
-    "longitude_deg": -134.88999938964844,
+    "latitude_deg": -23.079901,
+    "longitude_deg": -134.889999,
     "iso_country": "PF",
     "iso_region": "PF-U-A",
     "iata_code": "GMR"
@@ -41785,24 +41777,24 @@
   },
   {
     "name": "Takapoto Airport",
-    "latitude_deg": -14.709500312805176,
-    "longitude_deg": -145.24600219726563,
+    "latitude_deg": -14.7095,
+    "longitude_deg": -145.246002,
     "iso_country": "PF",
     "iso_region": "PF-U-A",
     "iata_code": "TKP"
   },
   {
     "name": "Arutua Airport",
-    "latitude_deg": -15.248299598693848,
-    "longitude_deg": -146.61700439453125,
+    "latitude_deg": -15.2483,
+    "longitude_deg": -146.617004,
     "iso_country": "PF",
     "iso_region": "PF-U-A",
     "iata_code": "AXR"
   },
   {
     "name": "Mataiva Airport",
-    "latitude_deg": -14.8681001663208,
-    "longitude_deg": -148.7169952392578,
+    "latitude_deg": -14.872721,
+    "longitude_deg": -148.713997,
     "iso_country": "PF",
     "iso_region": "PF-U-A",
     "iata_code": "MVT"
@@ -41825,8 +41817,8 @@
   },
   {
     "name": "Ahe Airport",
-    "latitude_deg": -14.428099632263184,
-    "longitude_deg": -146.2570037841797,
+    "latitude_deg": -14.4281,
+    "longitude_deg": -146.257004,
     "iso_country": "PF",
     "iso_region": "PF-U-A",
     "iata_code": "AHE"
@@ -41849,8 +41841,8 @@
   },
   {
     "name": "Fakahina Airport",
-    "latitude_deg": -15.992259,
-    "longitude_deg": -140.164246,
+    "latitude_deg": -15.992087,
+    "longitude_deg": -140.164789,
     "iso_country": "PF",
     "iso_region": "PF-U-A",
     "iata_code": "FHZ"
@@ -41889,8 +41881,8 @@
   },
   {
     "name": "Takaroa Airport",
-    "latitude_deg": -14.45580005645752,
-    "longitude_deg": -145.02499389648438,
+    "latitude_deg": -14.4558,
+    "longitude_deg": -145.024994,
     "iso_country": "PF",
     "iso_region": "PF-U-A",
     "iata_code": "TKX"
@@ -41921,16 +41913,16 @@
   },
   {
     "name": "Hiva Oa-Atuona Airport",
-    "latitude_deg": -9.76879024506,
-    "longitude_deg": -139.011001587,
+    "latitude_deg": -9.765939,
+    "longitude_deg": -139.009715,
     "iso_country": "PF",
     "iso_region": "PF-U-A",
     "iata_code": "AUQ"
   },
   {
     "name": "Ua Pou Airport",
-    "latitude_deg": -9.35167,
-    "longitude_deg": -140.078003,
+    "latitude_deg": -9.347152,
+    "longitude_deg": -140.07986,
     "iso_country": "PF",
     "iso_region": "PF-U-A",
     "iata_code": "UAP"
@@ -41945,8 +41937,8 @@
   },
   {
     "name": "Bora Bora Airport",
-    "latitude_deg": -16.444400787353516,
-    "longitude_deg": -151.75100708007813,
+    "latitude_deg": -16.444401,
+    "longitude_deg": -151.751007,
     "iso_country": "PF",
     "iso_region": "PF-U-A",
     "iata_code": "BOB"
@@ -41961,8 +41953,8 @@
   },
   {
     "name": "Rangiroa Airport",
-    "latitude_deg": -14.954299926757813,
-    "longitude_deg": -147.66099548339844,
+    "latitude_deg": -14.9543,
+    "longitude_deg": -147.660995,
     "iso_country": "PF",
     "iso_region": "PF-U-A",
     "iata_code": "RGI"
@@ -41993,8 +41985,8 @@
   },
   {
     "name": "Maupiti Airport",
-    "latitude_deg": -16.42650032043457,
-    "longitude_deg": -152.24400329589844,
+    "latitude_deg": -16.4265,
+    "longitude_deg": -152.244003,
     "iso_country": "PF",
     "iso_region": "PF-U-A",
     "iata_code": "MAU"
@@ -42020,7 +42012,7 @@
     "latitude_deg": -21.80978,
     "longitude_deg": -138.813385,
     "iso_country": "PF",
-    "iso_region": "PF-U-A",
+    "iso_region": "PF-TG",
     "iata_code": "UOA"
   },
   {
@@ -42649,8 +42641,8 @@
   },
   {
     "name": "Nelson Airport",
-    "latitude_deg": -41.298302,
-    "longitude_deg": 173.220993,
+    "latitude_deg": -41.296709,
+    "longitude_deg": 173.224323,
     "iso_country": "NZ",
     "iso_region": "NZ-NSN",
     "iata_code": "NSN"
@@ -42670,14 +42662,6 @@
     "iso_country": "NZ",
     "iso_region": "NZ-MWT",
     "iata_code": "OHA"
-  },
-  {
-    "name": "Oamaru Airport",
-    "latitude_deg": -44.970001,
-    "longitude_deg": 171.082001,
-    "iso_country": "NZ",
-    "iso_region": "NZ-OTA",
-    "iata_code": "OAM"
   },
   {
     "name": "Palmerston North Airport",
@@ -43024,14 +43008,6 @@
     "iata_code": "MZR"
   },
   {
-    "name": "Nimroz Airport",
-    "latitude_deg": 30.963333,
-    "longitude_deg": 62.060833,
-    "iso_country": "AF",
-    "iso_region": "AF-NIM",
-    "iata_code": "IMZ"
-  },
-  {
     "name": "Urgun Airport",
     "latitude_deg": 32.931135,
     "longitude_deg": 69.153167,
@@ -43084,7 +43060,7 @@
     "latitude_deg": 33.922217,
     "longitude_deg": 69.07794,
     "iso_country": "AF",
-    "iso_region": "AF-LOW",
+    "iso_region": "AF-LOG",
     "iata_code": "OAA"
   },
   {
@@ -43420,7 +43396,7 @@
     "latitude_deg": 9.1383,
     "longitude_deg": -77.93385,
     "iso_country": "PA",
-    "iso_region": "PA-GY",
+    "iso_region": "PA-KY",
     "iata_code": "OGM"
   },
   {
@@ -44121,8 +44097,8 @@
   },
   {
     "name": "Adam Airport",
-    "latitude_deg": 22.4919444444,
-    "longitude_deg": 57.3838888889,
+    "latitude_deg": 22.491944,
+    "longitude_deg": 57.383889,
     "iso_country": "OM",
     "iso_region": "OM-DA",
     "iata_code": "AOM"
@@ -44140,7 +44116,7 @@
     "latitude_deg": 23.640556,
     "longitude_deg": 57.4875,
     "iso_country": "OM",
-    "iso_region": "OM-BA",
+    "iso_region": "OM-BJ",
     "iata_code": "MNH"
   },
   {
@@ -44332,7 +44308,7 @@
     "latitude_deg": 24.38604,
     "longitude_deg": 56.62541,
     "iso_country": "OM",
-    "iso_region": "OM-BA",
+    "iso_region": "OM-BS",
     "iata_code": "OHS"
   },
   {
@@ -44366,14 +44342,6 @@
     "iso_country": "PK",
     "iso_region": "PK-PB",
     "iata_code": "BHW"
-  },
-  {
-    "name": "Bannu Airport",
-    "latitude_deg": 32.9729,
-    "longitude_deg": 70.527901,
-    "iso_country": "PK",
-    "iso_region": "PK-KP",
-    "iata_code": "BNP"
   },
   {
     "name": "Bahawalnagar Airport",
@@ -45046,14 +45014,6 @@
     "iso_country": "YE",
     "iso_region": "YE-BA",
     "iata_code": "UKR"
-  },
-  {
-    "name": "Qishn Airport",
-    "latitude_deg": 15.417,
-    "longitude_deg": 51.682999,
-    "iso_country": "YE",
-    "iso_region": "YE-MR",
-    "iata_code": "IHN"
   },
   {
     "name": "Riyan International Airport",
@@ -46912,6 +46872,14 @@
     "iata_code": "KSG"
   },
   {
+    "name": "Abau Airport [CLOSED]",
+    "latitude_deg": -10.1956,
+    "longitude_deg": 148.7389,
+    "iso_country": "PG",
+    "iso_region": "PG-CPM",
+    "iata_code": "ABW"
+  },
+  {
     "name": "Pambwa Airstrip",
     "latitude_deg": -11.402966,
     "longitude_deg": 154.011701,
@@ -46953,8 +46921,8 @@
   },
   {
     "name": "Lake Murray Airport",
-    "latitude_deg": -7.00992012024,
-    "longitude_deg": 141.494003296,
+    "latitude_deg": -7.00992,
+    "longitude_deg": 141.494003,
     "iso_country": "PG",
     "iso_region": "PG-WPD",
     "iata_code": "LMY"
@@ -47368,7 +47336,7 @@
     "iata_code": "PWR"
   },
   {
-    "name": "Aeródromo de Puerto Leda",
+    "name": "Puerto Leda Airport",
     "latitude_deg": -20.908982,
     "longitude_deg": -57.926881,
     "iso_country": "PY",
@@ -48448,7 +48416,7 @@
     "iata_code": "HMY"
   },
   {
-    "name": "Cheongju International Airport/Cheongju Air Base (K-59/G-513)",
+    "name": "Cheongju International Airport",
     "latitude_deg": 36.71556,
     "longitude_deg": 127.500289,
     "iso_country": "KR",
@@ -49744,14 +49712,6 @@
     "iata_code": "IGB"
   },
   {
-    "name": "Lago Musters Airport",
-    "latitude_deg": -45.5752,
-    "longitude_deg": -69.077,
-    "iso_country": "AR",
-    "iso_region": "AR-U",
-    "iata_code": "OLN"
-  },
-  {
     "name": "Antoine de Saint Exupéry Airport",
     "latitude_deg": -40.7512,
     "longitude_deg": -65.0343,
@@ -50136,7 +50096,7 @@
     "iata_code": "BFH"
   },
   {
-    "name": "Estadual Arthur Siqueira Airport",
+    "name": "Arthur Siqueira State Airport",
     "latitude_deg": -22.978822,
     "longitude_deg": -46.537131,
     "iso_country": "BR",
@@ -50264,14 +50224,6 @@
     "iata_code": "CLV"
   },
   {
-    "name": "Canoas Air Force Base",
-    "latitude_deg": -29.945928,
-    "longitude_deg": -51.144413,
-    "iso_country": "BR",
-    "iso_region": "BR-RS",
-    "iata_code": "QNS"
-  },
-  {
     "name": "Bartolomeu Lisandro Airport",
     "latitude_deg": -21.698299,
     "longitude_deg": -41.301701,
@@ -50345,8 +50297,8 @@
   },
   {
     "name": "Dourados Airport",
-    "latitude_deg": -22.2019,
-    "longitude_deg": -54.926601,
+    "latitude_deg": -22.203355,
+    "longitude_deg": -54.928049,
     "iso_country": "BR",
     "iso_region": "BR-MS",
     "iata_code": "DOU"
@@ -50393,14 +50345,14 @@
   },
   {
     "name": "Pinto Martins International Airport",
-    "latitude_deg": -3.775833,
-    "longitude_deg": -38.532222,
+    "latitude_deg": -3.776177,
+    "longitude_deg": -38.533197,
     "iso_country": "BR",
     "iso_region": "BR-CE",
     "iata_code": "FOR"
   },
   {
-    "name": "Rio Galeão – Tom Jobim International Airport",
+    "name": "Rio de Janeiro Galeão – Tom Jobim International Airport",
     "latitude_deg": -22.809999,
     "longitude_deg": -43.250557,
     "iso_country": "BR",
@@ -51096,6 +51048,14 @@
     "iata_code": "TSQ"
   },
   {
+    "name": "Óbidos/Tiriós Airport",
+    "latitude_deg": 2.224537,
+    "longitude_deg": -55.944711,
+    "iso_country": "BR",
+    "iso_region": "BR-PA",
+    "iata_code": "OBI"
+  },
+  {
     "name": "Tabatinga International Airport",
     "latitude_deg": -4.25567,
     "longitude_deg": -69.935799,
@@ -51321,8 +51281,8 @@
   },
   {
     "name": "Comodoro Arturo Merino Benítez International Airport",
-    "latitude_deg": -33.393001556396484,
-    "longitude_deg": -70.78579711914063,
+    "latitude_deg": -33.390252,
+    "longitude_deg": -70.794697,
     "iso_country": "CL",
     "iso_region": "CL-RM",
     "iata_code": "SCL"
@@ -51361,8 +51321,8 @@
   },
   {
     "name": "Futaleufú Airport",
-    "latitude_deg": -43.189201,
-    "longitude_deg": -71.851097,
+    "latitude_deg": -43.188879,
+    "longitude_deg": -71.850775,
     "iso_country": "CL",
     "iso_region": "CL-LL",
     "iata_code": "FFU"
@@ -51745,8 +51705,8 @@
   },
   {
     "name": "Itaperuna Airport",
-    "latitude_deg": -21.219299316399997,
-    "longitude_deg": -41.8759002686,
+    "latitude_deg": -21.219299,
+    "longitude_deg": -41.8759,
     "iso_country": "BR",
     "iso_region": "BR-RJ",
     "iata_code": "ITP"
@@ -51776,6 +51736,14 @@
     "iata_code": "HUV"
   },
   {
+    "name": "Gävle–Sandviken Airport",
+    "latitude_deg": 60.594444,
+    "longitude_deg": 16.951111,
+    "iso_country": "SE",
+    "iso_region": "SE-U-A",
+    "iata_code": "GVX"
+  },
+  {
     "name": "Chachoán Regional Airport",
     "latitude_deg": -1.21207,
     "longitude_deg": -78.5746,
@@ -51784,9 +51752,9 @@
     "iata_code": "ATF"
   },
   {
-    "name": "Francisco De Orellana Airport",
-    "latitude_deg": -0.462886,
-    "longitude_deg": -76.986801,
+    "name": "Francisco de Orellana Airport",
+    "latitude_deg": -0.457206,
+    "longitude_deg": -76.989893,
     "iso_country": "EC",
     "iso_region": "EC-D",
     "iata_code": "OCC"
@@ -52016,9 +51984,9 @@
     "iata_code": "ASU"
   },
   {
-    "name": "Aeropuerto Nacional Juan de Ayolas",
-    "latitude_deg": -27.378379,
-    "longitude_deg": -56.856791,
+    "name": "Juan de Ayolas National Airport",
+    "latitude_deg": -27.37052,
+    "longitude_deg": -56.854052,
     "iso_country": "PY",
     "iso_region": "PY-8",
     "iata_code": "AYO"
@@ -52049,16 +52017,16 @@
   },
   {
     "name": "Guaraní International Airport",
-    "latitude_deg": -25.457186,
-    "longitude_deg": -54.839544,
+    "latitude_deg": -25.4555,
+    "longitude_deg": -54.843601,
     "iso_country": "PY",
     "iso_region": "PY-10",
     "iata_code": "AGT"
   },
   {
-    "name": "Aeródromo de Filadelfia",
-    "latitude_deg": -22.354611,
-    "longitude_deg": -60.053211,
+    "name": "Fernheim Airport",
+    "latitude_deg": -22.36016,
+    "longitude_deg": -60.054447,
     "iso_country": "PY",
     "iso_region": "PY-19",
     "iata_code": "FLM"
@@ -52072,7 +52040,7 @@
     "iata_code": "ESG"
   },
   {
-    "name": "Aeródromo de Fuerte",
+    "name": "Fuerte Olimpo Airport",
     "latitude_deg": -21.045724,
     "longitude_deg": -57.882935,
     "iso_country": "PY",
@@ -52080,15 +52048,15 @@
     "iata_code": "OLK"
   },
   {
-    "name": "Aeródromo Don Carlos Miguel Gimenez",
-    "latitude_deg": -26.881981,
-    "longitude_deg": -58.319067,
+    "name": "Don Carlos Miguel Gimenez Airport",
+    "latitude_deg": -26.882079,
+    "longitude_deg": -58.318181,
     "iso_country": "PY",
     "iso_region": "PY-12",
     "iata_code": "PIL"
   },
   {
-    "name": "Aeropuerto Nacional Dr. Augusto Roberto Fuster",
+    "name": "Dr. Augusto Roberto Fuster International Airport",
     "latitude_deg": -22.641427,
     "longitude_deg": -55.829993,
     "iso_country": "PY",
@@ -53648,14 +53616,6 @@
     "iata_code": "POI"
   },
   {
-    "name": "Puerto Rico Airport",
-    "latitude_deg": -11.107663,
-    "longitude_deg": -67.551155,
-    "iso_country": "BO",
-    "iso_region": "BO-N",
-    "iata_code": "PUR"
-  },
-  {
     "name": "Capitán Av. Salvador Ogaya G. airport",
     "latitude_deg": -18.975301,
     "longitude_deg": -57.820599,
@@ -53921,8 +53881,8 @@
   },
   {
     "name": "Dr. Luciano de Arruda Coelho Regional Airport",
-    "latitude_deg": -3.614488,
-    "longitude_deg": -40.231426,
+    "latitude_deg": -3.614769,
+    "longitude_deg": -40.232208,
     "iso_country": "BR",
     "iso_region": "BR-CE",
     "iata_code": "JSO"
@@ -54024,17 +53984,17 @@
     "iata_code": "RDC"
   },
   {
-    "name": "Diamantina Airport",
-    "latitude_deg": -18.232000351,
-    "longitude_deg": -43.650398254399995,
+    "name": "Juscelino Kubitschek Airport",
+    "latitude_deg": -18.232,
+    "longitude_deg": -43.650398,
     "iso_country": "BR",
     "iso_region": "BR-MG",
     "iata_code": "DTI"
   },
   {
-    "name": "Brigadeiro Cabral Airport",
-    "latitude_deg": -20.180700302124,
-    "longitude_deg": -44.870899200439,
+    "name": "Brigadeiro Antônio Cabral Airport",
+    "latitude_deg": -20.180574,
+    "longitude_deg": -44.870977,
     "iso_country": "BR",
     "iso_region": "BR-MG",
     "iata_code": "DIQ"
@@ -54352,6 +54312,14 @@
     "iata_code": "OPP"
   },
   {
+    "name": "Salinas Municipal Airport",
+    "latitude_deg": -16.2083,
+    "longitude_deg": -42.321999,
+    "iso_country": "BR",
+    "iso_region": "BR-MG",
+    "iata_code": "IAL"
+  },
+  {
     "name": "Soure Airport",
     "latitude_deg": -0.697844,
     "longitude_deg": -48.519759,
@@ -54366,14 +54334,6 @@
     "iso_country": "BR",
     "iso_region": "BR-BA",
     "iata_code": "TXF"
-  },
-  {
-    "name": "Óbidos Municipal Airport",
-    "latitude_deg": -1.867981,
-    "longitude_deg": -55.514596,
-    "iso_country": "BR",
-    "iso_region": "BR-PA",
-    "iata_code": "OBI"
   },
   {
     "name": "Juscelino Kubitscheck Airport",
@@ -56105,8 +56065,8 @@
   },
   {
     "name": "Fonte Boa Airport",
-    "latitude_deg": -2.5326099395800004,
-    "longitude_deg": -66.0831985474,
+    "latitude_deg": -2.53261,
+    "longitude_deg": -66.083199,
     "iso_country": "BR",
     "iso_region": "BR-AM",
     "iata_code": "FBA"
@@ -56305,8 +56265,8 @@
   },
   {
     "name": "Karanambo Airport",
-    "latitude_deg": 3.752572,
-    "longitude_deg": -59.30902,
+    "latitude_deg": 3.769883,
+    "longitude_deg": -59.344409,
     "iso_country": "GY",
     "iso_region": "GY-UT",
     "iata_code": "KRM"
@@ -56609,8 +56569,8 @@
   },
   {
     "name": "Cyril E. King Airport",
-    "latitude_deg": 18.337091,
-    "longitude_deg": -64.977251,
+    "latitude_deg": 18.337243,
+    "longitude_deg": -64.973349,
     "iso_country": "VI",
     "iso_region": "VI-ST",
     "iata_code": "STT"
@@ -56665,8 +56625,8 @@
   },
   {
     "name": "Eugenio Maria De Hostos Airport",
-    "latitude_deg": 18.255699157714844,
-    "longitude_deg": -67.14849853515625,
+    "latitude_deg": 18.255699,
+    "longitude_deg": -67.148499,
     "iso_country": "PR",
     "iso_region": "PR-U-A",
     "iata_code": "MAZ"
@@ -56846,14 +56806,6 @@
     "iso_country": "AI",
     "iso_region": "AI-U-A",
     "iata_code": "AXA"
-  },
-  {
-    "name": "Serik Bus Station Helipad",
-    "latitude_deg": 36.913289,
-    "longitude_deg": 31.083723,
-    "iso_country": "TR",
-    "iso_region": "TR-07",
-    "iata_code": "XXX"
   },
   {
     "name": "John A. Osborne Airport",
@@ -57425,8 +57377,8 @@
   },
   {
     "name": "Aldan Airport",
-    "latitude_deg": 58.60279846191406,
-    "longitude_deg": 125.40899658203125,
+    "latitude_deg": 58.602798,
+    "longitude_deg": 125.408997,
     "iso_country": "RU",
     "iso_region": "RU-SA",
     "iata_code": "ADH"
@@ -57489,8 +57441,8 @@
   },
   {
     "name": "Ust-Maya Airport",
-    "latitude_deg": 60.356998443604,
-    "longitude_deg": 134.43499755859,
+    "latitude_deg": 60.357437,
+    "longitude_deg": 134.43731,
     "iso_country": "RU",
     "iso_region": "RU-SA",
     "iata_code": "UMS"
@@ -57529,8 +57481,8 @@
   },
   {
     "name": "Lensk Airport",
-    "latitude_deg": 60.7206001282,
-    "longitude_deg": 114.825996399,
+    "latitude_deg": 60.723594,
+    "longitude_deg": 114.825319,
     "iso_country": "RU",
     "iso_region": "RU-SA",
     "iata_code": "ULK"
@@ -57593,16 +57545,16 @@
   },
   {
     "name": "Cherskiy Airport",
-    "latitude_deg": 68.7406005859375,
-    "longitude_deg": 161.33799743652344,
+    "latitude_deg": 68.740601,
+    "longitude_deg": 161.337997,
     "iso_country": "RU",
     "iso_region": "RU-SA",
     "iata_code": "CYX"
   },
   {
     "name": "Tiksi Airport",
-    "latitude_deg": 71.697700500488,
-    "longitude_deg": 128.90299987793,
+    "latitude_deg": 71.697701,
+    "longitude_deg": 128.903,
     "iso_country": "RU",
     "iso_region": "RU-SA",
     "iata_code": "IKS"
@@ -57689,8 +57641,8 @@
   },
   {
     "name": "Ignatyevo Airport",
-    "latitude_deg": 50.42539978027344,
-    "longitude_deg": 127.41200256347656,
+    "latitude_deg": 50.426723,
+    "longitude_deg": 127.415502,
     "iso_country": "RU",
     "iso_region": "RU-AMU",
     "iata_code": "BQS"
@@ -57721,8 +57673,8 @@
   },
   {
     "name": "Komsomolsk-on-Amur Airport",
-    "latitude_deg": 50.409000396728516,
-    "longitude_deg": 136.9340057373047,
+    "latitude_deg": 50.409,
+    "longitude_deg": 136.934006,
     "iso_country": "RU",
     "iso_region": "RU-KHA",
     "iata_code": "KXK"
@@ -57745,8 +57697,8 @@
   },
   {
     "name": "Provideniya Bay Airport",
-    "latitude_deg": 64.37809753417969,
-    "longitude_deg": -173.2429962158203,
+    "latitude_deg": 64.378098,
+    "longitude_deg": -173.242996,
     "iso_country": "RU",
     "iso_region": "RU-CHU",
     "iata_code": "PVS"
@@ -57945,8 +57897,8 @@
   },
   {
     "name": "Chita-Kadala International Airport",
-    "latitude_deg": 52.024841,
-    "longitude_deg": 113.305839,
+    "latitude_deg": 52.026193,
+    "longitude_deg": 113.305056,
     "iso_country": "RU",
     "iso_region": "RU-ZAB",
     "iata_code": "HTA"
@@ -58057,8 +58009,8 @@
   },
   {
     "name": "Mariupol International Airport",
-    "latitude_deg": 47.07609939575195,
-    "longitude_deg": 37.44960021972656,
+    "latitude_deg": 47.076099,
+    "longitude_deg": 37.4496,
     "iso_country": "UA",
     "iso_region": "UA-14",
     "iata_code": "MPW"
@@ -58089,8 +58041,8 @@
   },
   {
     "name": "Kryvyi Rih International Airport",
-    "latitude_deg": 48.04330062866211,
-    "longitude_deg": 33.209999084472656,
+    "latitude_deg": 48.043301,
+    "longitude_deg": 33.209999,
     "iso_country": "UA",
     "iso_region": "UA-12",
     "iata_code": "KWG"
@@ -58168,6 +58120,14 @@
     "iata_code": "KGO"
   },
   {
+    "name": "Igor Sikorsky Kyiv International Airport (Zhuliany)",
+    "latitude_deg": 50.40194,
+    "longitude_deg": 30.45194,
+    "iso_country": "UA",
+    "iso_region": "UA-30",
+    "iata_code": "IEV"
+  },
+  {
     "name": "Zhytomyr Airport",
     "latitude_deg": 50.270556,
     "longitude_deg": 28.738611,
@@ -58193,8 +58153,8 @@
   },
   {
     "name": "Ivano-Frankivsk International Airport",
-    "latitude_deg": 48.88420104980469,
-    "longitude_deg": 24.686100006103516,
+    "latitude_deg": 48.884201,
+    "longitude_deg": 24.6861,
     "iso_country": "UA",
     "iso_region": "UA-26",
     "iata_code": "IFO"
@@ -58209,16 +58169,16 @@
   },
   {
     "name": "Chernivtsi International Airport",
-    "latitude_deg": 48.259300231933594,
-    "longitude_deg": 25.98080062866211,
+    "latitude_deg": 48.2593,
+    "longitude_deg": 25.980801,
     "iso_country": "UA",
     "iso_region": "UA-77",
     "iata_code": "CWC"
   },
   {
     "name": "Rivne International Airport",
-    "latitude_deg": 50.60710144042969,
-    "longitude_deg": 26.141599655151367,
+    "latitude_deg": 50.607101,
+    "longitude_deg": 26.1416,
     "iso_country": "UA",
     "iso_region": "UA-19",
     "iata_code": "RWN"
@@ -58246,6 +58206,14 @@
     "iso_country": "UA",
     "iso_region": "UA-65",
     "iata_code": "KHE"
+  },
+  {
+    "name": "Mykolaiv International Airport [CLOSED]",
+    "latitude_deg": 47.057899,
+    "longitude_deg": 31.9198,
+    "iso_country": "UA",
+    "iso_region": "UA-48",
+    "iata_code": "NLV"
   },
   {
     "name": "Odesa International Airport",
@@ -58305,8 +58273,8 @@
   },
   {
     "name": "Amderma Airport",
-    "latitude_deg": 69.76329803466797,
-    "longitude_deg": 61.556400299072266,
+    "latitude_deg": 69.763712,
+    "longitude_deg": 61.556711,
     "iso_country": "RU",
     "iso_region": "RU-NEN",
     "iata_code": "AMV"
@@ -58753,8 +58721,8 @@
   },
   {
     "name": "Taganrog Yuzhny Airport",
-    "latitude_deg": 47.1983333,
-    "longitude_deg": 38.8491667,
+    "latitude_deg": 47.198333,
+    "longitude_deg": 38.849167,
     "iso_country": "RU",
     "iso_region": "RU-ROS",
     "iata_code": "TGK"
@@ -59296,7 +59264,7 @@
     "iata_code": "TMJ"
   },
   {
-    "name": "Tashkent-Khumo International Airport",
+    "name": "Tashkent-Humo International Airport",
     "latitude_deg": 41.312889,
     "longitude_deg": 69.395535,
     "iso_country": "UZ",
@@ -59393,8 +59361,8 @@
   },
   {
     "name": "Sheremetyevo International Airport",
-    "latitude_deg": 55.976858,
-    "longitude_deg": 37.41121,
+    "latitude_deg": 55.977486,
+    "longitude_deg": 37.386677,
     "iso_country": "RU",
     "iso_region": "RU-MOS",
     "iata_code": "SVO"
@@ -59417,24 +59385,24 @@
   },
   {
     "name": "Belgorod International Airport",
-    "latitude_deg": 50.643798828125,
-    "longitude_deg": 36.5900993347168,
+    "latitude_deg": 50.643799,
+    "longitude_deg": 36.590099,
     "iso_country": "RU",
     "iso_region": "RU-BEL",
     "iata_code": "EGO"
   },
   {
     "name": "Kursk East Airport",
-    "latitude_deg": 51.7505989074707,
-    "longitude_deg": 36.29560089111328,
+    "latitude_deg": 51.750599,
+    "longitude_deg": 36.295601,
     "iso_country": "RU",
     "iso_region": "RU-KRS",
     "iata_code": "URS"
   },
   {
     "name": "Lipetsk Airport",
-    "latitude_deg": 52.70280075073242,
-    "longitude_deg": 39.53779983520508,
+    "latitude_deg": 52.702801,
+    "longitude_deg": 39.5378,
     "iso_country": "RU",
     "iso_region": "RU-LIP",
     "iata_code": "LPK"
@@ -59481,8 +59449,8 @@
   },
   {
     "name": "Inta Airport",
-    "latitude_deg": 66.053372,
-    "longitude_deg": 60.105786,
+    "latitude_deg": 66.055568,
+    "longitude_deg": 60.11088,
     "iso_country": "RU",
     "iso_region": "RU-KO",
     "iata_code": "INA"
@@ -59657,8 +59625,8 @@
   },
   {
     "name": "Ufa International Airport",
-    "latitude_deg": 54.557498931885,
-    "longitude_deg": 55.874401092529,
+    "latitude_deg": 54.557499,
+    "longitude_deg": 55.874401,
     "iso_country": "RU",
     "iso_region": "RU-BA",
     "iata_code": "UFA"
@@ -60536,14 +60504,6 @@
     "iata_code": "UKE"
   },
   {
-    "name": "Visakhapatnam International Airport",
-    "latitude_deg": 17.723506,
-    "longitude_deg": 83.227729,
-    "iso_country": "IN",
-    "iso_region": "IN-AP",
-    "iata_code": "VTZ"
-  },
-  {
     "name": "Ziro Airport",
     "latitude_deg": 27.588301,
     "longitude_deg": 93.828102,
@@ -60944,7 +60904,7 @@
     "iata_code": "SWN"
   },
   {
-    "name": "Sheikh ul Alam International Airport",
+    "name": "Srinagar International Airport",
     "latitude_deg": 33.987099,
     "longitude_deg": 74.7742,
     "iso_country": "IN",
@@ -61096,7 +61056,7 @@
     "iata_code": "XIE"
   },
   {
-    "name": "Aeropuerto Nacional Doctor Juan Plate",
+    "name": "Doctor Juan Plate National Airport",
     "latitude_deg": -22.159371,
     "longitude_deg": -57.942395,
     "iso_country": "PY",
@@ -61728,6 +61688,14 @@
     "iata_code": "TRV"
   },
   {
+    "name": "Alluri Sitarama Raju International Airport (Vizag)",
+    "latitude_deg": 17.971512,
+    "longitude_deg": 83.503617,
+    "iso_country": "IN",
+    "iso_region": "IN-AP",
+    "iata_code": "VTZ"
+  },
+  {
     "name": "Warangal Airport",
     "latitude_deg": 17.9144,
     "longitude_deg": 79.602203,
@@ -62353,8 +62321,8 @@
   },
   {
     "name": "Phu Bai International Airport",
-    "latitude_deg": 16.400628,
-    "longitude_deg": 107.703094,
+    "latitude_deg": 16.400581,
+    "longitude_deg": 107.704094,
     "iso_country": "VN",
     "iso_region": "VN-NC",
     "iata_code": "HUI"
@@ -62872,6 +62840,14 @@
     "iata_code": "BIK"
   },
   {
+    "name": "Akimuga Airstrip",
+    "latitude_deg": -4.6043,
+    "longitude_deg": 137.6576,
+    "iso_country": "ID",
+    "iso_region": "ID-PP",
+    "iata_code": "IMU"
+  },
+  {
     "name": "Moanamani Airport",
     "latitude_deg": -4.00659,
     "longitude_deg": 136.037704,
@@ -63049,10 +63025,10 @@
   },
   {
     "name": "Toraja Airport",
-    "latitude_deg": -3.185833,
-    "longitude_deg": 119.91775,
+    "latitude_deg": -3.184359,
+    "longitude_deg": 119.919104,
     "iso_country": "ID",
-    "iso_region": "ID-SS",
+    "iso_region": "ID-SN",
     "iata_code": "TRT"
   },
   {
@@ -63329,8 +63305,8 @@
   },
   {
     "name": "Tanjung Harapan Airport",
-    "latitude_deg": 2.835833,
-    "longitude_deg": 117.373611,
+    "latitude_deg": 2.838139,
+    "longitude_deg": 117.374584,
     "iso_country": "ID",
     "iso_region": "ID-KU",
     "iata_code": "TJS"
@@ -63342,6 +63318,14 @@
     "iso_country": "ID",
     "iso_region": "ID-KI",
     "iata_code": "DTD"
+  },
+  {
+    "name": "Nusantara International Airport",
+    "latitude_deg": -1.16053,
+    "longitude_deg": 116.71193,
+    "iso_country": "ID",
+    "iso_region": "ID-KI",
+    "iata_code": "IVD"
   },
   {
     "name": "Sultan Aji Muhammad Sulaiman Sepinggan International Airport",
@@ -64016,6 +64000,14 @@
     "iata_code": "KDI"
   },
   {
+    "name": "Anduki Airport",
+    "latitude_deg": 4.635158,
+    "longitude_deg": 114.378748,
+    "iso_country": "BN",
+    "iso_region": "BN-BE",
+    "iata_code": "KUB"
+  },
+  {
     "name": "Stebbins Airport",
     "latitude_deg": 63.515999,
     "longitude_deg": -162.278,
@@ -64408,9 +64400,9 @@
     "iata_code": "CBN"
   },
   {
-    "name": "Cibeureum Airport",
-    "latitude_deg": -7.3466,
-    "longitude_deg": 108.246002,
+    "name": "Wiriadinata Airport",
+    "latitude_deg": -7.347967,
+    "longitude_deg": 108.246998,
     "iso_country": "ID",
     "iso_region": "ID-JB",
     "iata_code": "TSY"
@@ -65520,9 +65512,9 @@
     "iata_code": "BEE"
   },
   {
-    "name": "Boolgeeda",
-    "latitude_deg": -22.541111,
-    "longitude_deg": 117.269444,
+    "name": "Boolgeeda Airport",
+    "latitude_deg": -22.540311,
+    "longitude_deg": 117.269485,
     "iso_country": "AU",
     "iso_region": "AU-WA",
     "iata_code": "OCM"
@@ -67400,7 +67392,7 @@
     "iata_code": "KCS"
   },
   {
-    "name": "Koodaideri Mine Airport",
+    "name": "Gudai Darri Mine Airport",
     "latitude_deg": -22.504291,
     "longitude_deg": 119.07683,
     "iso_country": "AU",
@@ -67721,8 +67713,8 @@
   },
   {
     "name": "Longreach Airport",
-    "latitude_deg": -23.4342,
-    "longitude_deg": 144.279999,
+    "latitude_deg": -23.43202,
+    "longitude_deg": 144.277492,
     "iso_country": "AU",
     "iso_region": "AU-QLD",
     "iata_code": "LRE"
@@ -69745,8 +69737,8 @@
   },
   {
     "name": "Wiluna Airport",
-    "latitude_deg": -26.629199981689453,
-    "longitude_deg": 120.22100067138672,
+    "latitude_deg": -26.632691,
+    "longitude_deg": 120.221906,
     "iso_country": "AU",
     "iso_region": "AU-WA",
     "iata_code": "WUN"
@@ -69984,14 +69976,6 @@
     "iata_code": "HPR"
   },
   {
-    "name": "Tanda Tula Airport",
-    "latitude_deg": -24.525533,
-    "longitude_deg": 31.289748,
-    "iso_country": "ZA",
-    "iso_region": "ZA-MP",
-    "iata_code": "TDT"
-  },
-  {
     "name": "Hazyview Airport",
     "latitude_deg": -25.050100326538086,
     "longitude_deg": 31.131900787353516,
@@ -70004,7 +69988,7 @@
     "latitude_deg": -24.593000411987305,
     "longitude_deg": 31.41510009765625,
     "iso_country": "ZA",
-    "iso_region": "ZA-NP",
+    "iso_region": "ZA-LP",
     "iata_code": "KHO"
   },
   {
@@ -70020,15 +70004,15 @@
     "latitude_deg": -24.777700424194336,
     "longitude_deg": 31.385499954223633,
     "iso_country": "ZA",
-    "iso_region": "ZA-NP",
+    "iso_region": "ZA-LP",
     "iata_code": "INY"
   },
   {
     "name": "Tshipise Airport",
-    "latitude_deg": -22.619300842285156,
-    "longitude_deg": 30.175600051879883,
+    "latitude_deg": -22.618808,
+    "longitude_deg": 30.177817,
     "iso_country": "ZA",
-    "iso_region": "ZA-NP",
+    "iso_region": "ZA-LP",
     "iata_code": "TSD"
   },
   {
@@ -70134,14 +70118,6 @@
     "iso_country": "CN",
     "iso_region": "CN-13",
     "iata_code": "HDG"
-  },
-  {
-    "name": "Hohhot Baita International Airport",
-    "latitude_deg": 40.849658,
-    "longitude_deg": 111.824598,
-    "iso_country": "CN",
-    "iso_region": "CN-15",
-    "iata_code": "HET"
   },
   {
     "name": "Holingol Huolinhe Airport",
@@ -70982,14 +70958,6 @@
     "iso_country": "MN",
     "iso_region": "MN-067",
     "iata_code": "UGA"
-  },
-  {
-    "name": "Bulagtai Resort Airport",
-    "latitude_deg": 43.749304,
-    "longitude_deg": 104.114985,
-    "iso_country": "MN",
-    "iso_region": "MN-053",
-    "iata_code": "UGT"
   },
   {
     "name": "Bulgan Sum Airport",
