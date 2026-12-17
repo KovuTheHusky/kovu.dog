@@ -144,14 +144,46 @@ permalink: /travel
   ];
   const WATER_LINE_LAYOUT = { "line-join": "round", "line-cap": "round" };
 
+  const CIRCLE_FLAG_US_CODES = new Set([
+    "us-ak",
+    "us-al",
+    "us-ar",
+    "us-as",
+    "us-az",
+    "us-ca",
+    "us-co",
+    "us-dc",
+    "us-fl",
+    "us-ga",
+    "us-gu",
+    "us-hi",
+    "us-in",
+    "us-md",
+    "us-mn",
+    "us-mo",
+    "us-mp",
+    "us-ms",
+    "us-nc",
+    "us-nm",
+    "us-or",
+    "us-pr",
+    "us-ri",
+    "us-sc",
+    "us-tn",
+    "us-tx",
+    "us-um",
+    "us-vi",
+    "us-wa",
+    "us-wi",
+    "us-wy",
+  ]);
+
   function getFlagUrl(flagId) {
     if (!flagId) return "";
-    if (flagId === "us-dc") {
-      return "https://upload.wikimedia.org/wikipedia/commons/0/03/Flag_of_Washington%2C_D.C.svg";
+    if (flagId.startsWith("us-") && !CIRCLE_FLAG_US_CODES.has(flagId)) {
+      return `https://flagcdn.com/${flagId}.svg`;
     }
-    return flagId.startsWith("us-")
-      ? `https://flagcdn.com/${flagId}.svg`
-      : `/assets/vendor/circle-flags/flags/${flagId}.svg`;
+    return `/assets/vendor/circle-flags/flags/${flagId}.svg`;
   }
 
   function renderFlagImg(flagId) {
