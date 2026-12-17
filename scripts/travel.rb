@@ -115,7 +115,7 @@ create_marker_image('default', default_icon_prefix, default_icon_suffix)
 # 5. Generate the final sprite sheet
 puts 'Generating the final sprite sheet...'
 # This assumes you have your generate-sprite.js or markers.js script ready
-system('node markers.js')
+system('bun', File.join(__dir__, 'markers.js'))
 puts 'Sprite sheet generated successfully.'
 
 puts 'Build complete.'

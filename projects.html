@@ -199,7 +199,7 @@ permalink: /projects
               {% if project.source %}
               <a href="{{ project.source }}" class="btn btn-secondary">
                 <img
-                  src="/assets/vendor/@primer/octicons/build/svg/code-24.svg"
+                  src="{{ '@primer/octicons/build/svg/code-24.svg' | node_module_url }}"
                   alt="Source"
                   class="emoji octicons"
                 />
@@ -210,7 +210,7 @@ permalink: /projects
                 class="btn btn-secondary"
               >
                 <img
-                  src="/assets/vendor/@primer/octicons/build/svg/star-24.svg"
+                  src="{{ '@primer/octicons/build/svg/star-24.svg' | node_module_url }}"
                   alt="Stars"
                   class="emoji octicons"
                 />
@@ -222,7 +222,7 @@ permalink: /projects
                 class="btn btn-secondary"
               >
                 <img
-                  src="/assets/vendor/@primer/octicons/build/svg/repo-forked-24.svg"
+                  src="{{ '@primer/octicons/build/svg/repo-forked-24.svg' | node_module_url }}"
                   alt="Forks"
                   class="emoji octicons"
                 />

@@ -834,24 +834,24 @@ permalink: /travel
       }
       if (props.id) {
         html +=
-          ' <a href="https://foursquare.com/v/' +
+          ` <a href="https://foursquare.com/v/` +
           props.id +
-          '" class="rounded-circle" style="width: 40px; height: 40px; padding-top: 10px; display:inline-block; vertical-align:top; text-align:center; background-color: #ffa633;"><img src="/assets/vendor/simple-icons/icons/swarm.svg" style="filter: invert(1); width: 20px; height: 20px; vertical-align: top;"></a>';
+          `" class="rounded-circle" style="width: 40px; height: 40px; padding-top: 10px; display:inline-block; vertical-align:top; text-align:center; background-color: #ffa633;"><img src="{{ 'simple-icons/icons/swarm.svg' | node_module_url }}" style="filter: invert(1); width: 20px; height: 20px; vertical-align: top;"></a>`;
       }
       html +=
-        ' <a href="https://maps.apple.com/?sll=' +
+        ` <a href="https://maps.apple.com/?sll=` +
         coordinates[1] +
         "," +
         coordinates[0] +
         "&q=" +
         props.name +
-        '" class="rounded-circle" style="width: 40px; height: 40px; padding-top: 10px; display:inline-block; vertical-align:top; text-align:center; background-color: #999999;"><img src="/assets/vendor/simple-icons/icons/apple.svg" style="filter: invert(1); width: 20px; height: 20px; vertical-align: top;"></a> ';
+        `" class="rounded-circle" style="width: 40px; height: 40px; padding-top: 10px; display:inline-block; vertical-align:top; text-align:center; background-color: #999999;"><img src="{{ 'simple-icons/icons/apple.svg' | node_module_url }}" style="filter: invert(1); width: 20px; height: 20px; vertical-align: top;"></a> `;
       html +=
-        ' <a href="https://www.google.com/maps/search/?api=1&query=' +
+        ` <a href="https://www.google.com/maps/search/?api=1&query=` +
         coordinates[1] +
         "," +
         coordinates[0] +
-        '" class="rounded-circle" style="width: 40px; height: 40px; padding-top: 10px; display:inline-block; vertical-align:top; text-align:center; background-color: #4285f4;"><img src="/assets/vendor/simple-icons/icons/googlemaps.svg" style="filter: invert(1); width: 20px; height: 20px; vertical-align: top;"></a> ';
+        `" class="rounded-circle" style="width: 40px; height: 40px; padding-top: 10px; display:inline-block; vertical-align:top; text-align:center; background-color: #4285f4;"><img src="{{ 'simple-icons/icons/googlemaps.svg' | node_module_url }}" style="filter: invert(1); width: 20px; height: 20px; vertical-align: top;"></a> `;
       html += "</div>";
     } else if (
       layerId === "airport-points" ||
@@ -955,7 +955,10 @@ permalink: /travel
       .addTo(map);
 
     if (typeof twemoji !== "undefined") {
-      twemoji.parse(popup.getElement());
+      twemoji.parse(popup.getElement(), {
+        folder: "svg",
+        ext: ".svg",
+      });
     }
   });
 

@@ -7,17 +7,18 @@ import sharp from "sharp";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
+const ROOT_DIR = path.resolve(__dirname, "..");
 
 // --- CONFIG ---
 const REPO_URL = "https://github.com/PokeAPI/sprites.git";
 const GO_LIST_URL = "https://pogoapi.net/api/v1/released_pokemon.json";
 const SPRITE_SUBDIR = "sprites/pokemon";
 
-const TEMP_REPO = path.join(__dirname, "temp_repo");
-const TEMP_RAW = path.join(__dirname, "temp_raw");
-const TEMP_PROCESSED = path.join(__dirname, "temp_processed");
-const OUTPUT_DIR = __dirname;
-const DATA_FILE = path.join(__dirname, "_data", "pokemon.json");
+const TEMP_REPO = path.join(ROOT_DIR, "temp_repo");
+const TEMP_RAW = path.join(ROOT_DIR, "temp_raw");
+const TEMP_PROCESSED = path.join(ROOT_DIR, "temp_processed");
+const OUTPUT_DIR = ROOT_DIR;
+const DATA_FILE = path.join(ROOT_DIR, "_data", "pokemon.json");
 
 // UPDATED: Native grid size
 const TARGET_SIZE = 64;

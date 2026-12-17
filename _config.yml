@@ -9,8 +9,17 @@ defaults:
     values:
       sitemap: false
 
-include:
-  - .nojekyll
+exclude:
+  - .cache
+  - assets/images/markers
+  - bun.lock
+  - Gemfile
+  - Gemfile.lock
+  - marker.png
+  - node_modules
+  - package.json
+  - README.md
+  - scripts
 
 markdown: kramdown
 
@@ -27,15 +36,12 @@ node_modules:
   assets:
     js: assets/vendor/js
     css: assets/vendor/css
+    svg: assets/vendor/svg
   copy:
     - source: "@fortawesome/fontawesome-free/css"
       target: assets/vendor/@fortawesome/fontawesome-free/css
     - source: "@fortawesome/fontawesome-free/webfonts"
       target: assets/vendor/@fortawesome/fontawesome-free/webfonts
-    - source: "@primer/octicons/build/svg"
-      target: assets/vendor/@primer/octicons/build/svg
-    - source: brand-icons/svg
-      target: assets/vendor/brand-icons/svg
     - source: circle-flags/flags
       target: assets/vendor/circle-flags/flags
     - source: pokemon-medals/general
@@ -44,8 +50,6 @@ node_modules:
       target: assets/vendor/pokemon-medals/other
     - source: pokemon-medals/type
       target: assets/vendor/pokemon-medals/type
-    - source: simple-icons/icons
-      target: assets/vendor/simple-icons/icons
 
 sass:
   load_paths:
