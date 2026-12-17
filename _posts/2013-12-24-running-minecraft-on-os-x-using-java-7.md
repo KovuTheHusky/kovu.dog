@@ -2,6 +2,7 @@
 layout: post
 title: "Running Minecraft on OS X using Java 7+"
 date: 2013-12-24 02:32:00 -0000
+fancybox: true
 ---
 
 **Update: Mojang has finally released a [new launcher](https://minecraft.net/download) that not only includes support for modern versions of Java, but also ditches support for deprecated versions like Java 6.**

@@ -35,10 +35,12 @@
     <link rel="icon" href="/favicon.webp" sizes="any" type="image/webp" />
     <link rel="manifest" href="/site.webmanifest" />
     <link rel="stylesheet" href="/assets/main.css" />
+    {% if page.fancybox %}
     <link
       rel="stylesheet"
       href="{{ '@fancyapps/ui/dist/fancybox/fancybox.css' | node_module_url }}"
     />
+    {% endif %}
     <link
       rel="stylesheet"
       href="/assets/vendor/@fortawesome/fontawesome-free/css/all.min.css"
@@ -49,32 +51,38 @@
       src="{{ 'bootstrap/dist/js/bootstrap.bundle.min.js' | node_module_url }}"
       defer
     ></script>
+    {% if page.clipboard %}
     <script src="{{ 'clipboard/dist/clipboard.min.js' | node_module_url }}"></script>
+    {% endif %} {% if page.fancybox %}
     <script
       src="{{ '@fancyapps/ui/dist/fancybox/fancybox.umd.js' | node_module_url }}"
       defer
     ></script>
-    <script
-      src="{{ 'masonry-layout/dist/masonry.pkgd.min.js' | node_module_url }}"
-      defer
-    ></script>
-    <script
-      src="{{ '@twemoji/api/dist/twemoji.min.js' | node_module_url }}"
-      defer
-    ></script>
-    <script src="{{ 'imagesloaded/imagesloaded.pkgd.min.js' | node_module_url }}"></script>
-    {% if page.url != '/qr' %}
-    <script>
-      var exports = {};
-    </script>
-    <script src="{{ 'balloons-js/dist/index.js' | node_module_url }}"></script>
-    {% endif %}
     <script>
       document.addEventListener("DOMContentLoaded", function () {
         Fancybox.bind("[data-fancybox]");
       });
     </script>
-    {% if page.url != '/pokemon-go' %}
+    {% endif %} {% if page.masonry %}
+    <script
+      src="{{ 'masonry-layout/dist/masonry.pkgd.min.js' | node_module_url }}"
+      defer
+    ></script>
+    <script src="{{ 'imagesloaded/imagesloaded.pkgd.min.js' | node_module_url }}"></script>
+    {% endif %}
+    <script
+      src="{{ '@twemoji/api/dist/twemoji.min.js' | node_module_url }}"
+      defer
+    ></script>
+    {% if page.balloons %}
+    <script>
+      var exports = {};
+    </script>
+    <script
+      src="{{ 'balloons-js/dist/index.js' | node_module_url }}"
+      defer
+    ></script>
+    {% endif %} {% if page.url != '/pokemon-go' %}
     <script>
       $(document).ready(function () {
         document.body = twemoji.parse(document.body, {
