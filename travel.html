@@ -181,7 +181,7 @@ permalink: /travel
   function getFlagUrl(flagId) {
     if (!flagId) return "";
     if (flagId.startsWith("us-") && !CIRCLE_FLAG_US_CODES.has(flagId)) {
-      return `https://flagcdn.com/${flagId}.svg`;
+      return `/assets/images/circle-flags/${flagId}.svg`;
     }
     return `/assets/vendor/circle-flags/flags/${flagId}.svg`;
   }
