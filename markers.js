@@ -27,7 +27,12 @@ async function buildSprite() {
     // 3. The result contains the image data and coordinates.
     // We need to format the coordinates to match the Mapbox sprite JSON format.
     const mapboxJson = {};
-    for (const [filepath, coords] of Object.entries(result.coordinates)) {
+    const entries = Object.entries(result.coordinates).sort(([a], [b]) => {
+      const idA = path.basename(a, ".png");
+      const idB = path.basename(b, ".png");
+      return idA < idB ? -1 : idA > idB ? 1 : 0;
+    });
+    for (const [filepath, coords] of entries) {
       const iconId = path.basename(filepath, ".png");
       mapboxJson[iconId] = {
         ...coords,
