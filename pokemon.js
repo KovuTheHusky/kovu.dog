@@ -163,7 +163,9 @@ async function updateJson(foundIds, releasedGoIds) {
 
   let nameMap = {};
   try {
-    const response = await fetch("https://pokeapi.co/api/v2/pokemon?limit=2000");
+    const response = await fetch(
+      "https://pokeapi.co/api/v2/pokemon?limit=2000",
+    );
     if (response.ok) {
       const data = await response.json();
       data.results.forEach(

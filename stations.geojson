@@ -5,10 +5,7 @@
       "type": "Feature",
       "geometry": {
         "type": "Point",
-        "coordinates": [
-          -77.0058628,
-          38.8983696
-        ]
+        "coordinates": [-77.0058628, 38.8983696]
       },
       "properties": {
         "code": "WAS",
@@ -21,10 +18,7 @@
       "type": "Feature",
       "geometry": {
         "type": "Point",
-        "coordinates": [
-          -73.9928111,
-          40.7502382
-        ]
+        "coordinates": [-73.9928111, 40.7502382]
       },
       "properties": {
         "code": "NYP",
@@ -37,10 +31,7 @@
       "type": "Feature",
       "geometry": {
         "type": "Point",
-        "coordinates": [
-          -73.7412926,
-          42.6412525
-        ]
+        "coordinates": [-73.7412926, 42.6412525]
       },
       "properties": {
         "code": "ALB",
@@ -53,10 +44,7 @@
       "type": "Feature",
       "geometry": {
         "type": "Point",
-        "coordinates": [
-          -72.5932224,
-          42.1062905
-        ]
+        "coordinates": [-72.5932224, 42.1062905]
       },
       "properties": {
         "code": "SPG",
@@ -69,10 +57,7 @@
       "type": "Feature",
       "geometry": {
         "type": "Point",
-        "coordinates": [
-          -71.0753072,
-          42.3474198
-        ]
+        "coordinates": [-71.0753072, 42.3474198]
       },
       "properties": {
         "code": "BBY",
@@ -85,10 +70,7 @@
       "type": "Feature",
       "geometry": {
         "type": "Point",
-        "coordinates": [
-          -71.0555329,
-          42.3507463
-        ]
+        "coordinates": [-71.0555329, 42.3507463]
       },
       "properties": {
         "code": "BOS",
@@ -101,10 +83,7 @@
       "type": "Feature",
       "geometry": {
         "type": "Point",
-        "coordinates": [
-          -71.0621014,
-          42.3663038
-        ]
+        "coordinates": [-71.0621014, 42.3663038]
       },
       "properties": {
         "code": "BON",
@@ -117,10 +96,7 @@
       "type": "Feature",
       "geometry": {
         "type": "Point",
-        "coordinates": [
-          -70.2910991,
-          43.6539343
-        ]
+        "coordinates": [-70.2910991, 43.6539343]
       },
       "properties": {
         "code": "POR",
@@ -133,10 +109,7 @@
       "type": "Feature",
       "geometry": {
         "type": "Point",
-        "coordinates": [
-          -69.9655363,
-          43.9114183
-        ]
+        "coordinates": [-69.9655363, 43.9114183]
       },
       "properties": {
         "code": "BRK",
@@ -149,10 +122,7 @@
       "type": "Feature",
       "geometry": {
         "type": "Point",
-        "coordinates": [
-          -73.977234,
-          40.684226
-        ]
+        "coordinates": [-73.977234, 40.684226]
       },
       "properties": {
         "code": "ATL",
@@ -165,10 +135,7 @@
       "type": "Feature",
       "geometry": {
         "type": "Point",
-        "coordinates": [
-          -73.807778,
-          40.699722
-        ]
+        "coordinates": [-73.807778, 40.699722]
       },
       "properties": {
         "code": "JAM",
@@ -181,10 +148,7 @@
       "type": "Feature",
       "geometry": {
         "type": "Point",
-        "coordinates": [
-          -73.654613,
-          40.634986
-        ]
+        "coordinates": [-73.654613, 40.634986]
       },
       "properties": {
         "code": "ODE",
@@ -197,10 +161,7 @@
       "type": "Feature",
       "geometry": {
         "type": "Point",
-        "coordinates": [
-          -73.528686,
-          40.767101
-        ]
+        "coordinates": [-73.528686, 40.767101]
       },
       "properties": {
         "code": "HVL",
@@ -213,10 +174,7 @@
       "type": "Feature",
       "geometry": {
         "type": "Point",
-        "coordinates": [
-          -73.1059,
-          40.808088
-        ]
+        "coordinates": [-73.1059, 40.808088]
       },
       "properties": {
         "code": "RON",
@@ -229,10 +187,7 @@
       "type": "Feature",
       "geometry": {
         "type": "Point",
-        "coordinates": [
-          -73.053692,
-          40.934719
-        ]
+        "coordinates": [-73.053692, 40.934719]
       },
       "properties": {
         "code": "PJN",
@@ -245,10 +200,7 @@
       "type": "Feature",
       "geometry": {
         "type": "Point",
-        "coordinates": [
-          -73.015735,
-          40.761841
-        ]
+        "coordinates": [-73.015735, 40.761841]
       },
       "properties": {
         "code": "PGE",
@@ -261,10 +213,7 @@
       "type": "Feature",
       "geometry": {
         "type": "Point",
-        "coordinates": [
-          -73.903201,
-          40.746072
-        ]
+        "coordinates": [-73.903201, 40.746072]
       },
       "properties": {
         "code": "WDD",
@@ -277,10 +226,7 @@
       "type": "Feature",
       "geometry": {
         "type": "Point",
-        "coordinates": [
-          -73.410639,
-          40.852692
-        ]
+        "coordinates": [-73.410639, 40.852692]
       },
       "properties": {
         "code": "HUN",
@@ -293,10 +239,7 @@
       "type": "Feature",
       "geometry": {
         "type": "Point",
-        "coordinates": [
-          -72.681667,
-          41.768889
-        ]
+        "coordinates": [-72.681667, 41.768889]
       },
       "properties": {
         "code": "HFD",
@@ -309,10 +252,7 @@
       "type": "Feature",
       "geometry": {
         "type": "Point",
-        "coordinates": [
-          -72.62746,
-          41.9328
-        ]
+        "coordinates": [-72.62746, 41.9328]
       },
       "properties": {
         "code": "WNL",
@@ -325,10 +265,7 @@
       "type": "Feature",
       "geometry": {
         "type": "Point",
-        "coordinates": [
-          -0.1276185,
-          51.5322106
-        ]
+        "coordinates": [-0.1276185, 51.5322106]
       },
       "properties": {
         "code": "STP",
@@ -341,10 +278,7 @@
       "type": "Feature",
       "geometry": {
         "type": "Point",
-        "coordinates": [
-          2.3549733,
-          48.8804003
-        ]
+        "coordinates": [2.3549733, 48.8804003]
       },
       "properties": {
         "code": "XPG",
@@ -357,10 +291,7 @@
       "type": "Feature",
       "geometry": {
         "type": "Point",
-        "coordinates": [
-          4.3360541,
-          50.8357755
-        ]
+        "coordinates": [4.3360541, 50.8357755]
       },
       "properties": {
         "code": "ZYR",
@@ -373,10 +304,7 @@
       "type": "Feature",
       "geometry": {
         "type": "Point",
-        "coordinates": [
-          4.421446,
-          51.2172
-        ]
+        "coordinates": [4.421446, 51.2172]
       },
       "properties": {
         "code": "ANR",
@@ -389,10 +317,7 @@
       "type": "Feature",
       "geometry": {
         "type": "Point",
-        "coordinates": [
-          4.8732158,
-          52.3389524
-        ]
+        "coordinates": [4.8732158, 52.3389524]
       },
       "properties": {
         "code": "ASDZ",
@@ -405,10 +330,7 @@
       "type": "Feature",
       "geometry": {
         "type": "Point",
-        "coordinates": [
-          4.9005805,
-          52.378901
-        ]
+        "coordinates": [4.9005805, 52.378901]
       },
       "properties": {
         "code": "ASD",
@@ -421,10 +343,7 @@
       "type": "Feature",
       "geometry": {
         "type": "Point",
-        "coordinates": [
-          12.649389,
-          55.629611
-        ]
+        "coordinates": [12.649389, 55.629611]
       },
       "properties": {
         "code": "CPH",
@@ -437,10 +356,7 @@
       "type": "Feature",
       "geometry": {
         "type": "Point",
-        "coordinates": [
-          13.001039,
-          55.593239
-        ]
+        "coordinates": [13.001039, 55.593239]
       },
       "properties": {
         "code": "TRI",
@@ -453,10 +369,7 @@
       "type": "Feature",
       "geometry": {
         "type": "Point",
-        "coordinates": [
-          -74.075556,
-          40.761389
-        ]
+        "coordinates": [-74.075556, 40.761389]
       },
       "properties": {
         "code": "SEC",
@@ -469,10 +382,7 @@
       "type": "Feature",
       "geometry": {
         "type": "Point",
-        "coordinates": [
-          -74.071944,
-          40.812778
-        ]
+        "coordinates": [-74.071944, 40.812778]
       },
       "properties": {
         "code": "MDL",
@@ -485,10 +395,7 @@
       "type": "Feature",
       "geometry": {
         "type": "Point",
-        "coordinates": [
-          -74.277783,
-          40.557094
-        ]
+        "coordinates": [-74.277783, 40.557094]
       },
       "properties": {
         "code": "WDB",
@@ -501,10 +408,7 @@
       "type": "Feature",
       "geometry": {
         "type": "Point",
-        "coordinates": [
-          -74.164167,
-          40.734722
-        ]
+        "coordinates": [-74.164167, 40.734722]
       },
       "properties": {
         "code": "NWK",
@@ -517,10 +421,7 @@
       "type": "Feature",
       "geometry": {
         "type": "Point",
-        "coordinates": [
-          -74.190556,
-          40.704444
-        ]
+        "coordinates": [-74.190556, 40.704444]
       },
       "properties": {
         "code": "EWR",
@@ -533,10 +434,7 @@
       "type": "Feature",
       "geometry": {
         "type": "Point",
-        "coordinates": [
-          -73.977222,
-          40.752778
-        ]
+        "coordinates": [-73.977222, 40.752778]
       },
       "properties": {
         "code": "GCT",
@@ -549,10 +447,7 @@
       "type": "Feature",
       "geometry": {
         "type": "Point",
-        "coordinates": [
-          -73.939,
-          40.8052
-        ]
+        "coordinates": [-73.939, 40.8052]
       },
       "properties": {
         "code": "HLM",
@@ -565,10 +460,7 @@
       "type": "Feature",
       "geometry": {
         "type": "Point",
-        "coordinates": [
-          -73.6647,
-          41.00178
-        ]
+        "coordinates": [-73.6647, 41.00178]
       },
       "properties": {
         "code": "PCT",
@@ -581,10 +473,7 @@
       "type": "Feature",
       "geometry": {
         "type": "Point",
-        "coordinates": [
-          -73.541389,
-          41.046944
-        ]
+        "coordinates": [-73.541389, 41.046944]
       },
       "properties": {
         "code": "STM",
@@ -597,10 +486,7 @@
       "type": "Feature",
       "geometry": {
         "type": "Point",
-        "coordinates": [
-          -72.926667,
-          41.2975
-        ]
+        "coordinates": [-72.926667, 41.2975]
       },
       "properties": {
         "code": "NHV",
@@ -613,10 +499,7 @@
       "type": "Feature",
       "geometry": {
         "type": "Point",
-        "coordinates": [
-          -147.7409,
-          64.8513
-        ]
+        "coordinates": [-147.7409, 64.8513]
       },
       "properties": {
         "code": "FAI",
@@ -629,10 +512,7 @@
       "type": "Feature",
       "geometry": {
         "type": "Point",
-        "coordinates": [
-          -149.8861,
-          61.2216
-        ]
+        "coordinates": [-149.8861, 61.2216]
       },
       "properties": {
         "code": "ANC",
@@ -645,10 +525,7 @@
       "type": "Feature",
       "geometry": {
         "type": "Point",
-        "coordinates": [
-          -149.9802,
-          61.1745
-        ]
+        "coordinates": [-149.9802, 61.1745]
       },
       "properties": {
         "code": "ANCA",
@@ -661,10 +538,7 @@
       "type": "Feature",
       "geometry": {
         "type": "Point",
-        "coordinates": [
-          -148.6972,
-          60.7768
-        ]
+        "coordinates": [-148.6972, 60.7768]
       },
       "properties": {
         "code": "WHT",

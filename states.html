@@ -9,7 +9,14 @@ permalink: /states
 <div class="container text-center">
   <div class="input-group">
     <span class="input-group-text">1990</span>
-    <input type="range" class="form-control" min="1990" max="{{ 'now' | date: "%Y" }}" value="{{ 'now' | date: "%Y" }}" id="slider">
+    <input
+      type="range"
+      class="form-control"
+      min="1990"
+      max="{{ 'now' | date: '%Y' }}"
+      value="{{ 'now' | date: '%Y' }}"
+      id="slider"
+    />
     <span class="input-group-text">{{ 'now' | date: "%Y" }}</span>
   </div>
   <h3 id="slider-value" class="gmt">{{ 'now' | date: "%Y" }}</h3>
