@@ -214,7 +214,7 @@ async function build() {
 
   fs.writeFileSync(
     "cruises.geojson",
-    JSON.stringify({ type: "FeatureCollection", features }, null, 2),
+    JSON.stringify({ type: "FeatureCollection", features }),
   );
   console.log(
     `✅ Wrote ${portCount} port visits and ${legCount} legs (${routeHop ? "sea-routed" : "direct"}) to cruises.geojson.`,

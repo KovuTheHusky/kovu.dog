@@ -60,14 +60,10 @@ async function build() {
 
   fs.writeFileSync(
     "ferries.geojson",
-    JSON.stringify(
-      {
-        type: "FeatureCollection",
-        features: [...terminalFeatures, ...routeFeatures],
-      },
-      null,
-      2,
-    ),
+    JSON.stringify({
+      type: "FeatureCollection",
+      features: [...terminalFeatures, ...routeFeatures],
+    }),
   );
   console.log(
     `✅ Wrote ${terminalFeatures.length} terminals and ${routeFeatures.length} routes to ferries.geojson.`,

@@ -27,11 +27,7 @@ async function build() {
 
   fs.writeFileSync(
     "stations.geojson",
-    JSON.stringify(
-      { type: "FeatureCollection", features: stationFeatures },
-      null,
-      2,
-    ),
+    JSON.stringify({ type: "FeatureCollection", features: stationFeatures }),
   );
   console.log(`📍 Wrote ${stationFeatures.length} stations.`);
 
@@ -71,11 +67,7 @@ async function build() {
 
   fs.writeFileSync(
     "rail.geojson",
-    JSON.stringify(
-      { type: "FeatureCollection", features: routeFeatures },
-      null,
-      2,
-    ),
+    JSON.stringify({ type: "FeatureCollection", features: routeFeatures }),
   );
   console.log(`✅ Wrote ${routeFeatures.length} routes to rail.geojson.`);
 }
