@@ -40,15 +40,18 @@ def create_marker_image(icon_name, icon_url_prefix, icon_url_suffix)
   # Define the size of the icon on the canvas (60% of the base marker's width)
   icon_size = "#{(base_image.width * 0.8).to_i}x"
 
-  # Composite the icon onto the base marker
-  result = base_image.composite(icon_to_composite) do |c|
-    c.geometry "#{icon_size}+0+0" # Resize the icon and set its position offset (0,0 with gravity)
-    c.gravity 'center'            # Place it in the center
+  # Composite the icon onto the base marker using `magick` directly
+  # (avoids ImageMagick 7 `magick composite` operand-order/colorspace quirks)
+  MiniMagick.convert do |convert|
+    convert << base_image.path
+    convert.stack do |stack|
+      stack << icon_to_composite.path
+      stack.resize(icon_size)
+    end
+    convert.gravity('center')
+    convert.composite
+    convert << "PNG32:#{OUTPUT_DIR}/#{icon_name}.png"
   end
-
-  # Save the final composite image as a PNG
-  result.format 'png'
-  result.write "#{OUTPUT_DIR}/#{icon_name}.png"
   puts 'OK.'
 rescue OpenURI::HTTPError, MiniMagick::Error => e
   puts "FAILED. Reason: #{e.message}"
