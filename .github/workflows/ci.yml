@@ -18,8 +18,6 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: read
-    env:
-      BUNDLE_WITHOUT: development
     steps:
       - uses: actions/checkout@v4
 

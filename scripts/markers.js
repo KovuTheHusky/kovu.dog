@@ -2,10 +2,15 @@
 import Spritesmith from "spritesmith";
 import fs from "fs/promises";
 import path from "path";
+import { fileURLToPath } from "url";
 import { promisify } from "util";
 
-const inputDir = "assets/images/markers";
-const outputFile = "sprite";
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+const ROOT_DIR = path.resolve(__dirname, "..");
+
+const inputDir = path.join(ROOT_DIR, "assets", "images", "markers");
+const outputFile = path.join(ROOT_DIR, "sprite");
 
 async function buildSprite() {
   try {

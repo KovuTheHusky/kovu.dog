@@ -24,7 +24,3 @@ gem "wdm", "~> 0.2", :install_if => Gem.win_platform?
 gem "logger"
 gem "webrick", "~> 1.9"
 gem "bigdecimal", "~> 4.1"
-
-group :development do
-  gem "mini_magick"
-end
