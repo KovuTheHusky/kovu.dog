@@ -1,9 +1,7 @@
 import fs from "fs";
 import path from "path";
-import { Readable } from "stream";
-import { pipeline } from "stream/promises";
+import { execFileSync } from "child_process";
 import { fileURLToPath } from "url";
-import unzipper from "unzipper";
 import Spritesmith from "spritesmith";
 import sharp from "sharp";
 
@@ -11,11 +9,11 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
 // --- CONFIG ---
-const REPO_URL =
-  "https://github.com/PokeAPI/sprites/archive/refs/heads/master.zip";
+const REPO_URL = "https://github.com/PokeAPI/sprites.git";
 const GO_LIST_URL = "https://pogoapi.net/api/v1/released_pokemon.json";
-const DIR_REGULAR = "sprites-master/sprites/pokemon/";
+const SPRITE_SUBDIR = "sprites/pokemon";
 
+const TEMP_REPO = path.join(__dirname, "temp_repo");
 const TEMP_RAW = path.join(__dirname, "temp_raw");
 const TEMP_PROCESSED = path.join(__dirname, "temp_processed");
 const OUTPUT_DIR = __dirname;
@@ -24,20 +22,57 @@ const DATA_FILE = path.join(__dirname, "_data", "pokemon.json");
 // UPDATED: Native grid size
 const TARGET_SIZE = 64;
 
-async function downloadRepo() {
-  if (fs.existsSync("repo.zip")) {
-    console.log("⚡️ repo.zip found, skipping download.");
-    return;
+function fetchRawImages() {
+  if (fs.existsSync(TEMP_REPO))
+    fs.rmSync(TEMP_REPO, { recursive: true, force: true });
+  if (fs.existsSync(TEMP_RAW))
+    fs.rmSync(TEMP_RAW, { recursive: true, force: true });
+  fs.mkdirSync(TEMP_RAW, { recursive: true });
+
+  console.log(`⬇️  Fetching PokeAPI (${SPRITE_SUBDIR}/*.png only)...`);
+  try {
+    execFileSync(
+      "git",
+      [
+        "clone",
+        "--depth=1",
+        "--filter=blob:none",
+        "--no-checkout",
+        "--progress",
+        REPO_URL,
+        TEMP_REPO,
+      ],
+      { stdio: "inherit" },
+    );
+    execFileSync(
+      "git",
+      [
+        "-C",
+        TEMP_REPO,
+        "sparse-checkout",
+        "set",
+        "--no-cone",
+        `/${SPRITE_SUBDIR}/*.png`,
+      ],
+      { stdio: "inherit" },
+    );
+    execFileSync("git", ["-C", TEMP_REPO, "checkout", "--progress"], {
+      stdio: "inherit",
+    });
+
+    const srcDir = path.join(TEMP_REPO, SPRITE_SUBDIR);
+    const files = fs
+      .readdirSync(srcDir)
+      .filter((f) => /^\d+\.png$/.test(f))
+      .sort();
+
+    for (const f of files) {
+      fs.renameSync(path.join(srcDir, f), path.join(TEMP_RAW, f));
+    }
+    console.log(`📦 Collected ${files.length} raw sprites.`);
+  } finally {
+    fs.rmSync(TEMP_REPO, { recursive: true, force: true });
   }
-  console.log("⬇️  Downloading PokeAPI...");
-  const response = await fetch(REPO_URL);
-  if (!response.ok) {
-    throw new Error(`Failed to download PokeAPI: ${response.status}`);
-  }
-  await pipeline(
-    Readable.fromWeb(response.body),
-    fs.createWriteStream("repo.zip"),
-  );
 }
 
 async function getReleasedIds() {
@@ -53,35 +88,6 @@ async function getReleasedIds() {
   }
 }
 
-async function extractRawImages(targetDirInZip) {
-  if (fs.existsSync(TEMP_RAW))
-    fs.rmSync(TEMP_RAW, { recursive: true, force: true });
-  fs.mkdirSync(TEMP_RAW, { recursive: true });
-
-  console.log(`📦 Extracting raw images...`);
-  return new Promise((resolve, reject) => {
-    fs.createReadStream("repo.zip")
-      .pipe(unzipper.Parse())
-      .on("entry", function (entry) {
-        if (
-          entry.path.startsWith(targetDirInZip) &&
-          entry.path.endsWith(".png")
-        ) {
-          const baseName = path.basename(entry.path);
-          if (/^\d+\.png$/.test(baseName)) {
-            entry.pipe(fs.createWriteStream(path.join(TEMP_RAW, baseName)));
-          } else {
-            entry.autodrain();
-          }
-        } else {
-          entry.autodrain();
-        }
-      })
-      .on("close", resolve)
-      .on("error", reject);
-  });
-}
-
 async function normalizeImages() {
   console.log(`✨ Normalizing images (Trim & Fit to ${TARGET_SIZE}px)...`);
   if (fs.existsSync(TEMP_PROCESSED))
@@ -94,7 +100,8 @@ async function normalizeImages() {
     .sort()
     .map((f) => path.join(TEMP_RAW, f));
 
-  for (const file of files) {
+  for (let i = 0; i < files.length; i++) {
+    const file = files[i];
     const name = path.basename(file);
     try {
       const image = sharp(file);
@@ -108,10 +115,16 @@ async function normalizeImages() {
           kernel: sharp.kernel.nearest,
         })
         .toFile(path.join(TEMP_PROCESSED, name));
+      if ((i + 1) % 25 === 0 || i + 1 === files.length) {
+        process.stdout.write(
+          `\r   Normalized ${i + 1}/${files.length} sprites...`,
+        );
+      }
     } catch (err) {
-      console.error(`Error processing ${name}:`, err);
+      console.error(`\nError processing ${name}:`, err);
     }
   }
+  process.stdout.write("\n");
 }
 
 async function generateSheet() {
@@ -176,6 +189,10 @@ async function updateJson(foundIds, releasedGoIds) {
       ? nameMap[id].charAt(0).toUpperCase() + nameMap[id].slice(1)
       : `Pokemon ${id}`;
 
+    officialName = officialName
+      .replace(/-female$/i, "♀")
+      .replace(/-male$/i, "♂");
+
     if (id === 29) officialName = "Nidoran♀";
     if (id === 32) officialName = "Nidoran♂";
     if (id === 122) officialName = "Mr. Mime";
@@ -192,11 +209,9 @@ async function updateJson(foundIds, releasedGoIds) {
 
 // --- RUN ---
 (async () => {
-  await downloadRepo();
+  // 1. Fetch only sprites/pokemon/*.png via git sparse-checkout
+  fetchRawImages();
   const releasedGoIds = await getReleasedIds();
-
-  // 1. Extract raw images
-  await extractRawImages(DIR_REGULAR);
 
   // 2. Process (Trim & Resize to 64px)
   await normalizeImages();
