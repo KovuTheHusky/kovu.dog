@@ -5,7 +5,7 @@ hostname: "kovu.dog"
 
 defaults:
   - scope:
-      path: "node_modules/**"
+      path: "assets/vendor/**"
     values:
       sitemap: false
 
@@ -29,23 +29,23 @@ node_modules:
     css: assets/vendor/css
   copy:
     - source: "@fortawesome/fontawesome-free/css"
-      target: node_modules/@fortawesome/fontawesome-free/css
+      target: assets/vendor/@fortawesome/fontawesome-free/css
     - source: "@fortawesome/fontawesome-free/webfonts"
-      target: node_modules/@fortawesome/fontawesome-free/webfonts
+      target: assets/vendor/@fortawesome/fontawesome-free/webfonts
     - source: "@primer/octicons/build/svg"
-      target: node_modules/@primer/octicons/build/svg
+      target: assets/vendor/@primer/octicons/build/svg
     - source: brand-icons/svg
-      target: node_modules/brand-icons/svg
+      target: assets/vendor/brand-icons/svg
     - source: circle-flags/flags
-      target: node_modules/circle-flags/flags
+      target: assets/vendor/circle-flags/flags
     - source: pokemon-medals/general
-      target: node_modules/pokemon-medals/general
+      target: assets/vendor/pokemon-medals/general
     - source: pokemon-medals/other
-      target: node_modules/pokemon-medals/other
+      target: assets/vendor/pokemon-medals/other
     - source: pokemon-medals/type
-      target: node_modules/pokemon-medals/type
+      target: assets/vendor/pokemon-medals/type
     - source: simple-icons/icons
-      target: node_modules/simple-icons/icons
+      target: assets/vendor/simple-icons/icons
 
 sass:
   load_paths:
