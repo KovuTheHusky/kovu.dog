@@ -10,7 +10,8 @@ const __dirname = path.dirname(__filename);
 const ROOT_DIR = path.resolve(__dirname, "..");
 
 const inputDir = path.join(ROOT_DIR, "assets", "images", "markers");
-const outputFile = path.join(ROOT_DIR, "sprite");
+const outputDir = path.join(ROOT_DIR, "assets", "sprites");
+const outputFile = path.join(outputDir, "sprite");
 
 async function buildSprite() {
   try {
@@ -47,6 +48,7 @@ async function buildSprite() {
     }
 
     // 4. Write the sprite image and the JSON file
+    await fs.mkdir(outputDir, { recursive: true });
     await fs.writeFile(`${outputFile}.png`, result.image);
     await fs.writeFile(`${outputFile}@2x.png`, result.image);
     await fs.writeFile(

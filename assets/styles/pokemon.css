@@ -1,6 +1,6 @@
 .pokemon-icon {
   display: inline-block;
-  background-image: url("/pokemon.png");
+  background-image: url("/assets/sprites/pokemon.png");
   background-repeat: no-repeat;
 }
 .pokemon-0 {

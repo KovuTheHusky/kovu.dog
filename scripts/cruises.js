@@ -212,12 +212,13 @@ async function build() {
     }
   }
 
+  fs.mkdirSync("assets/data", { recursive: true });
   fs.writeFileSync(
-    "cruises.geojson",
+    "assets/data/cruises.geojson",
     JSON.stringify({ type: "FeatureCollection", features }),
   );
   console.log(
-    `✅ Wrote ${portCount} port visits and ${legCount} legs (${routeHop ? "sea-routed" : "direct"}) to cruises.geojson.`,
+    `✅ Wrote ${portCount} port visits and ${legCount} legs (${routeHop ? "sea-routed" : "direct"}) to assets/data/cruises.geojson.`,
   );
 }
 

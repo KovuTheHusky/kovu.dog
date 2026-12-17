@@ -17,7 +17,8 @@ const SPRITE_SUBDIR = "sprites/pokemon";
 const TEMP_REPO = path.join(ROOT_DIR, "temp_repo");
 const TEMP_RAW = path.join(ROOT_DIR, "temp_raw");
 const TEMP_PROCESSED = path.join(ROOT_DIR, "temp_processed");
-const OUTPUT_DIR = ROOT_DIR;
+const SPRITE_DIR = path.join(ROOT_DIR, "assets", "sprites");
+const STYLE_DIR = path.join(ROOT_DIR, "assets", "styles");
 const DATA_FILE = path.join(ROOT_DIR, "_data", "pokemon.json");
 
 // UPDATED: Native grid size
@@ -140,10 +141,12 @@ async function generateSheet() {
     Spritesmith.run({ src: sprites, padding: 1 }, function (err, result) {
       if (err) return reject(err);
 
-      fs.writeFileSync(path.join(OUTPUT_DIR, `pokemon.png`), result.image);
+      fs.mkdirSync(SPRITE_DIR, { recursive: true });
+      fs.mkdirSync(STYLE_DIR, { recursive: true });
+      fs.writeFileSync(path.join(SPRITE_DIR, `pokemon.png`), result.image);
 
       // CSS now sets explicit 64px dimensions
-      let css = `.pokemon-icon { display: inline-block; background-image: url('/pokemon.png'); background-repeat: no-repeat; }\n`;
+      let css = `.pokemon-icon { display: inline-block; background-image: url('/assets/sprites/pokemon.png'); background-repeat: no-repeat; }\n`;
       const foundIds = [];
 
       Object.keys(result.coordinates).forEach((filePath) => {
@@ -153,7 +156,7 @@ async function generateSheet() {
         css += `.pokemon-${id} { background-position: -${x}px -${y}px; width: ${width}px; height: ${height}px; }\n`;
       });
 
-      fs.writeFileSync(path.join(OUTPUT_DIR, `pokemon.css`), css);
+      fs.writeFileSync(path.join(STYLE_DIR, `pokemon.css`), css);
       resolve(foundIds);
     });
   });

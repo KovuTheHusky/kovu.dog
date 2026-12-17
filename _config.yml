@@ -15,7 +15,6 @@ exclude:
   - bun.lock
   - Gemfile
   - Gemfile.lock
-  - marker.png
   - node_modules
   - package.json
   - README.md

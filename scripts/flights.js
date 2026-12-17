@@ -6,8 +6,8 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const ROOT_DIR = path.resolve(__dirname, "..");
 
-const FLIGHTS_PATH = path.join(ROOT_DIR, "flights.csv");
-const AIRPORTS_PATH = path.join(ROOT_DIR, "airports.json");
+const FLIGHTS_PATH = path.join(ROOT_DIR, "assets", "data", "flights.csv");
+const AIRPORTS_PATH = path.join(ROOT_DIR, "assets", "data", "airports.json");
 const OURAIRPORTS_URL =
   "https://davidmegginson.github.io/ourairports-data/airports.csv";
 const FORCE_REFRESH = process.argv.includes("--refresh");

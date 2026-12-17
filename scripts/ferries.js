@@ -58,15 +58,16 @@ async function build() {
     }
   }
 
+  fs.mkdirSync("assets/data", { recursive: true });
   fs.writeFileSync(
-    "ferries.geojson",
+    "assets/data/ferries.geojson",
     JSON.stringify({
       type: "FeatureCollection",
       features: [...terminalFeatures, ...routeFeatures],
     }),
   );
   console.log(
-    `✅ Wrote ${terminalFeatures.length} terminals and ${routeFeatures.length} routes to ferries.geojson.`,
+    `✅ Wrote ${terminalFeatures.length} terminals and ${routeFeatures.length} routes to assets/data/ferries.geojson.`,
   );
 }
 

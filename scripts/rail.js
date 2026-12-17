@@ -25,8 +25,9 @@ async function build() {
     },
   }));
 
+  fs.mkdirSync("assets/data", { recursive: true });
   fs.writeFileSync(
-    "stations.geojson",
+    "assets/data/stations.geojson",
     JSON.stringify({ type: "FeatureCollection", features: stationFeatures }),
   );
   console.log(`📍 Wrote ${stationFeatures.length} stations.`);
@@ -66,10 +67,12 @@ async function build() {
   }
 
   fs.writeFileSync(
-    "rail.geojson",
+    "assets/data/rail.geojson",
     JSON.stringify({ type: "FeatureCollection", features: routeFeatures }),
   );
-  console.log(`✅ Wrote ${routeFeatures.length} routes to rail.geojson.`);
+  console.log(
+    `✅ Wrote ${routeFeatures.length} routes to assets/data/rail.geojson.`,
+  );
 }
 
 build();

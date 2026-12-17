@@ -113,7 +113,7 @@ permalink: /travel
           tileSize: 256,
         },
       },
-      sprite: "https://{{ site.hostname }}/sprite",
+      sprite: "https://{{ site.hostname }}/assets/sprites/sprite",
       glyphs: "mapbox://fonts/mapbox/{fontstack}/{range}.pbf",
       layers: [
         {
@@ -273,7 +273,7 @@ permalink: /travel
   }
 
   async function getAirportDatabase() {
-    const response = await fetch("/airports.json");
+    const response = await fetch("/assets/data/airports.json");
     const airports = await response.json();
     return new Map(airports.map((airport) => [airport.iata_code, airport]));
   }
@@ -354,10 +354,10 @@ permalink: /travel
       stationsGeoJSON,
     ] = await Promise.all([
       getAirportDatabase(),
-      loadFlightRoutesFromCSV("/flights.csv"),
-      fetch("/cruises.geojson").then((r) => r.json()),
-      fetch("/ferries.geojson").then((r) => r.json()),
-      fetch("/stations.geojson").then((r) => r.json()),
+      loadFlightRoutesFromCSV("/assets/data/flights.csv"),
+      fetch("/assets/data/cruises.geojson").then((r) => r.json()),
+      fetch("/assets/data/ferries.geojson").then((r) => r.json()),
+      fetch("/assets/data/stations.geojson").then((r) => r.json()),
     ]);
 
     // --- 1. Process Cruise Data (Single Source, Live Past/Future Status) ---
@@ -601,7 +601,7 @@ permalink: /travel
     // Rail (4px solid base + 2px dark dashed ties)
     map.addSource("rail-data", {
       type: "geojson",
-      data: "/rail.geojson",
+      data: "/assets/data/rail.geojson",
     });
 
     map.addLayer({

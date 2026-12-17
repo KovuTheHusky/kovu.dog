@@ -10,7 +10,7 @@ const ROOT_DIR = path.resolve(__dirname, "..");
 
 const FOURSQUARE_SECRET = process.env.FOURSQUARE_SECRET;
 const API_VERSION = "20200303";
-const BASE_MARKER_PATH = path.join(ROOT_DIR, "marker.png");
+const BASE_MARKER_PATH = path.join(ROOT_DIR, "assets", "images", "marker.png");
 const OUTPUT_DIR = path.join(ROOT_DIR, "assets", "images", "markers");
 const CONCURRENCY = 12;
 
