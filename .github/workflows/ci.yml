@@ -18,6 +18,8 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: read
+    env:
+      BUNDLE_WITHOUT: development
     steps:
       - uses: actions/checkout@v4
 
@@ -35,8 +37,6 @@ jobs:
       - uses: ruby/setup-ruby@v1
         with:
           bundler-cache: true
-        env:
-          BUNDLE_WITHOUT: development
 
       - run: curl -fsSL "https://api.kovu.dog/projects.json" > _data/projects.json
 
