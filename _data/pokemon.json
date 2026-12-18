@@ -1107,7 +1107,7 @@
   {
     "id": 222,
     "name": "Corsola",
-    "caught": false
+    "caught": true
   },
   {
     "id": 223,
@@ -1757,7 +1757,7 @@
   {
     "id": 352,
     "name": "Kecleon",
-    "caught": false
+    "caught": true
   },
   {
     "id": 353,
@@ -1782,7 +1782,7 @@
   {
     "id": 357,
     "name": "Tropius",
-    "caught": false
+    "caught": true
   },
   {
     "id": 358,
@@ -2447,7 +2447,7 @@
   {
     "id": 492,
     "name": "Shaymin-land",
-    "caught": false
+    "caught": true
   },
   {
     "id": 494,
@@ -2537,7 +2537,7 @@
   {
     "id": 511,
     "name": "Pansage",
-    "caught": false
+    "caught": true
   },
   {
     "id": 512,
@@ -2547,7 +2547,7 @@
   {
     "id": 513,
     "name": "Pansear",
-    "caught": false
+    "caught": true
   },
   {
     "id": 514,
@@ -2567,12 +2567,12 @@
   {
     "id": 517,
     "name": "Munna",
-    "caught": false
+    "caught": true
   },
   {
     "id": 518,
     "name": "Musharna",
-    "caught": false
+    "caught": true
   },
   {
     "id": 519,
@@ -2787,7 +2787,7 @@
   {
     "id": 561,
     "name": "Sigilyph",
-    "caught": false
+    "caught": true
   },
   {
     "id": 562,
@@ -2802,7 +2802,7 @@
   {
     "id": 564,
     "name": "Tirtouga",
-    "caught": false
+    "caught": true
   },
   {
     "id": 565,
@@ -2832,7 +2832,7 @@
   {
     "id": 570,
     "name": "Zorua",
-    "caught": false
+    "caught": true
   },
   {
     "id": 571,
@@ -2912,12 +2912,12 @@
   {
     "id": 586,
     "name": "Sawsbuck",
-    "caught": true
+    "caught": false
   },
   {
     "id": 587,
     "name": "Emolga",
-    "caught": false
+    "caught": true
   },
   {
     "id": 588,
@@ -2997,7 +2997,7 @@
   {
     "id": 603,
     "name": "Eelektrik",
-    "caught": false
+    "caught": true
   },
   {
     "id": 604,
@@ -3032,7 +3032,7 @@
   {
     "id": 610,
     "name": "Axew",
-    "caught": false
+    "caught": true
   },
   {
     "id": 611,
@@ -3057,7 +3057,7 @@
   {
     "id": 615,
     "name": "Cryogonal",
-    "caught": false
+    "caught": true
   },
   {
     "id": 616,
@@ -3077,7 +3077,7 @@
   {
     "id": 619,
     "name": "Mienfoo",
-    "caught": false
+    "caught": true
   },
   {
     "id": 620,
@@ -3087,7 +3087,7 @@
   {
     "id": 621,
     "name": "Druddigon",
-    "caught": false
+    "caught": true
   },
   {
     "id": 622,
@@ -3102,7 +3102,7 @@
   {
     "id": 624,
     "name": "Pawniard",
-    "caught": false
+    "caught": true
   },
   {
     "id": 625,
@@ -3122,7 +3122,7 @@
   {
     "id": 628,
     "name": "Braviary",
-    "caught": false
+    "caught": true
   },
   {
     "id": 629,
@@ -3132,7 +3132,7 @@
   {
     "id": 630,
     "name": "Mandibuzz",
-    "caught": false
+    "caught": true
   },
   {
     "id": 631,
@@ -3157,12 +3157,12 @@
   {
     "id": 635,
     "name": "Hydreigon",
-    "caught": false
+    "caught": true
   },
   {
     "id": 636,
     "name": "Larvesta",
-    "caught": false
+    "caught": true
   },
   {
     "id": 637,
@@ -3192,7 +3192,7 @@
   {
     "id": 642,
     "name": "Thundurus-incarnate",
-    "caught": false
+    "caught": true
   },
   {
     "id": 643,
@@ -3222,7 +3222,7 @@
   {
     "id": 648,
     "name": "Meloetta-aria",
-    "caught": false
+    "caught": true
   },
   {
     "id": 649,
@@ -3232,72 +3232,72 @@
   {
     "id": 650,
     "name": "Chespin",
-    "caught": false
+    "caught": true
   },
   {
     "id": 651,
     "name": "Quilladin",
-    "caught": false
+    "caught": true
   },
   {
     "id": 652,
     "name": "Chesnaught",
-    "caught": false
+    "caught": true
   },
   {
     "id": 653,
     "name": "Fennekin",
-    "caught": false
+    "caught": true
   },
   {
     "id": 654,
     "name": "Braixen",
-    "caught": false
+    "caught": true
   },
   {
     "id": 655,
     "name": "Delphox",
-    "caught": false
+    "caught": true
   },
   {
     "id": 656,
     "name": "Froakie",
-    "caught": false
+    "caught": true
   },
   {
     "id": 657,
     "name": "Frogadier",
-    "caught": false
+    "caught": true
   },
   {
     "id": 658,
     "name": "Greninja",
-    "caught": false
+    "caught": true
   },
   {
     "id": 659,
     "name": "Bunnelby",
-    "caught": false
+    "caught": true
   },
   {
     "id": 660,
     "name": "Diggersby",
-    "caught": false
+    "caught": true
   },
   {
     "id": 661,
     "name": "Fletchling",
-    "caught": false
+    "caught": true
   },
   {
     "id": 662,
     "name": "Fletchinder",
-    "caught": false
+    "caught": true
   },
   {
     "id": 663,
     "name": "Talonflame",
-    "caught": false
+    "caught": true
   },
   {
     "id": 664,
@@ -3317,17 +3317,17 @@
   {
     "id": 667,
     "name": "Litleo",
-    "caught": false
+    "caught": true
   },
   {
     "id": 668,
     "name": "Pyroar♂",
-    "caught": false
+    "caught": true
   },
   {
     "id": 669,
     "name": "Flabebe",
-    "caught": false
+    "caught": true
   },
   {
     "id": 670,
@@ -3342,7 +3342,7 @@
   {
     "id": 672,
     "name": "Skiddo",
-    "caught": false
+    "caught": true
   },
   {
     "id": 673,
@@ -3352,7 +3352,7 @@
   {
     "id": 674,
     "name": "Pancham",
-    "caught": false
+    "caught": true
   },
   {
     "id": 675,
@@ -3362,12 +3362,12 @@
   {
     "id": 676,
     "name": "Furfrou",
-    "caught": false
+    "caught": true
   },
   {
     "id": 677,
     "name": "Espurr",
-    "caught": false
+    "caught": true
   },
   {
     "id": 678,
@@ -3392,7 +3392,7 @@
   {
     "id": 682,
     "name": "Spritzee",
-    "caught": false
+    "caught": true
   },
   {
     "id": 683,
@@ -3402,7 +3402,7 @@
   {
     "id": 684,
     "name": "Swirlix",
-    "caught": false
+    "caught": true
   },
   {
     "id": 685,
@@ -3412,7 +3412,7 @@
   {
     "id": 686,
     "name": "Inkay",
-    "caught": false
+    "caught": true
   },
   {
     "id": 687,
@@ -3422,7 +3422,7 @@
   {
     "id": 688,
     "name": "Binacle",
-    "caught": false
+    "caught": true
   },
   {
     "id": 689,
@@ -3432,17 +3432,17 @@
   {
     "id": 690,
     "name": "Skrelp",
-    "caught": false
+    "caught": true
   },
   {
     "id": 691,
     "name": "Dragalge",
-    "caught": false
+    "caught": true
   },
   {
     "id": 692,
     "name": "Clauncher",
-    "caught": false
+    "caught": true
   },
   {
     "id": 693,
@@ -3452,7 +3452,7 @@
   {
     "id": 694,
     "name": "Helioptile",
-    "caught": false
+    "caught": true
   },
   {
     "id": 695,
@@ -3462,17 +3462,17 @@
   {
     "id": 696,
     "name": "Tyrunt",
-    "caught": false
+    "caught": true
   },
   {
     "id": 697,
     "name": "Tyrantrum",
-    "caught": false
+    "caught": true
   },
   {
     "id": 698,
     "name": "Amaura",
-    "caught": false
+    "caught": true
   },
   {
     "id": 699,
@@ -3487,22 +3487,22 @@
   {
     "id": 701,
     "name": "Hawlucha",
-    "caught": false
+    "caught": true
   },
   {
     "id": 702,
     "name": "Dedenne",
-    "caught": false
+    "caught": true
   },
   {
     "id": 703,
     "name": "Carbink",
-    "caught": false
+    "caught": true
   },
   {
     "id": 704,
     "name": "Goomy",
-    "caught": false
+    "caught": true
   },
   {
     "id": 705,
@@ -3522,7 +3522,7 @@
   {
     "id": 708,
     "name": "Phantump",
-    "caught": false
+    "caught": true
   },
   {
     "id": 709,
@@ -3532,7 +3532,7 @@
   {
     "id": 710,
     "name": "Pumpkaboo-average",
-    "caught": false
+    "caught": true
   },
   {
     "id": 711,
@@ -3542,7 +3542,7 @@
   {
     "id": 712,
     "name": "Bergmite",
-    "caught": false
+    "caught": true
   },
   {
     "id": 713,
@@ -3552,7 +3552,7 @@
   {
     "id": 714,
     "name": "Noibat",
-    "caught": false
+    "caught": true
   },
   {
     "id": 715,
@@ -3562,22 +3562,22 @@
   {
     "id": 716,
     "name": "Xerneas",
-    "caught": false
+    "caught": true
   },
   {
     "id": 717,
     "name": "Yveltal",
-    "caught": false
+    "caught": true
   },
   {
     "id": 718,
     "name": "Zygarde-50",
-    "caught": false
+    "caught": true
   },
   {
     "id": 719,
     "name": "Diancie",
-    "caught": false
+    "caught": true
   },
   {
     "id": 720,
@@ -3592,7 +3592,7 @@
   {
     "id": 722,
     "name": "Rowlet",
-    "caught": false
+    "caught": true
   },
   {
     "id": 723,
@@ -3607,7 +3607,7 @@
   {
     "id": 725,
     "name": "Litten",
-    "caught": false
+    "caught": true
   },
   {
     "id": 726,
@@ -3622,7 +3622,7 @@
   {
     "id": 728,
     "name": "Popplio",
-    "caught": false
+    "caught": true
   },
   {
     "id": 729,
@@ -3637,7 +3637,7 @@
   {
     "id": 731,
     "name": "Pikipek",
-    "caught": false
+    "caught": true
   },
   {
     "id": 732,
@@ -3652,7 +3652,7 @@
   {
     "id": 734,
     "name": "Yungoos",
-    "caught": false
+    "caught": true
   },
   {
     "id": 735,
@@ -3662,7 +3662,7 @@
   {
     "id": 736,
     "name": "Grubbin",
-    "caught": false
+    "caught": true
   },
   {
     "id": 737,
@@ -3687,12 +3687,12 @@
   {
     "id": 741,
     "name": "Oricorio-baile",
-    "caught": false
+    "caught": true
   },
   {
     "id": 742,
     "name": "Cutiefly",
-    "caught": false
+    "caught": true
   },
   {
     "id": 743,
@@ -3702,7 +3702,7 @@
   {
     "id": 744,
     "name": "Rockruff",
-    "caught": false
+    "caught": true
   },
   {
     "id": 745,
@@ -3712,7 +3712,7 @@
   {
     "id": 747,
     "name": "Mareanie",
-    "caught": false
+    "caught": true
   },
   {
     "id": 748,
@@ -3722,7 +3722,7 @@
   {
     "id": 749,
     "name": "Mudbray",
-    "caught": false
+    "caught": true
   },
   {
     "id": 750,
@@ -3732,7 +3732,7 @@
   {
     "id": 751,
     "name": "Dewpider",
-    "caught": false
+    "caught": true
   },
   {
     "id": 752,
@@ -3742,7 +3742,7 @@
   {
     "id": 753,
     "name": "Fomantis",
-    "caught": false
+    "caught": true
   },
   {
     "id": 754,
@@ -3752,7 +3752,7 @@
   {
     "id": 755,
     "name": "Morelull",
-    "caught": false
+    "caught": true
   },
   {
     "id": 756,
@@ -3772,7 +3772,7 @@
   {
     "id": 759,
     "name": "Stufful",
-    "caught": false
+    "caught": true
   },
   {
     "id": 760,
@@ -3782,7 +3782,7 @@
   {
     "id": 761,
     "name": "Bounsweet",
-    "caught": false
+    "caught": true
   },
   {
     "id": 762,
@@ -3802,7 +3802,7 @@
   {
     "id": 765,
     "name": "Oranguru",
-    "caught": false
+    "caught": true
   },
   {
     "id": 766,
@@ -3812,7 +3812,7 @@
   {
     "id": 767,
     "name": "Wimpod",
-    "caught": false
+    "caught": true
   },
   {
     "id": 768,
@@ -3822,7 +3822,7 @@
   {
     "id": 769,
     "name": "Sandygast",
-    "caught": false
+    "caught": true
   },
   {
     "id": 770,
@@ -3832,17 +3832,17 @@
   {
     "id": 775,
     "name": "Komala",
-    "caught": false
+    "caught": true
   },
   {
     "id": 776,
     "name": "Turtonator",
-    "caught": false
+    "caught": true
   },
   {
     "id": 777,
     "name": "Togedemaru",
-    "caught": false
+    "caught": true
   },
   {
     "id": 779,
@@ -3852,7 +3852,7 @@
   {
     "id": 780,
     "name": "Drampa",
-    "caught": false
+    "caught": true
   },
   {
     "id": 781,
@@ -3862,7 +3862,7 @@
   {
     "id": 782,
     "name": "Jangmo-o",
-    "caught": false
+    "caught": true
   },
   {
     "id": 783,
@@ -3897,7 +3897,7 @@
   {
     "id": 789,
     "name": "Cosmog",
-    "caught": false
+    "caught": true
   },
   {
     "id": 790,
@@ -3917,7 +3917,7 @@
   {
     "id": 793,
     "name": "Nihilego",
-    "caught": false
+    "caught": true
   },
   {
     "id": 794,
@@ -3962,7 +3962,7 @@
   {
     "id": 803,
     "name": "Poipole",
-    "caught": false
+    "caught": true
   },
   {
     "id": 804,
@@ -3992,7 +3992,7 @@
   {
     "id": 810,
     "name": "Grookey",
-    "caught": false
+    "caught": true
   },
   {
     "id": 811,
@@ -4007,7 +4007,7 @@
   {
     "id": 813,
     "name": "Scorbunny",
-    "caught": false
+    "caught": true
   },
   {
     "id": 814,
@@ -4022,7 +4022,7 @@
   {
     "id": 816,
     "name": "Sobble",
-    "caught": false
+    "caught": true
   },
   {
     "id": 817,
@@ -4037,7 +4037,7 @@
   {
     "id": 819,
     "name": "Skwovet",
-    "caught": false
+    "caught": true
   },
   {
     "id": 820,
@@ -4047,7 +4047,7 @@
   {
     "id": 821,
     "name": "Rookidee",
-    "caught": false
+    "caught": true
   },
   {
     "id": 822,
@@ -4062,7 +4062,7 @@
   {
     "id": 827,
     "name": "Nickit",
-    "caught": false
+    "caught": true
   },
   {
     "id": 828,
@@ -4072,7 +4072,7 @@
   {
     "id": 829,
     "name": "Gossifleur",
-    "caught": false
+    "caught": true
   },
   {
     "id": 830,
@@ -4082,7 +4082,7 @@
   {
     "id": 831,
     "name": "Wooloo",
-    "caught": false
+    "caught": true
   },
   {
     "id": 832,
@@ -4092,7 +4092,7 @@
   {
     "id": 835,
     "name": "Yamper",
-    "caught": false
+    "caught": true
   },
   {
     "id": 836,
@@ -4117,7 +4117,7 @@
   {
     "id": 840,
     "name": "Applin",
-    "caught": false
+    "caught": true
   },
   {
     "id": 841,
@@ -4147,7 +4147,7 @@
   {
     "id": 852,
     "name": "Clobbopus",
-    "caught": false
+    "caught": true
   },
   {
     "id": 853,
@@ -4162,7 +4162,7 @@
   {
     "id": 856,
     "name": "Hatenna",
-    "caught": false
+    "caught": true
   },
   {
     "id": 857,
@@ -4197,7 +4197,7 @@
   {
     "id": 863,
     "name": "Perrserker",
-    "caught": false
+    "caught": true
   },
   {
     "id": 864,
@@ -4212,7 +4212,7 @@
   {
     "id": 866,
     "name": "Mr-rime",
-    "caught": false
+    "caught": true
   },
   {
     "id": 867,
@@ -4222,12 +4222,12 @@
   {
     "id": 870,
     "name": "Falinks",
-    "caught": false
+    "caught": true
   },
   {
     "id": 872,
     "name": "Snom",
-    "caught": false
+    "caught": true
   },
   {
     "id": 873,
@@ -4242,7 +4242,7 @@
   {
     "id": 876,
     "name": "Indeedee♂",
-    "caught": false
+    "caught": true
   },
   {
     "id": 877,
@@ -4307,7 +4307,7 @@
   {
     "id": 895,
     "name": "Regidrago",
-    "caught": false
+    "caught": true
   },
   {
     "id": 899,
@@ -4342,7 +4342,7 @@
   {
     "id": 906,
     "name": "Sprigatito",
-    "caught": false
+    "caught": true
   },
   {
     "id": 907,
@@ -4357,7 +4357,7 @@
   {
     "id": 909,
     "name": "Fuecoco",
-    "caught": false
+    "caught": true
   },
   {
     "id": 910,
@@ -4372,7 +4372,7 @@
   {
     "id": 912,
     "name": "Quaxly",
-    "caught": false
+    "caught": true
   },
   {
     "id": 913,
@@ -4387,12 +4387,12 @@
   {
     "id": 915,
     "name": "Lechonk",
-    "caught": false
+    "caught": true
   },
   {
     "id": 916,
     "name": "Oinkologne♂",
-    "caught": false
+    "caught": true
   },
   {
     "id": 917,
@@ -4407,7 +4407,7 @@
   {
     "id": 919,
     "name": "Nymble",
-    "caught": false
+    "caught": true
   },
   {
     "id": 920,
@@ -4417,7 +4417,7 @@
   {
     "id": 921,
     "name": "Pawmi",
-    "caught": false
+    "caught": true
   },
   {
     "id": 922,
@@ -4442,7 +4442,7 @@
   {
     "id": 926,
     "name": "Fidough",
-    "caught": false
+    "caught": true
   },
   {
     "id": 927,
@@ -4452,7 +4452,7 @@
   {
     "id": 928,
     "name": "Smoliv",
-    "caught": false
+    "caught": true
   },
   {
     "id": 929,
@@ -4467,7 +4467,7 @@
   {
     "id": 932,
     "name": "Nacli",
-    "caught": false
+    "caught": true
   },
   {
     "id": 933,
@@ -4482,7 +4482,7 @@
   {
     "id": 935,
     "name": "Charcadet",
-    "caught": false
+    "caught": true
   },
   {
     "id": 936,
@@ -4507,7 +4507,7 @@
   {
     "id": 940,
     "name": "Wattrel",
-    "caught": false
+    "caught": true
   },
   {
     "id": 941,
@@ -4542,7 +4542,7 @@
   {
     "id": 957,
     "name": "Tinkatink",
-    "caught": false
+    "caught": true
   },
   {
     "id": 958,
@@ -4557,7 +4557,7 @@
   {
     "id": 960,
     "name": "Wiglett",
-    "caught": false
+    "caught": true
   },
   {
     "id": 961,
@@ -4582,7 +4582,7 @@
   {
     "id": 969,
     "name": "Glimmet",
-    "caught": false
+    "caught": true
   },
   {
     "id": 970,
@@ -4592,7 +4592,7 @@
   {
     "id": 971,
     "name": "Greavard",
-    "caught": false
+    "caught": true
   },
   {
     "id": 972,
@@ -4602,7 +4602,7 @@
   {
     "id": 974,
     "name": "Cetoddle",
-    "caught": false
+    "caught": true
   },
   {
     "id": 975,
