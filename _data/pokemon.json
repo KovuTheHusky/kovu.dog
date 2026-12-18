@@ -3830,6 +3830,16 @@
     "caught": false
   },
   {
+    "id": 771,
+    "name": "Pyukumuku",
+    "caught": false
+  },
+  {
+    "id": 774,
+    "name": "Minior-red-meteor",
+    "caught": true
+  },
+  {
     "id": 775,
     "name": "Komala",
     "caught": true
@@ -3843,6 +3853,11 @@
     "id": 777,
     "name": "Togedemaru",
     "caught": true
+  },
+  {
+    "id": 778,
+    "name": "Mimikyu-disguised",
+    "caught": false
   },
   {
     "id": 779,
@@ -3980,6 +3995,11 @@
     "caught": false
   },
   {
+    "id": 807,
+    "name": "Zeraora",
+    "caught": false
+  },
+  {
     "id": 808,
     "name": "Meltan",
     "caught": true
@@ -4060,6 +4080,21 @@
     "caught": false
   },
   {
+    "id": 824,
+    "name": "Blipbug",
+    "caught": false
+  },
+  {
+    "id": 825,
+    "name": "Dottler",
+    "caught": false
+  },
+  {
+    "id": 826,
+    "name": "Orbeetle",
+    "caught": false
+  },
+  {
     "id": 827,
     "name": "Nickit",
     "caught": true
@@ -4130,8 +4165,38 @@
     "caught": false
   },
   {
+    "id": 843,
+    "name": "Silicobra",
+    "caught": false
+  },
+  {
+    "id": 844,
+    "name": "Sandaconda",
+    "caught": false
+  },
+  {
     "id": 845,
     "name": "Cramorant",
+    "caught": false
+  },
+  {
+    "id": 846,
+    "name": "Arrokuda",
+    "caught": false
+  },
+  {
+    "id": 847,
+    "name": "Barraskewda",
+    "caught": false
+  },
+  {
+    "id": 848,
+    "name": "Toxel",
+    "caught": false
+  },
+  {
+    "id": 849,
+    "name": "Toxtricity-amped",
     "caught": false
   },
   {
@@ -4153,6 +4218,11 @@
     "id": 853,
     "name": "Grapploct",
     "caught": false
+  },
+  {
+    "id": 854,
+    "name": "Sinistea",
+    "caught": true
   },
   {
     "id": 855,
@@ -4465,6 +4535,11 @@
     "caught": false
   },
   {
+    "id": 931,
+    "name": "Squawkabilly-green-plumage",
+    "caught": true
+  },
+  {
     "id": 932,
     "name": "Nacli",
     "caught": true
@@ -4515,6 +4590,16 @@
     "caught": false
   },
   {
+    "id": 942,
+    "name": "Maschiff",
+    "caught": false
+  },
+  {
+    "id": 943,
+    "name": "Mabosstiff",
+    "caught": false
+  },
+  {
     "id": 944,
     "name": "Shroodle",
     "caught": false
@@ -4522,6 +4607,16 @@
   {
     "id": 945,
     "name": "Grafaiai",
+    "caught": false
+  },
+  {
+    "id": 946,
+    "name": "Bramblin",
+    "caught": false
+  },
+  {
+    "id": 947,
+    "name": "Brambleghast",
     "caught": false
   },
   {
@@ -4537,6 +4632,16 @@
   {
     "id": 950,
     "name": "Klawf",
+    "caught": false
+  },
+  {
+    "id": 955,
+    "name": "Flittle",
+    "caught": true
+  },
+  {
+    "id": 956,
+    "name": "Espathra",
     "caught": false
   },
   {
@@ -4580,6 +4685,11 @@
     "caught": false
   },
   {
+    "id": 968,
+    "name": "Orthworm",
+    "caught": false
+  },
+  {
     "id": 969,
     "name": "Glimmet",
     "caught": true
@@ -4598,6 +4708,11 @@
     "id": 972,
     "name": "Houndstone",
     "caught": false
+  },
+  {
+    "id": 973,
+    "name": "Flamigo",
+    "caught": true
   },
   {
     "id": 974,
