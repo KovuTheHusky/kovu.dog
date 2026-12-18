@@ -12,6 +12,8 @@ const ROOT_DIR = path.resolve(__dirname, "..");
 // --- CONFIG ---
 const REPO_URL = "https://github.com/PokeAPI/sprites.git";
 const GO_LIST_URL = "https://pogoapi.net/api/v1/released_pokemon.json";
+const PVPOKE_LIST_URL =
+  "https://raw.githubusercontent.com/pvpoke/pvpoke/master/src/data/gamemaster/pokemon.json";
 const SPRITE_SUBDIR = "sprites/pokemon";
 
 const TEMP_REPO = path.join(ROOT_DIR, "temp_repo");
@@ -79,15 +81,25 @@ function fetchRawImages() {
 
 async function getReleasedIds() {
   console.log("📡 Fetching Pokemon GO release list...");
+  const ids = new Set();
+
   try {
     const response = await fetch(GO_LIST_URL);
-    if (!response.ok) return null;
-    const data = await response.json();
-    const ids = Object.keys(data).map((id) => parseInt(id));
-    return new Set(ids);
-  } catch (e) {
-    return null;
-  }
+    if (response.ok) {
+      const data = await response.json();
+      Object.keys(data).forEach((id) => ids.add(parseInt(id)));
+    }
+  } catch (e) {}
+
+  try {
+    const response = await fetch(PVPOKE_LIST_URL);
+    if (response.ok) {
+      const data = await response.json();
+      data.filter((p) => p.released && p.dex).forEach((p) => ids.add(p.dex));
+    }
+  } catch (e) {}
+
+  return ids.size > 0 ? ids : null;
 }
 
 async function normalizeImages() {
