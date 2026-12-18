@@ -95,7 +95,7 @@ divided_by: all_pokemon.size | round %}
     >
   </div>
 
-  <div class="pokemon">
+  <div class="pokemon pokemon-pokedex">
     <h3>Pokédex</h3>
     <div class="grid grid-pokemon">
       {% for pokemon in site.data.pokemon %}
@@ -165,9 +165,9 @@ divided_by: all_pokemon.size | round %}
   function filter_all(caughtStatus) {
     $("#filter-caught").html(" " + caughtStatus + " ");
 
-    var $all = $(".grid-pokemon > div");
-    var $caught = $(".c");
-    var $notCaught = $(".n");
+    var $all = $(".pokemon-pokedex .grid-pokemon > div");
+    var $caught = $all.filter(".c");
+    var $notCaught = $all.filter(".n");
 
     if (caughtStatus == "all") {
       $all.show();
