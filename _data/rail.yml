@@ -142,6 +142,10 @@ stations:
     name: Newark Liberty International Airport
     flagId: us-nj
     coordinates: [-74.190556, 40.704444]
+  - code: TRE
+    name: Trenton Transit Center
+    flagId: us-nj
+    coordinates: [-74.753901, 40.218533]
 
   # US - Metro-North
   - code: GCT
@@ -308,6 +312,16 @@ routes:
       relation_id: 3345660
 
   # US - NJ Transit (Commuter)
+  - id: njt-nec-trenton
+    operator: NJ Transit
+    route: Trenton - New York Penn
+    tier: commuter
+    from: TRE
+    to: NYP
+    source:
+      type: osm_relation
+      relation_id: 9795465
+
   - id: njt-njcl-woodbridge
     operator: NJ Transit
     route: New York Penn - Woodbridge
