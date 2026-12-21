@@ -4,32 +4,33 @@ ports:
     name: Port of Whittier
     state: AK
     country: US
-    coordinates: [-148.701389, 60.776111]
+    coordinates: [-148.698035, 60.778525]
   - code: HBG
     name: Hubbard Glacier
     state: AK
     country: US
-    coordinates: [-139.370833, 60.313889]
+    coordinates: [-139.57, 59.961944]
   - code: ISP
     name: Icy Strait Point
     state: AK
     country: US
-    coordinates: [-135.4632, 58.12933]
+    coordinates: [-135.465547, 58.133566]
   - code: JNU
     name: Juneau
     state: AK
     country: US
-    coordinates: [-134.416111, 58.3]
+    coordinates: [-134.397784, 58.288974]
   - code: SGY
     name: Skagway
     state: AK
     country: US
-    coordinates: [-135.313889, 59.458333]
+    coordinates: [-135.323798, 59.450619]
   - code: KTN
     name: Ketchikan
     state: AK
     country: US
-    coordinates: [-131.648, 55.342]
+    skip_wpi_check: true
+    coordinates: [-131.729681, 55.404078]
   - code: INP
     name: Inside Passage
     state: AK
@@ -39,49 +40,49 @@ ports:
     name: Port of Vancouver
     state: BC
     country: CA
-    coordinates: [-123.120833, 49.276944]
+    coordinates: [-123.110609, 49.288752]
 
   # Florida & Caribbean
   - code: MIA
     name: Port Miami
     state: FL
     country: US
-    coordinates: [-80.171111, 25.774167]
+    coordinates: [-80.164891, 25.774405]
   - code: PCV
     name: Port Canaveral
     state: FL
     country: US
-    coordinates: [-80.61, 28.41]
+    coordinates: [-80.628411, 28.411176]
   - code: GSC
     name: Great Stirrup Cay
     country: BS
-    coordinates: [-77.9, 25.833333]
+    coordinates: [-77.907231, 25.827114]
   - code: POP
     name: Puerto Plata
     country: DO
-    coordinates: [-70.683333, 19.8]
+    coordinates: [-70.700822, 19.800987]
   - code: STT
     name: Saint Thomas
     country: VI
-    locode: VISTT
-    coordinates: [-64.916667, 18.333333]
+    locode: VICHA
+    coordinates: [-64.922667, 18.332501]
   - code: TOR
     name: Tortola
     country: VG
     locode: VGRAD
-    coordinates: [-64.618056, 18.423333]
+    coordinates: [-64.613028, 18.42227]
   - code: MBJ
     name: Montego Bay
     country: JM
-    coordinates: [-77.916667, 18.466667]
+    coordinates: [-77.940179, 18.459419]
   - code: GCM
     name: George Town
     country: KY
-    coordinates: [-81.381667, 19.296389]
+    coordinates: [-81.384151, 19.295343]
   - code: CZM
     name: Cozumel
     country: MX
-    coordinates: [-86.954, 20.5086]
+    coordinates: [-86.956088, 20.509435]
 
 cruises:
   - vessel: "Norwegian Jade"
