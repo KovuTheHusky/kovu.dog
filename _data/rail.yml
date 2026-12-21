@@ -112,6 +112,10 @@ stations:
     coordinates: [4.9005805, 52.378901]
 
   # Europe - Scandinavia
+  - code: KH
+    name: Copenhagen Central Station
+    flagId: dk
+    coordinates: [12.565374, 55.672453]
   - code: CPH
     name: Copenhagen Airport (Kastrup)
     flagId: dk
@@ -301,6 +305,16 @@ routes:
       relation_id: 21156462
 
   # Europe - Scandinavia
+  - id: oresundstag-cph-kbh
+    operator: Øresundståg
+    route: Copenhagen Airport - København H
+    tier: intercity
+    from: CPH
+    to: KH
+    source:
+      type: osm_relation
+      relation_id: 3345660
+
   - id: oresundstag-cph-triangeln
     operator: Øresundståg
     route: Copenhagen Airport - Malmö Triangeln
