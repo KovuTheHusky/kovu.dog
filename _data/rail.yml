@@ -85,6 +85,16 @@ stations:
     flagId: us-ct
     coordinates: [-72.627460, 41.932800]
 
+  # US - SEPTA
+  - code: PHLA
+    name: Philadelphia International Airport (Terminal A)
+    flagId: us-pa
+    coordinates: [-75.246433, 39.875981]
+  - code: SUB
+    name: Suburban Station
+    flagId: us-pa
+    coordinates: [-75.167369, 39.954203]
+
   # Europe
   - code: STP
     name: London St Pancras International
@@ -95,19 +105,19 @@ stations:
     flagId: fr
     coordinates: [2.3549733, 48.8804003]
   - code: ZYR
-    name: Bruxelles-Midi / Brussel-Zuid
+    name: Brussels South
     flagId: be
     coordinates: [4.3360541, 50.8357755]
   - code: ANR
-    name: Antwerpen-Centraal
+    name: Antwerp Central Station
     flagId: be
     coordinates: [4.421446, 51.2172]
   - code: ASDZ
-    name: Amsterdam Zuid
+    name: Amsterdam South
     flagId: nl
     coordinates: [4.8732158, 52.3389524]
   - code: ASD
-    name: Amsterdam Centraal
+    name: Amsterdam Central Station
     flagId: nl
     coordinates: [4.9005805, 52.378901]
 
@@ -307,7 +317,7 @@ routes:
   # Europe - Scandinavia
   - id: oresundstag-cph-kbh
     operator: Øresundståg
-    route: Copenhagen Airport - København H
+    route: Copenhagen Airport - Copenhagen Central
     tier: intercity
     from: CPH
     to: KH
@@ -404,10 +414,21 @@ routes:
       type: osm_relation
       relation_id: 9704911
 
+  # US - SEPTA (Commuter)
+  - id: septa-airport-line
+    operator: SEPTA
+    route: Philadelphia International Airport - Suburban Station
+    tier: commuter
+    from: PHLA
+    to: SUB
+    source:
+      type: osm_relation
+      relation_id: 12347731
+
   # Europe
   - id: eurostar-london-brussels
     operator: Eurostar
-    route: London - Brussels Midi
+    route: London - Brussels South
     from: STP
     to: ZYR
     source:
@@ -416,7 +437,7 @@ routes:
 
   - id: eurostar-amsterdam-brussels
     operator: Eurostar
-    route: Amsterdam Centraal - Brussels Midi
+    route: Amsterdam Central - Brussels South
     from: ASD
     to: ZYR
     source:
@@ -425,7 +446,7 @@ routes:
 
   - id: ouigo-brussels-paris
     operator: OUIGO
-    route: Brussels Midi - Paris Nord
+    route: Brussels South - Paris Gare du Nord
     from: ZYR
     to: XPG
     source:
@@ -434,7 +455,7 @@ routes:
 
   - id: ns-brussels-amsterdam-zuid
     operator: NS International / EuroCity Direct
-    route: Brussels Midi - Amsterdam Zuid
+    route: Brussels South - Amsterdam South
     from: ZYR
     to: ASDZ
     source:

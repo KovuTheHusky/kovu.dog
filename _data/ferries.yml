@@ -75,7 +75,7 @@ terminals:
 
   # Amsterdam - GVB
   - code: ASD
-    name: Amsterdam Centraal Ferry Terminal
+    name: Amsterdam Central Ferry Terminal
     flagId: nl
     coordinates: [4.899192, 52.380846]
   - code: NDSM
@@ -161,7 +161,7 @@ routes:
 
   - id: ferry-amsterdam-ndsm
     operator: GVB
-    route: F4 (Amsterdam Centraal - NDSM)
+    route: F4 (Amsterdam Central - NDSM)
     from: ASD
     to: NDSM
     source:
