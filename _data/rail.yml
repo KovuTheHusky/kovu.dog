@@ -152,6 +152,14 @@ stations:
     name: Harlem-125th Street
     flagId: us-ny
     coordinates: [-73.939000, 40.805200]
+  - code: RVD
+    name: Riverdale
+    flagId: us-ny
+    coordinates: [-73.913682, 40.904631]
+  - code: HTD
+    name: Hartsdale
+    flagId: us-ny
+    coordinates: [-73.795569, 41.011048]
   - code: PCT
     name: Port Chester
     flagId: us-ny
@@ -336,6 +344,26 @@ routes:
     source:
       type: osm_relation
       relation_id: 1260624
+
+  - id: mnr-hudson-riverdale
+    operator: Metro-North Railroad
+    route: Grand Central - Riverdale
+    tier: commuter
+    from: GCT
+    to: RVD
+    source:
+      type: osm_relation
+      relation_id: 1186686
+
+  - id: mnr-harlem-hartsdale
+    operator: Metro-North Railroad
+    route: Grand Central - Hartsdale
+    tier: commuter
+    from: GCT
+    to: HTD
+    source:
+      type: osm_relation
+      relation_id: 1158719
 
   # US - CTrail (Commuter)
   - id: ctrail-hartford-line
