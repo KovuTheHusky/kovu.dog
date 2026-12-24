@@ -27,7 +27,7 @@
         "@shopify/prettier-plugin-liquid": "^1.11.9",
         "js-yaml": "^5.6.1",
         "prettier": "^3.10.3",
-        "searoute-ts": "^2.3.1",
+        "searoute-ts": "^2.3.2",
         "sharp": "^0.35.6",
         "spritesmith": "^3.5.1",
       },
@@ -318,7 +318,7 @@
 
     "pngjs-nozlib": ["pngjs-nozlib@1.0.0", "", {}, "sha512-N1PggqLp9xDqwAoKvGohmZ3m4/N9xpY0nDZivFqQLcpLHmliHnCp9BuNCsOeqHWMuEEgFjpEaq9dZq6RZyy0fA=="],
 
-    "pokemon-medals": ["pokemon-medals@github:KovuTheHusky/pokemon-medals#57e7c57", {}, "KovuTheHusky-pokemon-medals-57e7c57", "sha512-cWIpOCTqMVfUhNFfFzlGhklu9VtB9yLO9EYXlGUktlZ5UcXQSRNTttIDj1b+Aq4XaHATCxzsF4uCawugKgER9w=="],
+    "pokemon-medals": ["pokemon-medals@github:KovuTheHusky/pokemon-medals#089b531", {}, "KovuTheHusky-pokemon-medals-089b531", "sha512-T49r0ckJpgHJQnKhikCpF7p9dkOdl1N37+Lem96RhUMfCW8b8QskULV8kXpTXWGNFuFYZqvwkVM+hU0GvKMViw=="],
 
     "prettier": ["prettier@3.10.3", "", { "bin": { "prettier": "bin/prettier.cjs" } }, "sha512-BTnIlluKDaNehpeqxmLdnGWzqQymkp9A7bk0oPcKBeXaTGreVa0Kc/Wmu/T1baKNCbxvDPBVCaRP4ZGCfL16QA=="],
 
@@ -346,7 +346,7 @@
 
     "save-pixels": ["save-pixels@2.3.6", "", { "dependencies": { "contentstream": "^1.0.0", "gif-encoder": "~0.4.1", "jpeg-js": "^0.4.3", "ndarray": "^1.0.18", "ndarray-ops": "^1.2.2", "pngjs-nozlib": "^1.0.0", "through": "^2.3.4" } }, "sha512-/ayfEWBxt0tFpf5lxSU1S0+/TBn7EiaTZD+6GL+mwizHm3BKCBysnzT6Js7BusDUVcNVLkeJJKLZcBgdpM2leQ=="],
 
-    "searoute-ts": ["searoute-ts@2.3.1", "", { "dependencies": { "@turf/distance": "^7.3.0", "@turf/helpers": "^7.3.0", "@turf/length": "^7.3.0", "@turf/meta": "^7.3.0", "@turf/point-to-line-distance": "^7.3.0", "geojson-path-finder": "^2.1.0" } }, "sha512-edHIFZh1Q0SUsu5G12gf3Y+Qu/fBcNzFZIniujHFjRBSS/3xi+hhk//Vsnt3CX/mwbt1FxbHYj3s6yVzYMCDkA=="],
+    "searoute-ts": ["searoute-ts@2.3.2", "", { "dependencies": { "@turf/distance": "^7.3.0", "@turf/helpers": "^7.3.0", "@turf/length": "^7.3.0", "@turf/meta": "^7.3.0", "@turf/point-to-line-distance": "^7.3.0", "geojson-path-finder": "^2.1.0" } }, "sha512-oOawYgZzEhlTOHUPh9SezoB7G3sXk0R4oUol+8G0ZSEqX2qQ/hERQ3FBxXKuQXoURU6tIjeayMZig0l4p2WMOg=="],
 
     "select": ["select@1.1.2", "", {}, "sha512-OwpTSOfy6xSs1+pwcNrv0RBMOzI39Lp3qQKUTPVVPRjCdNa5JH/oPRiqsesIskK8TVgmRiHwO4KXlV2Li9dANA=="],
 
