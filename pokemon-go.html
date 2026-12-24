@@ -116,19 +116,25 @@ divided_by: all_pokemon.size | round %}
     <div class="grid grid-pokemon">
       {% for medals in site.data.medals %} {% for medal in medals[1] %}
       <div>
-        {% if medal[1].rank %}
-        <img
-          src="/assets/vendor/pokemon-medals/{{ medals[0] }}/{{ medal[1].rank }}/{{ medal[0] }}"
-          alt="{{ medal[1].title }}"
-          class="pokemon-medal"
-        />
-        {% else %}
-        <img
-          src="/assets/vendor/pokemon-medals/{{ medals[0] }}/{{ medal[0] }}"
-          alt="{{ medal[1].title }}"
-          class="pokemon-medal"
-        />
-        {% endif %}
+        {% assign medal_tier = medal[1].rank %} {% if medals[0] == "other" %}{%
+        assign medal_tier = "gold" %}{% endif %}
+        <span
+          class="pokemon-medal-wrap{% if medal_tier == 'gold' or medal_tier == 'platinum' %} medal-sparkle medal-{{ medal_tier }}{% endif %}"
+        >
+          {% if medal[1].rank %}
+          <img
+            src="/assets/vendor/pokemon-medals/{{ medals[0] }}/{{ medal[1].rank }}/{{ medal[0] }}"
+            alt="{{ medal[1].title }}"
+            class="pokemon-medal"
+          />
+          {% else %}
+          <img
+            src="/assets/vendor/pokemon-medals/{{ medals[0] }}/{{ medal[0] }}"
+            alt="{{ medal[1].title }}"
+            class="pokemon-medal"
+          />
+          {% endif %}
+        </span>
         <span class="pokemon-text"
           >{{ medal[1].title }}<br /><span class="pokemon-subtext"
             >{{ medal[1].subtitle | default: "&nbsp;" }}</span
@@ -179,4 +185,36 @@ divided_by: all_pokemon.size | round %}
       $notCaught.show();
     }
   }
+
+  (function initMedalSparkles() {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+    function placeOnRim(el) {
+      var angle = Math.random() * Math.PI * 2;
+      var radius = 45;
+      el.style.left = (50 + Math.cos(angle) * radius).toFixed(2) + "%";
+      el.style.top = (50 + Math.sin(angle) * radius).toFixed(2) + "%";
+    }
+
+    document.querySelectorAll(".medal-sparkle").forEach(function (wrap) {
+      var isPlatinum = wrap.classList.contains("medal-platinum");
+      var count = isPlatinum ? 3 : 2;
+      for (var i = 0; i < count; i++) {
+        var star = document.createElement("span");
+        star.className = "medal-sparkle-star";
+        star.setAttribute("aria-hidden", "true");
+        placeOnRim(star);
+        var duration = isPlatinum
+          ? 4.8 + Math.random() * 3.6
+          : 6.0 + Math.random() * 4.8;
+        var delay = -((i / count + Math.random() * (0.4 / count)) * duration);
+        star.style.setProperty("--sparkle-duration", duration.toFixed(2) + "s");
+        star.style.setProperty("--sparkle-delay", delay.toFixed(2) + "s");
+        star.addEventListener("animationiteration", function () {
+          placeOnRim(this);
+        });
+        wrap.appendChild(star);
+      }
+    });
+  })();
 </script>
