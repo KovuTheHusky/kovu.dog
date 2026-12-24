@@ -12,19 +12,19 @@
       "title": "GO Fest 2020",
       "subtitle": "Global, July 25-26, 2020"
     },
-    "pokemon-go-tour-kanto.webp": {
+    "kanto-green.webp": {
       "title": "GO Tour Kanto",
       "subtitle": "Global, February 20, 2021"
     },
-    "a-drive-to-investigate.webp": {
+    "ticketed-research.webp#1": {
       "title": "A Drive to Investigate",
       "subtitle": "March 20-26, 2020"
     },
-    "investigating-illusions.webp": {
+    "ticketed-research.webp#2": {
       "title": "Investigating Illusions",
       "subtitle": "April 25, 2020"
     },
-    "tap-tap-tappity-tap.webp": {
+    "ticketed-research.webp#3": {
       "title": "Tap... Tap... Tappity-Tap...",
       "subtitle": "December 19-20, 2020"
     },
@@ -52,7 +52,7 @@
       "title": "GO Fest 2023",
       "subtitle": "New York City, August 20, 2023"
     },
-    "pokemon-go-fest-2023-new-york-city-park.webp": {
+    "pokemon-go-fest-2023-new-york-city.webp": {
       "title": "GO Fest 2023",
       "subtitle": "New York City, August 19, 2023"
     },
@@ -64,11 +64,27 @@
       "title": "GO Fest 2023",
       "subtitle": "Raid Lover"
     },
-    "go-tour-unova-black-version-reshiram.webp": {
+    "pokemon-go-fest-2023.webp": {
+      "title": "GO Fest 2023",
+      "subtitle": "Global, August 26-27, 2023"
+    },
+    "sinnoh-diamond.webp": {
+      "title": "GO Tour Sinnoh",
+      "subtitle": "Global, February, 2024"
+    },
+    "unova-black.webp": {
       "title": "GO Tour Unova",
       "subtitle": "Global, March, 2025"
     },
-    "legacy-40.webp#2": {
+    "generic-event.webp#1": {
+      "title": "GO City Safari",
+      "subtitle": "Boston, September 26, 2026"
+    },
+    "generic-event.webp#2": {
+      "title": "GO City Safari",
+      "subtitle": "Boston, September 27, 2026"
+    },
+    "legacy-49-and-below.webp": {
       "title": "Legacy 40",
       "subtitle": "Achieved by October 15, 2025"
     },
@@ -80,7 +96,7 @@
   "general": {
     "jogger.webp": {
       "title": "Jogger",
-      "rank": "gold"
+      "rank": "platinum"
     },
     "kanto.webp": {
       "title": "Kanto",
@@ -220,7 +236,7 @@
     },
     "alola.webp": {
       "title": "Alola",
-      "rank": "bronze"
+      "rank": "silver"
     },
     "galar.webp": {
       "title": "Galar",
@@ -240,7 +256,7 @@
     },
     "rising-star-duo.webp": {
       "title": "Rising Star Duo",
-      "rank": "bronze"
+      "rank": "silver"
     },
     "picnicker.webp": {
       "title": "Picnicker",
