@@ -16,67 +16,131 @@ permalink: /qr
   type="text/javascript"
   src="{{ 'qr-code-styling/lib/qr-code-styling.js' | node_module_url }}"
 ></script>
-<div class="container text-center">
-  <form>
-    <div class="mb-5">
-      <label for="urlHelp" class="form-label">URL</label>
-      <input
-        type="text"
-        class="form-control"
-        id="url"
-        aria-describedby="urlHelp"
-      />
-      <div id="urlHelp" class="form-text">uwu</div>
+<div class="container">
+  <form class="mb-7">
+    <div class="form-field">
+      <label for="url" class="form-label">URL</label>
+      <input type="text" class="form-control" id="url" />
     </div>
   </form>
 
-  <div class="row">
-    <div class="col-6">
-      <div id="canvas-light" class="mb-5"></div>
-      <div class="input-group">
-        <span class="input-group-text">Download</span>
-        <button
-          class="btn-solid btn-lg theme-primary"
-          onclick="qrCodeLight.download({ name: 'qr', extension: 'svg' })"
-        >
-          SVG
-        </button>
-        <button
-          class="btn-solid btn-lg theme-primary"
-          onclick="qrCodeLight.download({ name: 'qr', extension: 'webp' })"
-        >
-          WEBP
-        </button>
-        <button
-          class="btn-solid btn-lg theme-primary"
-          onclick="qrCodeLight.download({ name: 'qr', extension: 'png' })"
-        >
-          PNG
-        </button>
+  <div class="row gy-7">
+    <div class="sm:col-6">
+      <div class="card">
+        <div class="card-body">
+          <h4 class="card-title">Light</h4>
+        </div>
+        <div class="card-body bg-white">
+          <div id="canvas-light"></div>
+        </div>
+        <div class="card-body flex-row flex-wrap gap-2">
+          <div class="d-inline-block">
+            <button
+              class="btn-solid theme-primary"
+              type="button"
+              id="download-light"
+              data-bs-toggle="menu"
+              aria-expanded="false"
+              disabled
+            >
+              Download
+            </button>
+            <ul class="menu" aria-labelledby="download-light">
+              <li>
+                <button
+                  type="button"
+                  class="menu-item"
+                  onclick="
+                    qrCodeLight.download({ name: 'qr', extension: 'svg' })
+                  "
+                >
+                  Scalable Vector Graphics (.svg)
+                </button>
+              </li>
+              <li>
+                <button
+                  type="button"
+                  class="menu-item"
+                  onclick="
+                    qrCodeLight.download({ name: 'qr', extension: 'webp' })
+                  "
+                >
+                  WebP Image (.webp)
+                </button>
+              </li>
+              <li>
+                <button
+                  type="button"
+                  class="menu-item"
+                  onclick="
+                    qrCodeLight.download({ name: 'qr', extension: 'png' })
+                  "
+                >
+                  Portable Network Graphics (.png)
+                </button>
+              </li>
+            </ul>
+          </div>
+        </div>
       </div>
     </div>
-    <div class="col-6">
-      <div id="canvas-dark" class="mb-5"></div>
-      <div class="input-group">
-        <span class="input-group-text">Download</span>
-        <button
-          class="btn-solid btn-lg theme-primary"
-          onclick="qrCodeDark.download({ name: 'qr', extension: 'svg' })"
-        >
-          SVG
-        </button>
-        <button
-          class="btn-solid btn-lg theme-primary"
-          onclick="qrCodeDark.download({ name: 'qr', extension: 'webp' })"
-        >
-          WEBP
-        </button>
-        <button
-          class="btn-solid btn-lg theme-primary"
-          onclick="qrCodeDark.download({ name: 'qr', extension: 'png' })"
-        >
-          PNG
-        </button>
+    <div class="sm:col-6">
+      <div class="card">
+        <div class="card-body">
+          <h4 class="card-title">Dark</h4>
+        </div>
+        <div class="card-body">
+          <div id="canvas-dark"></div>
+        </div>
+        <div class="card-body flex-row flex-wrap gap-2">
+          <div class="d-inline-block">
+            <button
+              class="btn-solid theme-primary"
+              type="button"
+              id="download-dark"
+              data-bs-toggle="menu"
+              aria-expanded="false"
+              disabled
+            >
+              Download
+            </button>
+            <ul class="menu" aria-labelledby="download-dark">
+              <li>
+                <button
+                  type="button"
+                  class="menu-item"
+                  onclick="
+                    qrCodeDark.download({ name: 'qr', extension: 'svg' })
+                  "
+                >
+                  Scalable Vector Graphics (.svg)
+                </button>
+              </li>
+              <li>
+                <button
+                  type="button"
+                  class="menu-item"
+                  onclick="
+                    qrCodeDark.download({ name: 'qr', extension: 'webp' })
+                  "
+                >
+                  WebP Image (.webp)
+                </button>
+              </li>
+              <li>
+                <button
+                  type="button"
+                  class="menu-item"
+                  onclick="
+                    qrCodeDark.download({ name: 'qr', extension: 'png' })
+                  "
+                >
+                  Portable Network Graphics (.png)
+                </button>
+              </li>
+            </ul>
+          </div>
+        </div>
       </div>
     </div>
   </div>
@@ -84,20 +148,32 @@ permalink: /qr
 <script type="text/javascript">
   $(document).ready(function () {
     $("form :input").on("change input", function () {
-      console.log("Input changed!");
       generate();
     });
+    generate();
   });
 
   var qrCodeLight;
   var qrCodeDark;
 
   function generate() {
+    const data = $("#url").val().trim();
+    const hasData = data.length > 0;
+
+    $("#canvas-light, #canvas-dark").empty();
+    $("#download-light, #download-dark").prop("disabled", !hasData);
+
+    if (!hasData) {
+      qrCodeLight = null;
+      qrCodeDark = null;
+      return;
+    }
+
     qrCodeLight = new QRCodeStyling({
       width: 1000,
       height: 1000,
       type: "svg",
-      data: $("#url").val(),
+      data: data,
       image: "/favicon.webp",
       dotsOptions: {
         color: "#000",
@@ -123,7 +199,7 @@ permalink: /qr
       width: 1000,
       height: 1000,
       type: "svg",
-      data: $("#url").val(),
+      data: data,
       image: "/favicon.webp",
       dotsOptions: {
         color: "#fff",
@@ -145,9 +221,7 @@ permalink: /qr
       },
     });
 
-    $("#canvas-light").empty();
     qrCodeLight.append(document.getElementById("canvas-light"));
-    $("#canvas-dark").empty();
     qrCodeDark.append(document.getElementById("canvas-dark"));
   }
 </script>
