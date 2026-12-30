@@ -20,10 +20,10 @@
     ),
   ),
   $theme-bgs: (
-    "body": #121212,
+    "body": light-dark(var(--white), #121212),
   ),
   $theme-fgs: (
-    "body": #fff,
+    "body": light-dark(var(--gray-900), #fff),
   ),
   $progress-tokens: (
     --progress-bar-color: var(--primary-contrast),
