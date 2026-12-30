@@ -306,11 +306,8 @@ clipboard: true
   var interval = setInterval(refresh, 1000);
 </script>
 <script>
-  var copy = `<img src="{{ '@primer/octicons/build/svg/copy-24.svg' | node_module_url }}" alt="Copy" class="emoji octicons pe-none" style="filter: invert(0)">`;
-  var check = `<img src="{{ '@primer/octicons/build/svg/check-24.svg' | node_module_url }}" alt="Check" class="emoji octicons pe-none" style="filter: invert(0)">`;
-  new ClipboardJS(".btn", { container: document.getElementById("bitcoin") });
-  new ClipboardJS(".btn", { container: document.getElementById("dogecoin") });
-  new ClipboardJS(".btn", { container: document.getElementById("ethereum") });
+  var copy = `<img src="{{ '@primer/octicons/build/svg/copy-24.svg' | node_module_url }}" alt="Copy" class="emoji pe-none">`;
+  var check = `<img src="{{ '@primer/octicons/build/svg/check-24.svg' | node_module_url }}" alt="Check" class="emoji pe-none">`;
   new ClipboardJS(".btn", {
     container: document.getElementById("nintendoswitch"),
   });

@@ -99,40 +99,15 @@ masonry: true
             {% endif %}
           </h5>
           <p class="card-text align-middle">{{ world.description }}</p>
-          {% if world.list %}
-        </div>
-        <ul id="live" class="list-group list-group-flush">
-          {% for item in world.list %}
-          <li class="list-group-item d-flex justify-content-between">
-            {{ item.label }}<span
-              id="{{ item.id }}"
-              {%
-              if
-              item.popover
-              %}
-              data-bs-toggle="popover"
-              data-content="{{ item.popover }}"
-              data-html="true"
-              {%
-              endif
-              %}
-              >{{ item.text }}</span
-            >
-          </li>
-          {% endfor %}
-        </ul>
-        <div class="card-body flex-row flex-wrap gap-2">
-          {% else %}
           <div class="d-flex flex-wrap gap-2">
-            {% endif %} {% for button in world.buttons %}
+            {% for button in world.buttons %}
             <a
               href="{{ button.link }}"
               class="btn-solid {% if button.primary %}theme-primary{% else %}theme-secondary{% endif %}"
               >{{ button.label }}</a
             >
-            {% endfor %}{% unless world.list %}
+            {% endfor %}
           </div>
-          {% endunless %}
         </div>
       </div>
     </div>
@@ -265,11 +240,6 @@ masonry: true
       $.each(part, function (key, value) {
         $(".player-" + value).remove();
       });
-      if (data["playercount"] > 0) {
-        $("#playercount").css("border-bottom", "none");
-      } else {
-        $("#playercount").css("border-bottom", "1px solid rgba(0,0,0,.125)");
-      }
       players = playernames;
     }).fail(function () {
       $("#overlay").hide();
@@ -281,7 +251,7 @@ masonry: true
       $(".remote").addClass("disabled");
       $("#version").text("Offline");
       $("#players").text("Offline");
-      $(".player-").remove();
+      $(".player").remove();
     });
   }
 

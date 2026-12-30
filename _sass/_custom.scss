@@ -62,12 +62,7 @@
     margin-bottom: 0;
   }
 
-  .post {
-    text-align: left;
-  }
-
   .post img {
-    max-width: 100%;
     margin: 0 auto;
     display: block;
   }
@@ -78,10 +73,6 @@
 
   .post ol img {
     margin-left: 0;
-  }
-
-  .post *:last-child {
-    margin-bottom: 0;
   }
 
   #timeline {
@@ -149,11 +140,6 @@
   .grid-about a.big:any-link img {
     width: 64px;
     height: 64px;
-  }
-
-  .pokemon h3 {
-    margin: 12px auto;
-    border-bottom: 1px solid #808080;
   }
 
   .grid-pokemon {

@@ -189,28 +189,6 @@ masonry: true
           </h5>
           <p class="card-text align-middle">{{ world.description }}</p>
         </div>
-        {% if world.list %}
-        <ul id="live" class="list-group list-group-flush">
-          {% for item in world.list %}
-          <li class="list-group-item d-flex justify-content-between">
-            {{ item.label }}<span
-              id="{{ item.id }}"
-              {%
-              if
-              item.popover
-              %}
-              data-bs-toggle="popover"
-              data-content="{{ item.popover }}"
-              data-html="true"
-              {%
-              endif
-              %}
-              >{{ item.text }}</span
-            >
-          </li>
-          {% endfor %}
-        </ul>
-        {% endif %}
         <div class="card-body flex-row flex-wrap gap-2">
           {% for button in world.buttons %}
           <a
@@ -524,7 +502,7 @@ masonry: true
       $("#tickrate, #ticktime, #version, #day, #time, #weather, #players").text(
         "Offline",
       );
-      $(".player-").remove();
+      $(".player").remove();
       if (charttickrate) {
         charttickrate.destroy();
         charttickrate = null;

@@ -38,11 +38,10 @@ divided_by: all_pokemon.size | round %}
       Pokédex - {{ dex }}% ({{ caught_pokemon.size }}/{{ all_pokemon.size }})
     </div>
   </div>
-  <div class="text-center mt-14 mb-4">
-    <label
-      style="height: 38px; line-height: 38px; vertical-align: middle; margin: 0"
-      >Show
-    </label>
+  <div
+    class="d-flex justify-content-center align-items-center gap-2 mt-14 mb-4"
+  >
+    Show
     <div class="d-inline-block">
       <button
         class="btn-solid theme-secondary"
@@ -83,16 +82,11 @@ divided_by: all_pokemon.size | round %}
         >
       </div>
     </div>
-
-    <label
-      style="height: 38px; line-height: 38px; vertical-align: middle; margin: 0"
-    >
-      pokémon.</label
-    >
+    pokémon.
   </div>
 
   <div class="pokemon pokemon-pokedex">
-    <h3>Pokédex</h3>
+    <h3 class="my-4 border-bottom">Pokédex</h3>
     <div class="tile-grid grid-pokemon">
       {% for pokemon in site.data.pokemon %}
       <div class="{% if pokemon.caught %}c{% else %}n{% endif %}">
@@ -108,7 +102,7 @@ divided_by: all_pokemon.size | round %}
   </div>
 
   <div class="pokemon pokemon-medals mt-14">
-    <h3>Medals</h3>
+    <h3 class="my-4 border-bottom">Medals</h3>
     <div class="tile-grid grid-pokemon">
       {% for medals in site.data.medals %} {% for medal in medals[1] %}
       <div>
