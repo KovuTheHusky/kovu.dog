@@ -8,7 +8,7 @@ masonry: true
 
 <div class="container">
   <div class="text-center mb-7">
-    Filter by
+    Show
     <div class="d-inline-block">
       <button
         class="btn-solid theme-secondary"
@@ -18,17 +18,17 @@ masonry: true
         data-bs-auto-close="outside"
         aria-expanded="false"
       >
-        status
+        active, inactive, wip
       </button>
       <ul class="menu" id="filter" aria-labelledby="filter-label">
         <li>
           <a
             class="menu-item"
             href="#"
-            id="active"
+            data-status="active"
             onclick="
               event.preventDefault();
-              $('#active').toggleClass('active');
+              $(this).toggleClass('active');
               self.hash();
             "
             >active</a
@@ -38,10 +38,10 @@ masonry: true
           <a
             class="menu-item"
             href="#"
-            id="inactive"
+            data-status="inactive"
             onclick="
               event.preventDefault();
-              $('#inactive').toggleClass('active');
+              $(this).toggleClass('active');
               self.hash();
             "
             >inactive</a
@@ -51,10 +51,10 @@ masonry: true
           <a
             class="menu-item"
             href="#"
-            id="unsupported"
+            data-status="unsupported"
             onclick="
               event.preventDefault();
-              $('#unsupported').toggleClass('active');
+              $(this).toggleClass('active');
               self.hash();
             "
             >unsupported</a
@@ -64,10 +64,10 @@ masonry: true
           <a
             class="menu-item"
             href="#"
-            id="concept"
+            data-status="concept"
             onclick="
               event.preventDefault();
-              $('#concept').toggleClass('active');
+              $(this).toggleClass('active');
               self.hash();
             "
             >concept</a
@@ -77,10 +77,10 @@ masonry: true
           <a
             class="menu-item"
             href="#"
-            id="wip"
+            data-status="wip"
             onclick="
               event.preventDefault();
-              $('#wip').toggleClass('active');
+              $(this).toggleClass('active');
               self.hash();
             "
             >wip</a
@@ -90,10 +90,10 @@ masonry: true
           <a
             class="menu-item"
             href="#"
-            id="suspended"
+            data-status="suspended"
             onclick="
               event.preventDefault();
-              $('#suspended').toggleClass('active');
+              $(this).toggleClass('active');
               self.hash();
             "
             >suspended</a
@@ -103,10 +103,10 @@ masonry: true
           <a
             class="menu-item"
             href="#"
-            id="abandoned"
+            data-status="abandoned"
             onclick="
               event.preventDefault();
-              $('#abandoned').toggleClass('active');
+              $(this).toggleClass('active');
               self.hash();
             "
             >abandoned</a
@@ -116,10 +116,10 @@ masonry: true
           <a
             class="menu-item"
             href="#"
-            id="moved"
+            data-status="moved"
             onclick="
               event.preventDefault();
-              $('#moved').toggleClass('active');
+              $(this).toggleClass('active');
               self.hash();
             "
             >moved</a
@@ -129,10 +129,10 @@ masonry: true
           <a
             class="menu-item"
             href="#"
-            id="unknown"
+            data-status="unknown"
             onclick="
               event.preventDefault();
-              $('#unknown').toggleClass('active');
+              $(this).toggleClass('active');
               self.hash();
             "
             >unknown</a
@@ -140,7 +140,7 @@ masonry: true
         </li>
       </ul>
     </div>
-    of project.
+    projects.
   </div>
 
   <div
@@ -254,34 +254,46 @@ masonry: true
   function fn() {
     var args = window.location.hash.replace("#", "");
     if (args == "") {
-      window.location.hash = "active/inactive/wip";
+      args = "active/inactive/wip";
+      history.replaceState(null, "", "#" + args);
     }
     filter(args);
   }
 
   function filter(args) {
     args = args.split("/");
+    var selected = [];
     statuses.forEach((e) => {
+      var $item = $('#filter [data-status="' + e + '"]');
       if (args.includes(e)) {
-        $("#" + e).addClass("active");
+        $item.addClass("active");
         $(".repo-status-" + e + "-filter").show();
+        selected.push(e);
       } else {
-        $("#" + e).removeClass("active");
+        $item.removeClass("active");
         $(".repo-status-" + e + "-filter").hide();
       }
-      $("#masonry").masonry();
     });
+    if (selected.length === statuses.length) {
+      $("#filter-label").text("all");
+    } else if (selected.length === 0) {
+      $("#filter-label").text("no");
+    } else {
+      $("#filter-label").text(selected.join(", "));
+    }
+    $("#masonry").masonry();
   }
 
   function hash() {
     var arr = [];
     statuses.forEach((e) => {
-      if ($("#" + e).hasClass("active")) {
+      if ($('#filter [data-status="' + e + '"]').hasClass("active")) {
         arr.push(e);
       }
     });
-    var hash = arr.join("/");
-    window.location.hash = hash;
+    var next = arr.length ? arr.join("/") : "none";
+    history.replaceState(null, "", "#" + next);
+    filter(next);
   }
 
   $("#masonry").imagesLoaded(function () {

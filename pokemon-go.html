@@ -48,29 +48,21 @@ divided_by: all_pokemon.size | round %}
           type="button"
           id="filter-caught"
           data-bs-toggle="menu"
+          data-bs-auto-close="outside"
           aria-expanded="false"
         >
           all
         </button>
-        <ul class="menu" aria-labelledby="filter-caught">
+        <ul class="menu" id="filter" aria-labelledby="filter-caught">
           <li>
             <a
               class="menu-item"
               href="#"
+              data-status="caught"
               onclick="
-                window.location.hash = 'all';
-                return false;
-              "
-              >all</a
-            >
-          </li>
-          <li>
-            <a
-              class="menu-item"
-              href="#"
-              onclick="
-                window.location.hash = 'caught';
-                return false;
+                event.preventDefault();
+                $(this).toggleClass('active');
+                self.hash();
               "
               >caught</a
             >
@@ -79,9 +71,11 @@ divided_by: all_pokemon.size | round %}
             <a
               class="menu-item"
               href="#"
+              data-status="uncaught"
               onclick="
-                window.location.hash = 'uncaught';
-                return false;
+                event.preventDefault();
+                $(this).toggleClass('active');
+                self.hash();
               "
               >uncaught</a
             >
@@ -146,37 +140,67 @@ divided_by: all_pokemon.size | round %}
 </div>
 
 <script>
+  $("#filter a").click(function (e) {
+    e.stopPropagation();
+  });
+
   window.addEventListener("hashchange", fn, false);
   window.onload = fn;
 
+  const statuses = ["caught", "uncaught"];
+
   function fn() {
-    // Remove the # and get the string
-    var hash = window.location.hash.replace("#", "");
-
-    // Default to 'all' if empty or invalid
-    if (hash != "caught" && hash != "uncaught") {
-      hash = "all";
+    var args = window.location.hash.replace("#", "");
+    if (args == "" || args == "all") {
+      args = "caught/uncaught";
     }
-
-    filter_all(hash);
+    filter(args);
   }
 
-  function filter_all(caughtStatus) {
-    $("#filter-caught").text(caughtStatus);
-
+  function filter(args) {
+    args = args.split("/");
+    var selected = [];
     var $all = $(".pokemon-pokedex .grid-pokemon > div");
-    var $caught = $all.filter(".c");
-    var $notCaught = $all.filter(".n");
+    var $caughtItem = $('#filter [data-status="caught"]');
+    var $uncaughtItem = $('#filter [data-status="uncaught"]');
 
-    if (caughtStatus == "all") {
-      $all.show();
-    } else if (caughtStatus == "caught") {
-      $all.hide();
-      $caught.show();
-    } else if (caughtStatus == "uncaught") {
-      $all.hide();
-      $notCaught.show();
+    if (args.includes("caught")) {
+      $caughtItem.addClass("active");
+      $all.filter(".c").show();
+      selected.push("caught");
+    } else {
+      $caughtItem.removeClass("active");
+      $all.filter(".c").hide();
     }
+
+    if (args.includes("uncaught")) {
+      $uncaughtItem.addClass("active");
+      $all.filter(".n").show();
+      selected.push("uncaught");
+    } else {
+      $uncaughtItem.removeClass("active");
+      $all.filter(".n").hide();
+    }
+
+    if (selected.length === statuses.length) {
+      $("#filter-caught").text("all");
+    } else if (selected.length === 0) {
+      $("#filter-caught").text("no");
+    } else {
+      $("#filter-caught").text(selected.join(", "));
+    }
+  }
+
+  function hash() {
+    var arr = [];
+    statuses.forEach((e) => {
+      if ($('#filter [data-status="' + e + '"]').hasClass("active")) {
+        arr.push(e);
+      }
+    });
+    var next = arr.length ? arr.join("/") : "none";
+    history.replaceState(null, "", "#" + next);
+    filter(next);
   }
 
   (function initMedalSparkles() {
