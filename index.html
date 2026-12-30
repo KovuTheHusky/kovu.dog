@@ -306,8 +306,8 @@ clipboard: true
   var interval = setInterval(refresh, 1000);
 </script>
 <script>
-  var copy = `<img src="{{ '@primer/octicons/build/svg/copy-24.svg' | node_module_url }}" alt="Copy" width="16" height="16" class="pe-none">`;
-  var check = `<img src="{{ '@primer/octicons/build/svg/check-24.svg' | node_module_url }}" alt="Check" width="16" height="16" class="pe-none">`;
+  var copy = `<i class="fa-regular fa-copy pe-none" aria-hidden="true"></i>`;
+  var check = `<i class="fa-solid fa-check pe-none" aria-hidden="true"></i>`;
   new ClipboardJS(".btn", {
     container: document.getElementById("nintendoswitch"),
   });

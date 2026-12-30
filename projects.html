@@ -201,41 +201,29 @@ masonry: true
             </div>
             <div class="d-flex gap-2">
               {% if project.source %}
-              <a href="{{ project.source }}" class="btn-solid theme-secondary">
-                <img
-                  src="{{ '@primer/octicons/build/svg/code-24.svg' | node_module_url }}"
-                  alt="Source"
-                  width="16"
-                  height="16"
-                  class="octicons"
-                />
+              <a
+                href="{{ project.source }}"
+                class="btn-solid theme-secondary"
+                aria-label="Source"
+              >
+                <i class="fa-solid fa-code" aria-hidden="true"></i>
               </a>
               {% endif %} {% if project.stars != 0 %}
               <a
                 href="{{ project.source }}/stargazers"
                 class="btn-solid theme-secondary"
+                aria-label="Stars"
               >
-                <img
-                  src="{{ '@primer/octicons/build/svg/star-24.svg' | node_module_url }}"
-                  alt="Stars"
-                  width="16"
-                  height="16"
-                  class="octicons"
-                />
+                <i class="fa-regular fa-star" aria-hidden="true"></i>
                 {{ project.stars }}
               </a>
               {% endif %} {% if project.forks != 0 %}
               <a
                 href="{{ project.source }}/network/members"
                 class="btn-solid theme-secondary"
+                aria-label="Forks"
               >
-                <img
-                  src="{{ '@primer/octicons/build/svg/repo-forked-24.svg' | node_module_url }}"
-                  alt="Forks"
-                  width="16"
-                  height="16"
-                  class="octicons"
-                />
+                <i class="fa-solid fa-code-fork" aria-hidden="true"></i>
                 {{ project.forks }}
               </a>
               {% endif %}
