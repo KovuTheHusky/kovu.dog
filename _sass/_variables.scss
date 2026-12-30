@@ -1,8 +1,4 @@
 @layer custom {
-  .gpt {
-    padding-top: 66px !important;
-  }
-
   .gpb {
     padding-bottom: 66px !important;
   }
@@ -74,9 +70,7 @@
     border-top: 1px solid #808080 !important;
   }
 
-  #playercount,
-  #playercount-practice,
-  #playercount-retake {
+  #playercount {
     border-bottom: none !important;
   }
 
@@ -118,19 +112,6 @@
     text-align: left;
   }
 
-  .post .list-group {
-    background: transparent;
-  }
-
-  .post .list-group-item {
-    background: transparent;
-    border-bottom: 1px solid #9a9a9a;
-  }
-
-  .post .list-group-item:last-of-type {
-    border-bottom: none;
-  }
-
   .post img {
     max-width: 100%;
     margin: 0 auto;
@@ -168,10 +149,6 @@
 
   #timeline svg g:first-of-type rect:not(:last-child) {
     fill: #121212;
-  }
-
-  .pokemon-shiny {
-    display: none;
   }
 
   .tile-grid {
@@ -345,11 +322,6 @@
     background-size: cover;
   }
 
-  #restream iframe {
-    width: 100%;
-    border: none;
-  }
-
   .conventions h5 {
     margin-top: 32px;
   }
@@ -385,13 +357,6 @@
 
   .repo-status-moved {
     background-color: #e05d44;
-  }
-
-  .badge a,
-  .badge .a:link,
-  .badge a:hover {
-    color: inherit;
-    text-decoration: inherit;
   }
 
   .octicons {
@@ -461,10 +426,4 @@
       border-left: 1px solid #808080;
     }
   }
-}
-
-@property --angle {
-  syntax: "<angle>";
-  initial-value: 0deg;
-  inherits: false;
 }
