@@ -85,17 +85,9 @@ permalink: /counter-strike
         $("#status").addClass("bg-success");
         $("#status").removeClass("bg-danger");
         $("#version").text(data["Info"]["Version"]);
-        if (data["Info"]["Map"].startsWith("workshop/")) {
-          $("#map").text(
-            data["Info"]["Map"].substring(
-              data["Info"]["Map"].lastIndexOf("/") + 1,
-            ),
-          );
-        } else {
-          $("#map").text(data["Info"]["Map"]);
-        }
+        $("#map").text(data["Info"]["MapName"]);
         $("#map-image").attr("src", data["Info"]["MapImage"]);
-        $("#map-image").attr("alt", data["Info"]["Map"]);
+        $("#map-image").attr("alt", data["Info"]["MapName"]);
         $("#map-image-container").show();
         $("#players").text(
           data["Info"]["Players"] + " / " + data["Info"]["MaxPlayers"],
