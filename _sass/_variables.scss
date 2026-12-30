@@ -253,14 +253,6 @@
     font-size: 75%;
   }
 
-  .colors button {
-    margin-bottom: 12px;
-  }
-
-  .reference img {
-    width: 100%;
-  }
-
   #fursuit {
     position: absolute;
     top: 0;
@@ -270,10 +262,6 @@
     z-index: -999;
     background: url("/assets/images/fursuit.webp") no-repeat center center fixed;
     background-size: cover;
-  }
-
-  .conventions h5 {
-    margin-top: 32px;
   }
 
   .repo-status-concept {
@@ -318,40 +306,6 @@
     position: relative;
     top: -4px;
     vertical-align: bottom;
-  }
-
-  .kovubow {
-    --angle: 0deg;
-    border: 2px solid;
-    border-image: conic-gradient(from var(--angle), #44d262, #76e9c8, #44d262) 1;
-    animation: 10s rotate linear infinite;
-  }
-
-  .rainbow {
-    --angle: 0deg;
-    border: 2px solid;
-    border-image: conic-gradient(
-        from var(--angle),
-        red,
-        yellow,
-        lime,
-        aqua,
-        blue,
-        magenta,
-        red
-      )
-      1;
-    animation: 10s rotate linear infinite;
-  }
-
-  @keyframes rotate {
-    to {
-      --angle: 360deg;
-    }
-  }
-
-  .more {
-    display: none;
   }
 
   @media only screen and (min-width: 576px) {

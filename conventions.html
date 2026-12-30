@@ -7,7 +7,7 @@ redirect_from:
   - /cons
 ---
 
-<div class="conventions container text-center">
+<div class="container text-center">
   {% assign today_seconds = 'now' | date: '%s' | plus: 0 %} {% assign
   sorted_cons = site.data.conventions | sort: 'start_date' %} {% assign
   past_cons = "" | split: "" %} {% assign future_cons = "" | split: "" %} {%
@@ -17,7 +17,9 @@ redirect_from:
   {% assign up_next = con %} {% else %} {% assign future_cons = future_cons |
   push: con %} {% endif %} {% endfor %} {% if up_next %}
   <h3>Up Next</h3>
-  <h5 id="countdown"><span id="days"></span> day<span id="plural">s</span></h5>
+  <h5 id="countdown" class="mt-9">
+    <span id="days"></span> day<span id="plural">s</span>
+  </h5>
 
   {% assign start_m = up_next.start_date | date: "%B" %} {% assign end_m =
   up_next.end_date | date: "%B" %} {% assign start_d = up_next.start_date |
@@ -34,7 +36,7 @@ redirect_from:
   {% assign current_future_year = "" %} {% for con in future_cons %} {% assign
   con_year = con.start_date | date: "%Y" %} {% if con_year !=
   current_future_year %}
-  <h5>{{ con_year }}</h5>
+  <h5 class="mt-9">{{ con_year }}</h5>
   {% assign current_future_year = con_year %} {% endif %} {% assign start_m =
   con.start_date | date: "%B" %} {% assign end_m = con.end_date | date: "%B" %}
   {% assign start_d = con.start_date | date: "%-d" %} {% assign end_d =
@@ -52,16 +54,16 @@ redirect_from:
   current_past_year = nil %} {% for con in past_cons_reversed %} {% assign
   con_year = con.start_date | date: "%Y" | plus: 0 %} {% if current_past_year ==
   nil %}
-  <h5>{{ con_year }}</h5>
+  <h5 class="mt-9">{{ con_year }}</h5>
   {% assign current_past_year = con_year %} {% elsif con_year !=
   current_past_year %} {% assign gap = current_past_year | minus: con_year |
   minus: 1 %} {% if gap > 0 %} {% assign missing_year = current_past_year |
   minus: 1 %} {% for i in (1..gap) %}
-  <h5>{{ missing_year }}</h5>
+  <h5 class="mt-9">{{ missing_year }}</h5>
   <p>&mdash;</p>
   {% assign missing_year = missing_year | minus: 1 %} {% endfor %} {% endif %}
 
-  <h5>{{ con_year }}</h5>
+  <h5 class="mt-9">{{ con_year }}</h5>
   {% assign current_past_year = con_year %} {% endif %} {% assign start_m =
   con.start_date | date: "%B" %} {% assign end_m = con.end_date | date: "%B" %}
   {% assign start_d = con.start_date | date: "%-d" %} {% assign end_d =

@@ -9,15 +9,15 @@ clipboard: true
   <h1 class="mb-14">
     36, &#x2642;, &#x1f3f3;&#xfe0f;&#x200d;&#x1f308;, new yorker, furry,
     climber, coder, gamer, traveler.
-    <span style="white-space: nowrap">
+    <span class="text-nowrap">
       &#x1f49a;
       <a href="https://nytewuff.com">nytewuff</a>.
     </span>
-    <span style="white-space: nowrap">
+    <span class="text-nowrap">
       &#x1f454;
       <a href="https://morefurless.com">More Fur Less</a>.
     </span>
-    <span style="white-space: nowrap">
+    <span class="text-nowrap">
       &#x1f4bc;
       <a href="https://furcationland.org">Furcationland</a>,
     </span>
@@ -46,7 +46,7 @@ clipboard: true
     <a
       href="mailto:bark@kovu.dog"
       style="background-color: #ea4335"
-      class="more"
+      class="more d-none"
     >
       <img
         src="{{ 'simple-icons/icons/gmail.svg' | node_module_url }}"
@@ -57,7 +57,7 @@ clipboard: true
     <a
       href="https://fitbit.com/user/24JYMN"
       style="background-color: #00b0b9"
-      class="more"
+      class="more d-none"
     >
       <img
         src="{{ 'simple-icons/icons/fitbit.svg' | node_module_url }}"
@@ -73,7 +73,7 @@ clipboard: true
         src="{{ 'brand-icons/svg/furaffinity.svg' | node_module_url }}"
         alt="Fur Affinity"
       />
-      <span style="color: #000">Fur Affinity</span>
+      <span class="fg-black">Fur Affinity</span>
     </a>
     <a href="https://github.com/kovuthehusky" style="background-color: #181717">
       <img
@@ -85,14 +85,14 @@ clipboard: true
     <a
       href="https://gitlab.com/kovuthehusky"
       style="background-color: #fca121"
-      class="more"
+      class="more d-none"
     >
       <img
         src="{{ 'simple-icons/icons/gitlab.svg' | node_module_url }}"
         alt="GitLab"
         style="filter: invert(0)"
       />
-      <span style="color: #000">GitLab</span>
+      <span class="fg-black">GitLab</span>
     </a>
     <a
       href="https://instagram.com/kovuthehusky"
@@ -107,7 +107,7 @@ clipboard: true
     <a
       href="https://last.fm/user/kovuthehusky"
       style="background-color: #d51007"
-      class="more"
+      class="more d-none"
     >
       <img
         src="{{ 'simple-icons/icons/lastdotfm.svg' | node_module_url }}"
@@ -118,7 +118,7 @@ clipboard: true
     <a
       href="#"
       style="background-color: #e60012"
-      class="more"
+      class="more d-none"
       data-bs-toggle="dialog"
       data-bs-target="#nintendoswitch"
     >
@@ -128,7 +128,7 @@ clipboard: true
     <a
       href="#"
       style="background-color: #ff0000"
-      class="more"
+      class="more d-none"
       data-bs-toggle="dialog"
       data-bs-target="#pokemongo"
     >
@@ -138,7 +138,7 @@ clipboard: true
     <a
       href="https://reddit.com/user/kovuthehusky"
       style="background-color: #ff4500"
-      class="more"
+      class="more d-none"
     >
       <img
         src="{{ 'simple-icons/icons/reddit.svg' | node_module_url }}"
@@ -149,19 +149,19 @@ clipboard: true
     <a
       href="https://snapchat.com/add/kovuthehusky"
       style="background-color: #fffc00"
-      class="more"
+      class="more d-none"
     >
       <img
         src="{{ 'simple-icons/icons/snapchat.svg' | node_module_url }}"
         alt="Snapchat"
         style="filter: invert(0)"
       />
-      <span style="color: #000">Snapchat</span>
+      <span class="fg-black">Snapchat</span>
     </a>
     <a
       href="https://open.spotify.com/user/kovuthehusky"
       style="background-color: #1db954"
-      class="more"
+      class="more d-none"
     >
       <img
         src="{{ 'simple-icons/icons/spotify.svg' | node_module_url }}"
@@ -182,14 +182,14 @@ clipboard: true
     <a
       href="swarm://users/1699855"
       style="background-color: #ffa633"
-      class="more"
+      class="more d-none"
     >
       <img
         src="{{ 'simple-icons/icons/swarm.svg' | node_module_url }}"
         alt="Swarm"
         style="filter: invert(0)"
       />
-      <span style="color: #000">Swarm</span>
+      <span class="fg-black">Swarm</span>
     </a>
     <a href="https://t.me/kovuthehusky" style="background-color: #26a5e4">
       <img
@@ -225,12 +225,12 @@ clipboard: true
     </a>
   </div>
 </div>
-<div class="container text-center" style="margin-top: 12px">
+<div class="container text-center mt-4">
   <button
     type="button"
     onclick="
-      $('.more').show();
-      $(this).parent().hide();
+      $('.more').removeClass('d-none');
+      $(this).parent().addClass('d-none');
     "
     class="btn bg-2 fg-white"
   >
@@ -306,8 +306,8 @@ clipboard: true
   var interval = setInterval(refresh, 1000);
 </script>
 <script>
-  var copy = `<img src="{{ '@primer/octicons/build/svg/copy-24.svg' | node_module_url }}" alt="Copy" class="emoji octicons" style="filter: invert(0); pointer-events: none;">`;
-  var check = `<img src="{{ '@primer/octicons/build/svg/check-24.svg' | node_module_url }}" alt="Check" class="emoji octicons" style="filter: invert(0); pointer-events: none;">`;
+  var copy = `<img src="{{ '@primer/octicons/build/svg/copy-24.svg' | node_module_url }}" alt="Copy" class="emoji octicons pe-none" style="filter: invert(0)">`;
+  var check = `<img src="{{ '@primer/octicons/build/svg/check-24.svg' | node_module_url }}" alt="Check" class="emoji octicons pe-none" style="filter: invert(0)">`;
   new ClipboardJS(".btn", { container: document.getElementById("bitcoin") });
   new ClipboardJS(".btn", { container: document.getElementById("dogecoin") });
   new ClipboardJS(".btn", { container: document.getElementById("ethereum") });

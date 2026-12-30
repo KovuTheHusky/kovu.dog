@@ -26,7 +26,8 @@ permalink: /travel
 ></script>
 <div
   id="map"
-  style="position: absolute; top: 0; left: 0; width: 100%; height: 100%"
+  class="top-0 start-0 w-100 h-100"
+  style="position: absolute"
 ></div>
 <div
   class="position-absolute bottom-0 start-50 translate-middle-x mb-5 z-3 d-flex gap-5"
@@ -805,7 +806,7 @@ permalink: /travel
 
     if (layerId === "places-dots" || layerId === "places-icons") {
       coordinates = getPointCoords(feature, e.lngLat);
-      html = '<div class="text-center" style="color: #000;">';
+      html = '<div class="text-center fg-black">';
       html += '<h6 class="mb-1">' + props.name + "</h6>";
       if (props.address && props.name != props.address) {
         html +=
@@ -817,7 +818,7 @@ permalink: /travel
         html +=
           ` <a href="https://foursquare.com/v/` +
           props.id +
-          `" class="rounded-circle" style="width: 40px; height: 40px; padding-top: 10px; display:inline-block; vertical-align:top; text-align:center; background-color: #ffa633;"><img src="{{ 'simple-icons/icons/swarm.svg' | node_module_url }}" style="filter: invert(1); width: 20px; height: 20px; vertical-align: top;"></a>`;
+          `" class="btn-icon rounded-circle" style="background-color: #ffa633;"><img src="{{ 'simple-icons/icons/swarm.svg' | node_module_url }}" style="filter: invert(1); width: 20px; height: 20px;"></a>`;
       }
       html +=
         ` <a href="https://maps.apple.com/?sll=` +
@@ -826,13 +827,13 @@ permalink: /travel
         coordinates[0] +
         "&q=" +
         props.name +
-        `" class="rounded-circle" style="width: 40px; height: 40px; padding-top: 10px; display:inline-block; vertical-align:top; text-align:center; background-color: #999999;"><img src="{{ 'simple-icons/icons/apple.svg' | node_module_url }}" style="filter: invert(1); width: 20px; height: 20px; vertical-align: top;"></a> `;
+        `" class="btn-icon rounded-circle" style="background-color: #999999;"><img src="{{ 'simple-icons/icons/apple.svg' | node_module_url }}" style="filter: invert(1); width: 20px; height: 20px;"></a> `;
       html +=
         ` <a href="https://www.google.com/maps/search/?api=1&query=` +
         coordinates[1] +
         "," +
         coordinates[0] +
-        `" class="rounded-circle" style="width: 40px; height: 40px; padding-top: 10px; display:inline-block; vertical-align:top; text-align:center; background-color: #4285f4;"><img src="{{ 'simple-icons/icons/googlemaps.svg' | node_module_url }}" style="filter: invert(1); width: 20px; height: 20px; vertical-align: top;"></a> `;
+        `" class="btn-icon rounded-circle" style="background-color: #4285f4;"><img src="{{ 'simple-icons/icons/googlemaps.svg' | node_module_url }}" style="filter: invert(1); width: 20px; height: 20px;"></a> `;
       html += "</div>";
     } else if (
       layerId === "airport-points" ||
@@ -840,7 +841,7 @@ permalink: /travel
     ) {
       coordinates = getPointCoords(feature, e.lngLat);
       html = `
-        <div class="text-center" style="color: #000;">
+        <div class="text-center fg-black">
           <h6 class="mb-0">${props.name} ${renderFlagImg(props.flagId)}</h6>
           <p class="m-0">${props.count} ${props.count === 1 ? "visit" : "visits"}</p>
         </div>`;
@@ -865,14 +866,14 @@ permalink: /travel
       }
 
       html = `
-        <div class="text-center" style="color: #000;">
+        <div class="text-center fg-black">
           <h6 class="mb-0">${props.origin} ↔ ${props.destination}</h6>
           <p class="m-0">${textParts.join("<br>")}</p>
         </div>`;
     } else if (layerId.startsWith("cruise-ports")) {
       coordinates = getPointCoords(feature, e.lngLat);
       html = `
-        <div class="text-center" style="color: #000;">
+        <div class="text-center fg-black">
           <h6 class="mb-0">${props.port} ${renderFlagImg(props.flagId)}</h6>
           <p class="m-0">${props.count} ${props.count === 1 ? "visit" : "visits"}</p>
         </div>`;
@@ -893,13 +894,13 @@ permalink: /travel
       }
 
       html = `
-        <div class="text-center" style="color: #000;">
+        <div class="text-center fg-black">
           <h6 class="mb-0">${props.origin_port} ↔ ${props.destination_port}</h6>
           <p class="m-0">${textParts.join("<br>")}</p>
         </div>`;
     } else if (layerId === "rail-lines-base") {
       html = `
-        <div class="text-center" style="color: #000;">
+        <div class="text-center fg-black">
           <h6 class="mb-0">${props.operator || "Rail"}</h6>
           <p class="m-0">${props.route || "Unknown Route"}</p>
         </div>`;
@@ -909,13 +910,13 @@ permalink: /travel
     ) {
       coordinates = getPointCoords(feature, e.lngLat);
       html = `
-        <div class="text-center" style="color: #000;">
+        <div class="text-center fg-black">
           <h6 class="mb-0">${props.name || "Unknown Station"} ${renderFlagImg(props.flagId)}</h6>
           ${props.code ? `<p class="m-0 fg-3" style="font-size: 0.85em;">${props.code}</p>` : ""}
         </div>`;
     } else if (layerId === "ferry-route-lines" || layerId === "ferry-wake") {
       html = `
-        <div class="text-center" style="color: #000;">
+        <div class="text-center fg-black">
           <h6 class="mb-0">${props.operator || "Ferry"}</h6>
           <p class="m-0">${props.route || "Unknown Route"}</p>
         </div>`;
@@ -925,7 +926,7 @@ permalink: /travel
     ) {
       coordinates = getPointCoords(feature, e.lngLat);
       html = `
-        <div class="text-center" style="color: #000;">
+        <div class="text-center fg-black">
           <h6 class="mb-0">${props.name || "Ferry Terminal"} ${renderFlagImg(props.flagId)}</h6>
         </div>`;
     }
