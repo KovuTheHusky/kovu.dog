@@ -179,7 +179,7 @@ permalink: /travel
   function renderFlagImg(flagId) {
     const url = getFlagUrl(flagId);
     if (!url) return "";
-    return `<img src="${url}" style="height: 1em; width: 1em; object-fit: cover; border-radius: 50%; position: relative; top: -2px; vertical-align: bottom; margin-left: 4px;">`;
+    return `<img src="${url}" alt="" style="height: 1em; width: 1em; object-fit: cover; border-radius: 50%; position: relative; top: -2px; vertical-align: bottom; margin-left: 4px;">`;
   }
 
   function getPointCoords(feature, clickLngLat) {
@@ -826,7 +826,7 @@ permalink: /travel
         html +=
           ` <a href="https://foursquare.com/v/` +
           props.id +
-          `" class="btn-icon rounded-circle" style="background-color: #ffa633;"><img src="{{ 'simple-icons/icons/swarm.svg' | node_module_url }}" style="filter: invert(1); width: 20px; height: 20px;"></a>`;
+          `" class="btn-icon rounded-circle" style="background-color: #ffa633;"><img src="{{ 'simple-icons/icons/swarm.svg' | node_module_url }}" alt="Swarm" style="filter: invert(1); width: 20px; height: 20px;"></a>`;
       }
       html +=
         ` <a href="https://maps.apple.com/?sll=` +
@@ -835,13 +835,13 @@ permalink: /travel
         coordinates[0] +
         "&q=" +
         props.name +
-        `" class="btn-icon rounded-circle" style="background-color: #999999;"><img src="{{ 'simple-icons/icons/apple.svg' | node_module_url }}" style="filter: invert(1); width: 20px; height: 20px;"></a> `;
+        `" class="btn-icon rounded-circle" style="background-color: #999999;"><img src="{{ 'simple-icons/icons/apple.svg' | node_module_url }}" alt="Apple Maps" style="filter: invert(1); width: 20px; height: 20px;"></a> `;
       html +=
         ` <a href="https://www.google.com/maps/search/?api=1&query=` +
         coordinates[1] +
         "," +
         coordinates[0] +
-        `" class="btn-icon rounded-circle" style="background-color: #4285f4;"><img src="{{ 'simple-icons/icons/googlemaps.svg' | node_module_url }}" style="filter: invert(1); width: 20px; height: 20px;"></a> `;
+        `" class="btn-icon rounded-circle" style="background-color: #4285f4;"><img src="{{ 'simple-icons/icons/googlemaps.svg' | node_module_url }}" alt="Google Maps" style="filter: invert(1); width: 20px; height: 20px;"></a> `;
       html += "</div>";
     } else if (
       layerId === "airport-points" ||
