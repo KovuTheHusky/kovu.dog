@@ -6,6 +6,47 @@ permalink: /metrics
 ---
 
 <div class="container">
+  <h3 class="text-center mb-9">Health</h3>
+  <div class="row gy-7">
+    <div class="sm:col-6">
+      <div class="card">
+        <div class="card-body">
+          <h4 class="card-title">Weight &amp; Body Fat</h4>
+        </div>
+        <div class="card-body">
+          <div class="position-relative ratio-16x9">
+            <canvas id="weight-body-fat"></canvas>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="sm:col-6">
+      <div class="card">
+        <div class="card-body">
+          <h4 class="card-title">BMI</h4>
+        </div>
+        <div class="card-body">
+          <div class="position-relative ratio-16x9">
+            <canvas id="bmi"></canvas>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="sm:col-6">
+      <div class="card">
+        <div class="card-body">
+          <h4 class="card-title">Lean Mass &amp; Fat Mass</h4>
+        </div>
+        <div class="card-body">
+          <div class="position-relative ratio-16x9">
+            <canvas id="lean-fat-mass"></canvas>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <h3 class="text-center mt-14 mb-9">Clout</h3>
   <div class="row gy-7">
     <div class="sm:col-6">
       <div class="card">
@@ -105,6 +146,18 @@ permalink: /metrics
 <script src="{{ 'chart.js/dist/chart.umd.js' | node_module_url }}"></script>
 <script src="{{ 'chartjs-plugin-annotation/dist/chartjs-plugin-annotation.min.js' | node_module_url }}"></script>
 <script>
+  function getCssColor(variable) {
+    const el = document.createElement("span");
+    el.style.color = `var(${variable})`;
+    document.body.appendChild(el);
+    const color = getComputedStyle(el).color;
+    el.remove();
+    return color;
+  }
+
+  const primaryColor = getCssColor("--primary-fg");
+  const secondaryColor = getCssColor("--secondary-fg");
+
   const monthNames = [
     "January",
     "February",
@@ -120,16 +173,25 @@ permalink: /metrics
     "December",
   ];
 
-  const months = [];
-  const labels = [];
-  for (let year = 2018; year <= 2026; year++) {
-    for (let month = 1; month <= 12; month++) {
-      months.push(`${year}-${String(month).padStart(2, "0")}`);
-      labels.push(`${monthNames[month - 1]} ${year}`);
+  function buildMonthRange(startYear, endYear) {
+    const months = [];
+    const labels = [];
+    for (let year = startYear; year <= endYear; year++) {
+      for (let month = 1; month <= 12; month++) {
+        months.push(`${year}-${String(month).padStart(2, "0")}`);
+        labels.push(`${monthNames[month - 1]} ${year}`);
+      }
     }
+    return { months, labels };
   }
 
-  const options = {
+  const { months: healthMonths, labels: healthLabels } = buildMonthRange(
+    2013,
+    2026,
+  );
+  const { months, labels } = buildMonthRange(2018, 2026);
+
+  const baseOptions = {
     maintainAspectRatio: false,
     animation: {
       duration: 0,
@@ -143,6 +205,328 @@ permalink: /metrics
         hitRadius: 10,
       },
     },
+    spanGaps: true,
+  };
+
+  const health = {
+    weight: {
+      "2013-01": 200.0,
+      "2013-11": 213.9,
+      "2013-12": 210.0,
+      "2014-01": 204.6,
+      "2014-02": 200.4,
+      "2014-03": 194.6,
+      "2014-04": 193.7,
+      "2014-05": 189.3,
+      "2014-06": 181.5,
+      "2015-08": 189.8,
+      "2016-03": 177.2,
+      "2016-04": 179.4,
+      "2016-06": 211.4,
+      "2016-09": 205.7,
+      "2016-10": 205.6,
+      "2016-11": 205.6,
+      "2017-08": 203.4,
+      "2017-12": 200.7,
+      "2018-01": 202.3,
+      "2018-03": 200.6,
+      "2018-04": 202.1,
+      "2018-08": 196.7,
+      "2018-09": 191.9,
+      "2019-01": 192.5,
+      "2019-09": 176.3,
+      "2019-10": 169.2,
+      "2019-11": 165.5,
+      "2019-12": 160.8,
+      "2020-01": 155.8,
+      "2020-02": 154.7,
+      "2020-03": 151.6,
+      "2020-04": 148.5,
+      "2020-05": 147.7,
+      "2020-06": 150.6,
+      "2020-07": 148.9,
+      "2020-08": 143.4,
+      "2020-09": 150.4,
+      "2020-10": 147.1,
+      "2020-11": 147.1,
+      "2020-12": 148.1,
+      "2021-01": 147.8,
+      "2021-03": 153.0,
+      "2021-04": 150.9,
+      "2021-11": 152.6,
+      "2021-12": 157.5,
+      "2022-02": 157.6,
+      "2022-03": 159.4,
+      "2024-02": 180.0,
+      "2024-12": 173.4,
+      "2025-10": 185.8,
+      "2025-11": 182.5,
+      "2025-12": 186.7,
+      "2026-01": 182.3,
+    },
+    bodyFat: {
+      "2013-11": 36.1,
+      "2013-12": 35.9,
+      "2014-01": 32.9,
+      "2014-02": 32.8,
+      "2014-03": 32.5,
+      "2014-04": 29.9,
+      "2014-05": 26.7,
+      "2014-06": 26.5,
+      "2016-03": 21.4,
+      "2016-04": 23.1,
+      "2016-06": 29.1,
+      "2016-09": 26.6,
+      "2016-10": 28.3,
+      "2016-11": 29.7,
+      "2017-12": 24.2,
+      "2018-01": 26.0,
+      "2018-03": 27.6,
+      "2018-04": 26.1,
+      "2018-08": 27.6,
+      "2018-09": 27.0,
+      "2019-01": 26.4,
+      "2019-09": 20.9,
+      "2019-10": 17.2,
+      "2019-11": 18.6,
+      "2019-12": 18.3,
+      "2020-01": 15.8,
+      "2020-02": 14.4,
+      "2020-03": 13.6,
+      "2020-04": 14.4,
+      "2020-05": 14.8,
+      "2020-06": 14.8,
+      "2020-07": 13.8,
+      "2020-08": 13.8,
+      "2020-09": 13.9,
+      "2020-10": 13.4,
+      "2020-11": 12.3,
+      "2020-12": 11.4,
+      "2021-01": 11.6,
+      "2021-03": 13.9,
+      "2021-04": 15.4,
+      "2021-11": 16.9,
+      "2021-12": 19.2,
+      "2022-03": 19.7,
+      "2024-12": 23.6,
+      "2025-10": 29.9,
+      "2025-11": 29.1,
+      "2025-12": 30.2,
+      "2026-01": 29.1,
+    },
+  };
+
+  new Chart(document.getElementById("weight-body-fat"), {
+    type: "line",
+    data: {
+      labels: healthLabels,
+      datasets: [
+        {
+          label: "Weight (lbs)",
+          data: healthMonths.map((month) => health.weight[month] ?? null),
+          borderColor: primaryColor,
+          yAxisID: "y",
+          fill: false,
+        },
+        {
+          label: "Body Fat (%)",
+          data: healthMonths.map((month) => health.bodyFat[month] ?? null),
+          borderColor: secondaryColor,
+          yAxisID: "y1",
+          fill: false,
+        },
+      ],
+    },
+    options: {
+      ...baseOptions,
+      interaction: {
+        mode: "index",
+        intersect: false,
+      },
+      scales: {
+        y: {
+          type: "linear",
+          display: true,
+          position: "left",
+          title: {
+            display: true,
+            text: "Weight (lbs)",
+          },
+        },
+        y1: {
+          type: "linear",
+          display: true,
+          position: "right",
+          title: {
+            display: true,
+            text: "Body Fat (%)",
+          },
+          grid: {
+            drawOnChartArea: false,
+          },
+        },
+      },
+      plugins: {
+        legend: {
+          display: true,
+        },
+        tooltip: {
+          enabled: true,
+        },
+      },
+    },
+  });
+
+  new Chart(document.getElementById("lean-fat-mass"), {
+    type: "line",
+    data: {
+      labels: healthLabels,
+      datasets: [
+        {
+          label: "Lean Mass (lbs)",
+          data: healthMonths.map((month) => {
+            const weight = health.weight[month];
+            const bodyFat = health.bodyFat[month];
+            return weight == null || bodyFat == null
+              ? null
+              : Math.round(weight * (1 - bodyFat / 100) * 10) / 10;
+          }),
+          borderColor: primaryColor,
+          fill: false,
+        },
+        {
+          label: "Fat Mass (lbs)",
+          data: healthMonths.map((month) => {
+            const weight = health.weight[month];
+            const bodyFat = health.bodyFat[month];
+            return weight == null || bodyFat == null
+              ? null
+              : Math.round(weight * (bodyFat / 100) * 10) / 10;
+          }),
+          borderColor: secondaryColor,
+          fill: false,
+        },
+      ],
+    },
+    options: {
+      ...baseOptions,
+      interaction: {
+        mode: "index",
+        intersect: false,
+      },
+      scales: {
+        y: {
+          title: {
+            display: true,
+            text: "Mass (lbs)",
+          },
+        },
+      },
+      plugins: {
+        legend: {
+          display: true,
+        },
+        tooltip: {
+          enabled: true,
+        },
+      },
+    },
+  });
+
+  const heightInches = 5 * 12 + 7;
+  new Chart(document.getElementById("bmi"), {
+    type: "line",
+    data: {
+      labels: healthLabels,
+      datasets: [
+        {
+          label: "BMI",
+          data: healthMonths.map((month) => {
+            const weight = health.weight[month];
+            return weight == null
+              ? null
+              : Math.round(
+                  ((weight * 703) / (heightInches * heightInches)) * 10,
+                ) / 10;
+          }),
+          borderColor: primaryColor,
+          fill: false,
+        },
+      ],
+    },
+    options: {
+      ...baseOptions,
+      scales: {
+        y: {
+          suggestedMin: 17,
+          suggestedMax: 35,
+        },
+      },
+      plugins: {
+        annotation: {
+          annotations: [
+            {
+              id: "bmi-healthy",
+              type: "line",
+              scaleID: "y",
+              value: 18.5,
+              borderColor: "#5dde95",
+              borderDash: [4, 4],
+              borderWidth: 1.5,
+              label: {
+                backgroundColor: "#5dde95",
+                color: "#343a40",
+                content: "Healthy (18.5)",
+                display: true,
+                position: "end",
+              },
+            },
+            {
+              id: "bmi-overweight",
+              type: "line",
+              scaleID: "y",
+              value: 25,
+              borderColor: "#ffc107",
+              borderDash: [4, 4],
+              borderWidth: 1.5,
+              label: {
+                backgroundColor: "#ffc107",
+                color: "#343a40",
+                content: "Overweight (25)",
+                display: true,
+                position: "end",
+              },
+            },
+            {
+              id: "bmi-obese",
+              type: "line",
+              scaleID: "y",
+              value: 30,
+              borderColor: "#dc3545",
+              borderDash: [4, 4],
+              borderWidth: 1.5,
+              label: {
+                backgroundColor: "#dc3545",
+                color: "#ffffff",
+                content: "Obese (30)",
+                display: true,
+                position: "end",
+              },
+            },
+          ],
+        },
+        legend: {
+          display: false,
+        },
+        tooltip: {
+          enabled: true,
+        },
+      },
+    },
+  });
+
+  const options = {
+    ...baseOptions,
     plugins: {
       annotation: {
         annotations: [
@@ -183,7 +567,6 @@ permalink: /metrics
         enabled: true,
       },
     },
-    spanGaps: true,
   };
 
   const metrics = {
@@ -550,7 +933,7 @@ permalink: /metrics
         datasets: [
           {
             data: months.map((month) => series[month] ?? null),
-            borderColor: "#ffffff",
+            borderColor: primaryColor,
             fill: false,
           },
         ],
