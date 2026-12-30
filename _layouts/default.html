@@ -2,6 +2,9 @@
 <html lang="en" data-bs-theme="dark">
   <head>
     <meta charset="utf-8" />
+    {% if page.noindex %}
+    <meta name="robots" content="noindex, nofollow" />
+    {% endif %}
     <meta name="color-scheme" content="only dark" />
     <meta
       name="description"
@@ -299,8 +302,8 @@
               </nav>
             </div>
             {% assign is_more = false %} {% if page.url == '/countries' or
-            page.url == '/states' or page.url == '/metrics' or page.url == '/qr'
-            %} {% assign is_more = true %} {% endif %}
+            page.url == '/states' or page.url == '/qr' %} {% assign is_more =
+            true %} {% endif %}
             <div>
               <button
                 type="button"
@@ -336,15 +339,6 @@
                   href="/states"
                   ><i class="fa-solid fa-fw fa-flag-usa" aria-hidden="true"></i
                   >States</a
-                >
-                <a
-                  class="nav-link justify-content-start{% if page.url == '/metrics' %} active{% endif %}"
-                  href="/metrics"
-                  ><i
-                    class="fa-solid fa-fw fa-chart-line"
-                    aria-hidden="true"
-                  ></i
-                  >Metrics</a
                 >
                 <a
                   class="nav-link justify-content-start{% if page.url == '/qr' %} active{% endif %}"
