@@ -1,9 +1,12 @@
 ---
-layout: post-image
+layout: post
 title: "Letter from the Chairperson for Furcationland 2025"
 date: 2025-04-10 12:00:00 -0000
-image: letter-from-the-chairperson-for-furcationland-2025-1
 ---
+
+<div class="md:col-4 col-6 float-end ms-4 mb-3">
+  <img src="/assets/images/posts/letter-from-the-chairperson-for-furcationland-2025-1.webp" alt="letter-from-the-chairperson-for-furcationland-2025-1" class="w-100 rounded">
+</div>
 
 This past year has been hard for me. It wouldn’t be fair to start this letter any other way. I write this not because I want to bring you down but because I want to remind you of the person underneath that fur, behind those starry eyes, hiding beneath that goofy grin.
 
@@ -11,8 +14,8 @@ There's something uniquely fascinating about this fandom. It allows us to explor
 
 The friends I've made and the deeper connections I've forged this past year have helped me dig out of the hole I had found myself in. Even when it doesn’t feel like it, it’s going to be okay.
 
-<div class="md:col-4 col-6 float-start text-center ps-1 pe-1 ms-1 me-1">
-  <img src="/assets/images/posts/letter-from-the-chairperson-for-furcationland-2025-2.webp" alt="letter-from-the-chairperson-for-furcationland-2025-1" class="w-100 rounded">
+<div class="md:col-4 col-6 float-start me-4 mb-3">
+  <img src="/assets/images/posts/letter-from-the-chairperson-for-furcationland-2025-2.webp" alt="letter-from-the-chairperson-for-furcationland-2025-2" class="w-100 rounded">
 </div>
 
 Despite the challenges of the past year, my excitement for this year’s convention remains incredibly high. This year's theme, Fuzzytown Fair, has inspired us to expand beyond the hotel and embrace Portland as our very own town fair or carnival.

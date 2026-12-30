@@ -27,6 +27,9 @@
   ),
   $progress-tokens: (
     --progress-bar-color: var(--primary-contrast),
+  ),
+  $range-tokens: (
+    --range-track-fill-bg: transparent,
   )
 );
 @use "variables";

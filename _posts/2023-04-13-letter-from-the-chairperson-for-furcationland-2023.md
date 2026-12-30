@@ -1,9 +1,12 @@
 ---
-layout: post-image
+layout: post
 title: "Letter from the Chairperson for Furcationland 2023"
 date: 2023-04-13 12:00:00 -0000
-image: letter-from-the-chairperson-for-furcationland-2023
 ---
+
+<div class="md:col-4 col-6 float-end ms-4 mb-3">
+  <img src="/assets/images/posts/letter-from-the-chairperson-for-furcationland-2023.webp" alt="letter-from-the-chairperson-for-furcationland-2023" class="w-100 rounded">
+</div>
 
 It is my pleasure to welcome you to Furcationland 2023: Spring Into Maine!
 

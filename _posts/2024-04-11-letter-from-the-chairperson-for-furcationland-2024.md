@@ -1,9 +1,12 @@
 ---
-layout: post-image
+layout: post
 title: "Letter from the Chairperson for Furcationland 2024"
 date: 2024-04-11 12:00:00 -0000
-image: letter-from-the-chairperson-for-furcationland-2024
 ---
+
+<div class="md:col-4 col-6 float-end ms-4 mb-3">
+  <img src="/assets/images/posts/letter-from-the-chairperson-for-furcationland-2024.webp" alt="letter-from-the-chairperson-for-furcationland-2024" class="w-100 rounded">
+</div>
 
 I guess we did alright last year. We all worked our tails off, crossed our fingers, and hoped at least a few hundred furry friends would walk through those doors. Then eight hundred of you rushed Portland like it was doorbusters on Black Friday.
 
