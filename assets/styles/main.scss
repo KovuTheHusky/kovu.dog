@@ -2,6 +2,10 @@
 ---
 
 @use "bootstrap/scss/bootstrap" with (
+  $spacers: (
+    13: 3.5rem,
+    14: 4rem,
+  ),
   $theme-colors: (
     "primary": (
       "base": #5dde95,

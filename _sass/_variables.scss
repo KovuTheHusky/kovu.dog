@@ -1,16 +1,4 @@
 @layer custom {
-  .gpb {
-    padding-bottom: 66px !important;
-  }
-
-  .gmt {
-    margin-top: 66px !important;
-  }
-
-  .gmb {
-    margin-bottom: 66px !important;
-  }
-
   #masonry {
     margin-bottom: -24px;
   }
@@ -94,10 +82,6 @@
 
   .post *:last-child {
     margin-bottom: 0;
-  }
-
-  a.disabled {
-    text-decoration: line-through;
   }
 
   #timeline {

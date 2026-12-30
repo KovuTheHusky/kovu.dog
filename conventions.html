@@ -30,7 +30,7 @@ redirect_from:
     {{ up_next.emoji }}
   </p>
   {% endif %} {% if future_cons.size > 0 %}
-  <h3 class="gmt">Future</h3>
+  <h3 class="mt-14">Future</h3>
   {% assign current_future_year = "" %} {% for con in future_cons %} {% assign
   con_year = con.start_date | date: "%Y" %} {% if con_year !=
   current_future_year %}
@@ -47,7 +47,7 @@ redirect_from:
     }}
   </p>
   {% endfor %} {% endif %} {% if past_cons.size > 0 %}
-  <h3 class="gmt">Past</h3>
+  <h3 class="mt-14">Past</h3>
   {% assign past_cons_reversed = past_cons | reverse %} {% assign
   current_past_year = nil %} {% for con in past_cons_reversed %} {% assign
   con_year = con.start_date | date: "%Y" | plus: 0 %} {% if current_past_year ==
