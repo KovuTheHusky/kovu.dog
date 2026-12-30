@@ -256,7 +256,6 @@ masonry: true
     var args = window.location.hash.replace("#", "");
     if (args == "") {
       args = "active/inactive/wip";
-      history.replaceState(null, "", "#" + args);
     }
     filter(args);
   }

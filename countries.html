@@ -10032,22 +10032,23 @@ permalink: /countries
   </div>
 </div>
 <script>
+  const defaultYear = {{ 'now' | date: "%Y" }};
+
   $(document).on('input', '#slider', function() { // fix dc years
-    window.location.hash = parseInt($(this).val());
+    var year = parseInt($(this).val());
+    history.replaceState(null, '', '#' + year);
+    update(year);
   });
   window.addEventListener('hashchange', fn, false);
 
   window.onload = fn;
 
   function fn() {
-    if (!window.location.hash) {
-      window.location.hash = {{ 'now' | date: "%Y" }};
-    }
-    update();
+    var parsed = parseInt(window.location.hash.replace('#', ''));
+    update(isNaN(parsed) ? defaultYear : parsed);
   }
 
-  function update() {
-    var year = parseInt(window.location.hash.replace('#', ''));
+  function update(year) {
     $('#slider').val(year);
     $('#slider-value').html(year);
     switch (year) {
