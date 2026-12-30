@@ -1,12 +1,12 @@
 <!doctype html>
-<html lang="en" style="background: #121212; color: #fff; overflow: hidden">
+<html lang="en" data-bs-theme="dark" class="overflow-hidden">
   <head>
     <meta charset="utf-8" />
     <link rel="stylesheet" href="/assets/styles/main.css" />
     <script src="{{ 'jquery/dist/jquery.min.js' | node_module_url }}"></script>
     <script
+      type="module"
       src="{{ 'bootstrap/dist/js/bootstrap.bundle.min.js' | node_module_url }}"
-      defer
     ></script>
     <script
       src="{{ '@twemoji/api/dist/twemoji.min.js' | node_module_url }}"
@@ -31,9 +31,9 @@
     <div class="row h-100">
       <div class="col-1"></div>
       <div class="col-5 mt-auto mb-auto">
-        <div class="container-fluid py-5">
-          <h1 class="display-1 fw-bold">{{ page.title }}</h1>
-          <h3 class="display-3">{{ page.subtitle }}</h3>
+        <div class="container-fluid py-12">
+          <h1 class="text-6xl fw-bold">{{ page.title }}</h1>
+          <h3 class="text-4xl">{{ page.subtitle }}</h3>
         </div>
       </div>
     </div>

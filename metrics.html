@@ -3,23 +3,147 @@ layout: page
 title: Metrics
 subtitle: "Tracking health &amp; clout..."
 permalink: /metrics
+sitemap: false
+noindex: true
 ---
 
 <div class="container">
-  <h5>Bluesky</h5>
-  <canvas id="bluesky" height="150"></canvas>
-  <h5 class="gmt">X</h5>
-  <canvas id="x" height="150"></canvas>
-  <h5 class="gmt">TikTok</h5>
-  <canvas id="tiktok" height="150"></canvas>
-  <h5 class="gmt">Twitch</h5>
-  <canvas id="twitch" height="150"></canvas>
-  <h5 class="gmt">YouTube</h5>
-  <canvas id="youtube" height="150"></canvas>
+  <h3 class="text-center mb-9">Health</h3>
+  <div class="row gy-7">
+    <div class="sm:col-6">
+      <div class="card">
+        <div class="card-body">
+          <h4 class="card-title">Weight &amp; Body Fat</h4>
+          <div class="position-relative ratio-16x9">
+            <canvas id="weight-body-fat"></canvas>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="sm:col-6">
+      <div class="card">
+        <div class="card-body">
+          <h4 class="card-title">BMI</h4>
+          <div class="position-relative ratio-16x9">
+            <canvas id="bmi"></canvas>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="sm:col-6">
+      <div class="card">
+        <div class="card-body">
+          <h4 class="card-title">Lean Mass &amp; Fat Mass</h4>
+          <div class="position-relative ratio-16x9">
+            <canvas id="lean-fat-mass"></canvas>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <h3 class="text-center mt-14 mb-9">Clout</h3>
+  <div class="row gy-7">
+    <div class="sm:col-6">
+      <div class="card">
+        <div class="card-body">
+          <h4 class="card-title">Bluesky</h4>
+          <div class="position-relative ratio-16x9">
+            <canvas id="bluesky"></canvas>
+          </div>
+          <div class="d-flex flex-wrap gap-2">
+            <a
+              href="https://bsky.app/profile/kovu.dog"
+              class="btn-solid theme-primary"
+              >View</a
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="sm:col-6">
+      <div class="card">
+        <div class="card-body">
+          <h4 class="card-title">X</h4>
+          <div class="position-relative ratio-16x9">
+            <canvas id="x"></canvas>
+          </div>
+          <div class="d-flex flex-wrap gap-2">
+            <a href="https://x.com/kovuthehusky" class="btn-solid theme-primary"
+              >View</a
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="sm:col-6">
+      <div class="card">
+        <div class="card-body">
+          <h4 class="card-title">TikTok</h4>
+          <div class="position-relative ratio-16x9">
+            <canvas id="tiktok"></canvas>
+          </div>
+          <div class="d-flex flex-wrap gap-2">
+            <a
+              href="https://tiktok.com/@kovuthehusky"
+              class="btn-solid theme-primary"
+              >View</a
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="sm:col-6">
+      <div class="card">
+        <div class="card-body">
+          <h4 class="card-title">Twitch</h4>
+          <div class="position-relative ratio-16x9">
+            <canvas id="twitch"></canvas>
+          </div>
+          <div class="d-flex flex-wrap gap-2">
+            <a
+              href="https://twitch.tv/kovuthehusky"
+              class="btn-solid theme-primary"
+              >View</a
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="sm:col-6">
+      <div class="card">
+        <div class="card-body">
+          <h4 class="card-title">YouTube</h4>
+          <div class="position-relative ratio-16x9">
+            <canvas id="youtube"></canvas>
+          </div>
+          <div class="d-flex flex-wrap gap-2">
+            <a
+              href="https://youtube.com/c/kovuthehusky"
+              class="btn-solid theme-primary"
+              >View</a
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
 </div>
 <script src="{{ 'chart.js/dist/chart.umd.js' | node_module_url }}"></script>
 <script src="{{ 'chartjs-plugin-annotation/dist/chartjs-plugin-annotation.min.js' | node_module_url }}"></script>
 <script>
+  function getCssColor(variable) {
+    const el = document.createElement("span");
+    el.style.color = `var(${variable})`;
+    document.body.appendChild(el);
+    const color = getComputedStyle(el).color;
+    el.remove();
+    return color;
+  }
+
+  const primaryColor = getCssColor("--primary-fg");
+  const secondaryColor = getCssColor("--secondary-fg");
+
   const monthNames = [
     "January",
     "February",
@@ -35,16 +159,25 @@ permalink: /metrics
     "December",
   ];
 
-  const months = [];
-  const labels = [];
-  for (let year = 2018; year <= 2026; year++) {
-    for (let month = 1; month <= 12; month++) {
-      months.push(`${year}-${String(month).padStart(2, "0")}`);
-      labels.push(`${monthNames[month - 1]} ${year}`);
+  function buildMonthRange(seriesGroup, fallbackStartYear, fallbackEndYear) {
+    const years = Object.values(seriesGroup)
+      .flatMap((series) => Object.keys(series))
+      .map((key) => Number(key.slice(0, 4)));
+    const startYear = Math.min(fallbackStartYear, ...years);
+    const endYear = Math.max(fallbackEndYear, ...years);
+    const months = [];
+    const labels = [];
+    for (let year = startYear; year <= endYear; year++) {
+      for (let month = 1; month <= 12; month++) {
+        months.push(`${year}-${String(month).padStart(2, "0")}`);
+        labels.push(`${monthNames[month - 1]} ${year}`);
+      }
     }
+    return { months, labels };
   }
 
-  const options = {
+  const baseOptions = {
+    maintainAspectRatio: false,
     animation: {
       duration: 0,
     },
@@ -57,419 +190,287 @@ permalink: /metrics
         hitRadius: 10,
       },
     },
-    plugins: {
-      annotation: {
-        annotations: [
-          {
-            id: "vline",
-            type: "line",
-            scaleID: "x",
-            value: "May 2020",
-            borderColor: "#666",
-            borderDash: [4, 4],
-            borderWidth: 2,
-            label: {
-              backgroundColor: "#666",
-              content: "Fursuit",
-              display: true,
-            },
-          },
-          {
-            id: "vline2",
-            type: "line",
-            scaleID: "x",
-            value: "January 2022",
-            borderColor: "#666",
-            borderDash: [4, 4],
-            borderWidth: 2,
-            label: {
-              backgroundColor: "#666",
-              content: "Model",
-              display: true,
-            },
-          },
-        ],
-      },
-      legend: {
-        display: false,
-      },
-      tooltip: {
-        enabled: true,
-      },
-    },
     spanGaps: true,
   };
 
-  const metrics = {
-    bluesky: {
-      "2023-08": 36,
-      "2023-09": 130,
-      "2023-10": 168,
-      "2023-11": 180,
-      "2023-12": 195,
-      "2024-01": 198,
-      "2024-02": 199,
-      "2024-03": 200,
-      "2024-04": 204,
-      "2024-05": 206,
-      "2024-06": 208,
-      "2024-07": 209,
-      "2024-08": 212,
-      "2024-09": 215,
-      "2024-10": 218,
-      "2024-11": 298,
-      "2024-12": 379,
-      "2025-01": 403,
-      "2025-02": 433,
-      "2025-03": 444,
-      "2025-04": 450,
-      "2025-05": 485,
-      "2025-06": 495,
-      "2025-07": 504,
-      "2025-08": 518,
-      "2025-09": 521,
-      "2025-10": 526,
-      "2025-11": 533,
-      "2025-12": 542,
-      "2026-01": 555,
-      "2026-02": 564,
-      "2026-03": 569,
-      "2026-04": 573,
-      "2026-05": 584,
-      "2026-06": 590,
-      "2026-07": 595,
-      "2026-08": 602,
-      "2026-09": 615,
-      "2026-10": 620,
-      "2026-11": 623,
-      "2026-12": 627,
-    },
-    x: {
-      "2018-01": 521,
-      "2018-02": 519,
-      "2018-03": 516,
-      "2018-04": 512,
-      "2018-05": 511,
-      "2018-06": 508,
-      "2018-07": 507,
-      "2018-08": 508,
-      "2018-09": 488,
-      "2018-10": 487,
-      "2018-11": 486,
-      "2018-12": 486,
-      "2019-01": 488,
-      "2019-02": 485,
-      "2019-03": 480,
-      "2019-04": 482,
-      "2019-05": 483,
-      "2019-06": 481,
-      "2019-07": 481,
-      "2020-05": 626,
-      "2020-06": 644,
-      "2020-07": 833,
-      "2020-08": 1011,
-      "2020-09": 1043,
-      "2020-10": 1100,
-      "2020-11": 1158,
-      "2020-12": 1214,
-      "2021-01": 1211,
-      "2021-02": 1224,
-      "2021-03": 1345,
-      "2021-04": 1343,
-      "2021-05": 1383,
-      "2021-06": 1505,
-      "2021-07": 1568,
-      "2021-08": 1609,
-      "2021-09": 1873,
-      "2021-10": 1947,
-      "2021-11": 2072,
-      "2021-12": 2274,
-      "2022-01": 2453,
-      "2022-02": 2573,
-      "2022-03": 2791,
-      "2022-04": 2904,
-      "2022-05": 2982,
-      "2022-06": 3080,
-      "2022-07": 3121,
-      "2022-08": 3182,
-      "2022-09": 3227,
-      "2022-10": 3321,
-      "2022-11": 3466,
-      "2022-12": 3652,
-      "2023-01": 3789,
-      "2023-02": 3849,
-      "2023-03": 3874,
-      "2023-04": 3896,
-      "2023-05": 3987,
-      "2023-06": 4030,
-      "2023-07": 4060,
-      "2023-08": 4100,
-      "2023-09": 4130,
-      "2023-10": 4144,
-      "2023-11": 4170,
-      "2023-12": 4193,
-      "2024-01": 4218,
-      "2024-02": 4243,
-      "2024-03": 4258,
-      "2024-04": 4257,
-      "2024-05": 4312,
-    },
-    tiktok: {
-      "2021-10": 5010,
-      "2021-11": 5520,
-      "2021-12": 8603,
-      "2022-01": 11400,
-      "2022-02": 12200,
-      "2022-03": 14200,
-      "2022-04": 15200,
-      "2022-05": 16500,
-      "2022-06": 17200,
-      "2022-09": 17600,
-      "2022-11": 21100,
-      "2022-12": 23100,
-      "2023-01": 25200,
-      "2023-02": 26100,
-      "2023-03": 26500,
-      "2023-04": 26900,
-      "2023-05": 27000,
-      "2023-06": 27000,
-      "2023-07": 27000,
-      "2023-08": 26900,
-      "2023-09": 26900,
-      "2023-10": 26900,
-      "2023-11": 26900,
-      "2023-12": 26900,
-      "2024-01": 26900,
-      "2024-02": 26900,
-      "2024-03": 26900,
-      "2024-04": 26800,
-      "2024-05": 26800,
-      "2024-06": 26800,
-      "2024-07": 26800,
-      "2024-08": 26700,
-      "2024-09": 26800,
-      "2024-10": 26800,
-      "2024-11": 26800,
-      "2024-12": 26800,
-      "2025-01": 26800,
-      "2025-02": 26800,
-      "2025-03": 26800,
-      "2025-04": 26700,
-      "2025-05": 26800,
-      "2025-06": 26800,
-      "2025-07": 26700,
-      "2025-08": 26700,
-      "2025-09": 26700,
-      "2025-10": 26700,
-      "2025-11": 26600,
-      "2025-12": 26600,
-      "2026-01": 26600,
-      "2026-02": 26600,
-      "2026-03": 26600,
-      "2026-04": 26500,
-      "2026-05": 26500,
-      "2026-06": 26500,
-      "2026-07": 26500,
-      "2026-08": 26400,
-      "2026-09": 26400,
-      "2026-10": 26400,
-      "2026-11": 26400,
-      "2026-12": 26400,
-    },
-    twitch: {
-      "2018-06": 9,
-      "2018-07": 9,
-      "2018-08": 9,
-      "2018-10": 9,
-      "2018-11": 9,
-      "2018-12": 9,
-      "2019-01": 9,
-      "2019-02": 9,
-      "2019-03": 9,
-      "2019-04": 9,
-      "2019-05": 9,
-      "2019-06": 8,
-      "2019-07": 8,
-      "2019-08": 9,
-      "2019-09": 9,
-      "2019-10": 9,
-      "2019-11": 9,
-      "2019-12": 9,
-      "2020-01": 9,
-      "2020-02": 9,
-      "2020-03": 9,
-      "2020-04": 9,
-      "2020-05": 10,
-      "2020-06": 23,
-      "2020-07": 24,
-      "2020-08": 25,
-      "2020-09": 24,
-      "2020-10": 24,
-      "2020-11": 24,
-      "2020-12": 25,
-      "2021-01": 25,
-      "2021-02": 25,
-      "2021-03": 25,
-      "2021-04": 25,
-      "2021-05": 25,
-      "2021-06": 25,
-      "2021-07": 24,
-      "2021-08": 24,
-      "2021-09": 25,
-      "2021-10": 25,
-      "2021-11": 25,
-      "2021-12": 26,
-      "2022-01": 26,
-      "2022-02": 45,
-      "2022-03": 73,
-      "2022-04": 77,
-      "2022-05": 115,
-      "2022-06": 123,
-      "2022-07": 123,
-      "2022-08": 128,
-      "2022-09": 132,
-      "2022-10": 163,
-      "2022-11": 164,
-      "2022-12": 166,
-      "2023-01": 177,
-      "2023-03": 185,
-      "2023-04": 186,
-      "2023-05": 184,
-      "2023-06": 185,
-      "2023-07": 188,
-      "2023-08": 192,
-      "2023-09": 193,
-      "2023-10": 196,
-      "2023-11": 197,
-      "2023-12": 197,
-      "2024-01": 196,
-      "2024-02": 197,
-      "2024-03": 198,
-      "2024-04": 198,
-      "2024-05": 199,
-      "2024-06": 197,
-      "2024-07": 197,
-      "2024-08": 196,
-      "2024-09": 195,
-      "2024-10": 195,
-      "2024-11": 194,
-      "2024-12": 193,
-      "2025-01": 195,
-      "2025-02": 194,
-      "2025-03": 194,
-      "2025-04": 194,
-      "2025-05": 193,
-      "2025-06": 192,
-      "2025-07": 192,
-      "2025-08": 194,
-      "2025-09": 195,
-      "2025-10": 196,
-      "2025-11": 196,
-      "2025-12": 196,
-      "2026-01": 196,
-      "2026-02": 196,
-      "2026-03": 196,
-      "2026-04": 196,
-      "2026-05": 196,
-      "2026-06": 196,
-      "2026-07": 196,
-      "2026-08": 196,
-      "2026-09": 195,
-      "2026-10": 195,
-      "2026-11": 195,
-      "2026-12": 195,
-    },
-    youtube: {
-      "2020-12": 77,
-      "2021-01": 78,
-      "2021-02": 78,
-      "2021-03": 78,
-      "2021-04": 79,
-      "2021-05": 81,
-      "2021-06": 80,
-      "2021-07": 84,
-      "2021-08": 88,
-      "2021-09": 90,
-      "2021-10": 91,
-      "2021-11": 95,
-      "2021-12": 97,
-      "2022-01": 99,
-      "2022-02": 103,
-      "2022-03": 108,
-      "2022-04": 114,
-      "2022-05": 119,
-      "2022-06": 124,
-      "2022-07": 125,
-      "2022-08": 128,
-      "2022-09": 131,
-      "2022-10": 135,
-      "2022-11": 136,
-      "2022-12": 139,
-      "2023-01": 145,
-      "2023-02": 144,
-      "2023-03": 144,
-      "2023-04": 144,
-      "2023-05": 144,
-      "2023-06": 146,
-      "2023-07": 148,
-      "2023-08": 151,
-      "2023-09": 154,
-      "2023-10": 155,
-      "2023-11": 155,
-      "2023-12": 156,
-      "2024-01": 158,
-      "2024-02": 156,
-      "2024-03": 156,
-      "2024-04": 157,
-      "2024-05": 157,
-      "2024-06": 158,
-      "2024-07": 161,
-      "2024-08": 165,
-      "2024-09": 166,
-      "2024-10": 167,
-      "2024-11": 169,
-      "2024-12": 172,
-      "2025-01": 173,
-      "2025-02": 172,
-      "2025-03": 172,
-      "2025-04": 172,
-      "2025-05": 173,
-      "2025-06": 173,
-      "2025-07": 176,
-      "2025-08": 176,
-      "2025-09": 177,
-      "2025-10": 181,
-      "2025-11": 181,
-      "2025-12": 182,
-      "2026-01": 184,
-      "2026-02": 184,
-      "2026-03": 183,
-      "2026-04": 185,
-      "2026-05": 187,
-      "2026-06": 188,
-      "2026-07": 187,
-      "2026-08": 188,
-      "2026-09": 189,
-      "2026-10": 190,
-      "2026-11": 191,
-      "2026-12": 191,
-    },
-  };
+  fetch("/assets/data/metrics.json")
+    .then((response) => response.json())
+    .then(({ health, clout }) => {
+      const { months: healthMonths, labels: healthLabels } = buildMonthRange(
+        health,
+        2013,
+        2026,
+      );
+      const { months, labels } = buildMonthRange(clout, 2018, 2026);
 
-  for (const [id, series] of Object.entries(metrics)) {
-    new Chart(document.getElementById(id), {
-      type: "line",
-      data: {
-        labels,
-        datasets: [
-          {
-            data: months.map((month) => series[month] ?? null),
-            borderColor: "#ffffff",
-            fill: false,
+      new Chart(document.getElementById("weight-body-fat"), {
+        type: "line",
+        data: {
+          labels: healthLabels,
+          datasets: [
+            {
+              label: "Weight (lbs)",
+              data: healthMonths.map((month) => health.weight[month] ?? null),
+              borderColor: primaryColor,
+              yAxisID: "y",
+              fill: false,
+            },
+            {
+              label: "Body Fat (%)",
+              data: healthMonths.map((month) => health.bodyFat[month] ?? null),
+              borderColor: secondaryColor,
+              yAxisID: "y1",
+              fill: false,
+            },
+          ],
+        },
+        options: {
+          ...baseOptions,
+          interaction: {
+            mode: "index",
+            intersect: false,
           },
-        ],
-      },
-      options,
+          scales: {
+            y: {
+              type: "linear",
+              display: true,
+              position: "left",
+              title: {
+                display: true,
+                text: "Weight (lbs)",
+              },
+            },
+            y1: {
+              type: "linear",
+              display: true,
+              position: "right",
+              title: {
+                display: true,
+                text: "Body Fat (%)",
+              },
+              grid: {
+                drawOnChartArea: false,
+              },
+            },
+          },
+          plugins: {
+            legend: {
+              display: true,
+            },
+            tooltip: {
+              enabled: true,
+            },
+          },
+        },
+      });
+
+      new Chart(document.getElementById("lean-fat-mass"), {
+        type: "line",
+        data: {
+          labels: healthLabels,
+          datasets: [
+            {
+              label: "Lean Mass (lbs)",
+              data: healthMonths.map((month) => {
+                const weight = health.weight[month];
+                const bodyFat = health.bodyFat[month];
+                return weight == null || bodyFat == null
+                  ? null
+                  : Math.round(weight * (1 - bodyFat / 100) * 10) / 10;
+              }),
+              borderColor: primaryColor,
+              fill: false,
+            },
+            {
+              label: "Fat Mass (lbs)",
+              data: healthMonths.map((month) => {
+                const weight = health.weight[month];
+                const bodyFat = health.bodyFat[month];
+                return weight == null || bodyFat == null
+                  ? null
+                  : Math.round(weight * (bodyFat / 100) * 10) / 10;
+              }),
+              borderColor: secondaryColor,
+              fill: false,
+            },
+          ],
+        },
+        options: {
+          ...baseOptions,
+          interaction: {
+            mode: "index",
+            intersect: false,
+          },
+          scales: {
+            y: {
+              title: {
+                display: true,
+                text: "Mass (lbs)",
+              },
+            },
+          },
+          plugins: {
+            legend: {
+              display: true,
+            },
+            tooltip: {
+              enabled: true,
+            },
+          },
+        },
+      });
+
+      const heightInches = 5 * 12 + 7;
+      new Chart(document.getElementById("bmi"), {
+        type: "line",
+        data: {
+          labels: healthLabels,
+          datasets: [
+            {
+              label: "BMI",
+              data: healthMonths.map((month) => {
+                const weight = health.weight[month];
+                return weight == null
+                  ? null
+                  : Math.round(
+                      ((weight * 703) / (heightInches * heightInches)) * 10,
+                    ) / 10;
+              }),
+              borderColor: primaryColor,
+              fill: false,
+            },
+          ],
+        },
+        options: {
+          ...baseOptions,
+          scales: {
+            y: {
+              suggestedMin: 17,
+              suggestedMax: 35,
+            },
+          },
+          plugins: {
+            annotation: {
+              annotations: [
+                {
+                  id: "bmi-healthy",
+                  type: "line",
+                  scaleID: "y",
+                  value: 18.5,
+                  borderColor: "#5dde95",
+                  borderDash: [4, 4],
+                  borderWidth: 1.5,
+                  label: {
+                    backgroundColor: "#5dde95",
+                    color: "#343a40",
+                    content: "Healthy (18.5)",
+                    display: true,
+                    position: "end",
+                  },
+                },
+                {
+                  id: "bmi-overweight",
+                  type: "line",
+                  scaleID: "y",
+                  value: 25,
+                  borderColor: "#ffc107",
+                  borderDash: [4, 4],
+                  borderWidth: 1.5,
+                  label: {
+                    backgroundColor: "#ffc107",
+                    color: "#343a40",
+                    content: "Overweight (25)",
+                    display: true,
+                    position: "end",
+                  },
+                },
+                {
+                  id: "bmi-obese",
+                  type: "line",
+                  scaleID: "y",
+                  value: 30,
+                  borderColor: "#dc3545",
+                  borderDash: [4, 4],
+                  borderWidth: 1.5,
+                  label: {
+                    backgroundColor: "#dc3545",
+                    color: "#ffffff",
+                    content: "Obese (30)",
+                    display: true,
+                    position: "end",
+                  },
+                },
+              ],
+            },
+            legend: {
+              display: false,
+            },
+            tooltip: {
+              enabled: true,
+            },
+          },
+        },
+      });
+
+      const options = {
+        ...baseOptions,
+        plugins: {
+          annotation: {
+            annotations: [
+              {
+                id: "vline",
+                type: "line",
+                scaleID: "x",
+                value: "May 2020",
+                borderColor: "#666",
+                borderDash: [4, 4],
+                borderWidth: 2,
+                label: {
+                  backgroundColor: "#666",
+                  content: "Fursuit",
+                  display: true,
+                },
+              },
+              {
+                id: "vline2",
+                type: "line",
+                scaleID: "x",
+                value: "January 2022",
+                borderColor: "#666",
+                borderDash: [4, 4],
+                borderWidth: 2,
+                label: {
+                  backgroundColor: "#666",
+                  content: "Model",
+                  display: true,
+                },
+              },
+            ],
+          },
+          legend: {
+            display: false,
+          },
+          tooltip: {
+            enabled: true,
+          },
+        },
+      };
+
+      for (const [id, series] of Object.entries(clout)) {
+        new Chart(document.getElementById(id), {
+          type: "line",
+          data: {
+            labels,
+            datasets: [
+              {
+                data: months.map((month) => series[month] ?? null),
+                borderColor: primaryColor,
+                fill: false,
+              },
+            ],
+          },
+          options,
+        });
+      }
     });
-  }
 </script>

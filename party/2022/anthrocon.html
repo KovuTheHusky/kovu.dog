@@ -23,10 +23,11 @@ masonry: true
     font-family: "Fireworks";
     src: url("/assets/fonts/fireworks.ttf") format("truetype");
   }
-  .content .col-sm-6 {
+  .content .sm\:col-6 {
     margin-bottom: 50px !important;
   }
-  a {
+  .pre-content a,
+  .page a {
     color: #fff;
   }
   h1 {
@@ -74,7 +75,7 @@ masonry: true
   }
 </style>
 <ul
-  class="nav nav-pills justify-content-center gmb"
+  class="nav nav-pills d-flex w-fit mx-auto mb-14"
   id="list-tab"
   role="tablist"
 >
@@ -82,7 +83,7 @@ masonry: true
     <a
       class="nav-link"
       id="invite-list"
-      data-bs-toggle="list"
+      data-bs-toggle="tab"
       href="#invite"
       role="tab"
       >Invite</a
@@ -92,7 +93,7 @@ masonry: true
     <a
       class="nav-link"
       id="drinks-list"
-      data-bs-toggle="list"
+      data-bs-toggle="tab"
       href="#drinks"
       role="tab"
       >Drinks</a
@@ -102,7 +103,7 @@ masonry: true
     <a
       class="nav-link active"
       id="gallery-list"
-      data-bs-toggle="list"
+      data-bs-toggle="tab"
       href="#gallery"
       role="tab"
       >Gallery</a
@@ -110,7 +111,7 @@ masonry: true
   </li>
 </ul>
 <div class="tab-content" id="nav-tabContent">
-  <div class="tab-pane fade" id="invite" role="tabpanel">
+  <div class="tab-pane" id="invite" role="tabpanel">
     <div class="container text-center">
       <a href="/assets/images/parties/ac-2022/poster.webp" data-fancybox
         ><img
@@ -120,15 +121,15 @@ masonry: true
       /></a>
     </div>
   </div>
-  <div class="tab-pane fade" id="drinks" role="tabpanel">
+  <div class="tab-pane" id="drinks" role="tabpanel">
     <div class="content container text-center rounded">
       <h1
-        class="d-none d-md-inline-block mb-0"
+        class="d-none md:d-inline-block mb-0"
         style="padding-top: 50px; font-size: 5em"
       >
         Cocktails
       </h1>
-      <h1 class="d-md-none mb-0" style="padding-top: 50px; font-size: 5em">
+      <h1 class="md:d-none mb-0" style="padding-top: 50px; font-size: 5em">
         Cock<br />tails
       </h1>
       <div style="font-size: 0.75em">
@@ -154,7 +155,7 @@ masonry: true
       </div>
       <div class="container">
         <div class="row">
-          <div class="col-sm-6">
+          <div class="sm:col-6">
             <img
               src="/assets/images/parties/ac-2022/red-rocket.webp"
               alt="Red Rocket"
@@ -164,7 +165,7 @@ masonry: true
             <h3>Red Rocket</h3>
             tequila, triple sec, watermelon schnapps, sweet &amp; sour
           </div>
-          <div class="col-sm-6">
+          <div class="sm:col-6">
             <img
               src="/assets/images/parties/ac-2022/pina-colada.webp"
               alt="Pina Colada"
@@ -176,7 +177,7 @@ masonry: true
           </div>
         </div>
         <div class="row">
-          <div class="col-sm-6">
+          <div class="sm:col-6">
             <img
               src="/assets/images/parties/ac-2022/blue-lagoon.webp"
               alt="Blue Lagoon"
@@ -186,7 +187,7 @@ masonry: true
             <h3>Blue Lagoon</h3>
             vodka, blue cura&ccedil;ao, lemonade
           </div>
-          <div class="col-sm-6">
+          <div class="sm:col-6">
             <img
               src="/assets/images/parties/ac-2022/pop-rocks.webp"
               alt="Pop Rocks"
@@ -200,10 +201,14 @@ masonry: true
       </div>
     </div>
   </div>
-  <div class="tab-pane fade show active" id="gallery" role="tabpanel">
+  <div class="tab-pane active" id="gallery" role="tabpanel">
     <div class="container text-center">
-      <div id="masonry" class="row" data-masonry='{"percentPosition": true }'>
-        <div class="col-sm-4 mb-4">
+      <div
+        id="masonry"
+        class="row"
+        data-masonry='{"percentPosition": true, "gutter": 24}'
+      >
+        <div class="sm:col-4 mb-7">
           <a
             href="/assets/images/parties/ac-2022/-1-0.mp4"
             data-fancybox="media"
@@ -213,7 +218,7 @@ masonry: true
               alt=""
           /></a>
         </div>
-        <div class="col-sm-4 mb-4">
+        <div class="sm:col-4 mb-7">
           <a
             href="/assets/images/parties/ac-2022/-1-1.mp4"
             data-fancybox="media"
@@ -223,7 +228,7 @@ masonry: true
               alt=""
           /></a>
         </div>
-        <div class="col-sm-4 mb-4">
+        <div class="sm:col-4 mb-7">
           <a
             href="/assets/images/parties/ac-2022/0-0901.webp"
             data-fancybox="media"
@@ -233,7 +238,7 @@ masonry: true
               alt=""
           /></a>
         </div>
-        <div class="col-sm-4 mb-4">
+        <div class="sm:col-4 mb-7">
           <a
             href="/assets/images/parties/ac-2022/0-0901a.webp"
             data-fancybox="media"
@@ -243,7 +248,7 @@ masonry: true
               alt=""
           /></a>
         </div>
-        <div class="col-sm-4 mb-4">
+        <div class="sm:col-4 mb-7">
           <a
             href="/assets/images/parties/ac-2022/0-0901b.webp"
             data-fancybox="media"
@@ -253,7 +258,7 @@ masonry: true
               alt=""
           /></a>
         </div>
-        <div class="col-sm-4 mb-4">
+        <div class="sm:col-4 mb-7">
           <a
             href="/assets/images/parties/ac-2022/0-1127.webp"
             data-fancybox="media"
@@ -263,7 +268,7 @@ masonry: true
               alt=""
           /></a>
         </div>
-        <div class="col-sm-4 mb-4">
+        <div class="sm:col-4 mb-7">
           <a
             href="/assets/images/parties/ac-2022/0-X.webp"
             data-fancybox="media"
@@ -273,7 +278,7 @@ masonry: true
               alt=""
           /></a>
         </div>
-        <div class="col-sm-4 mb-4">
+        <div class="sm:col-4 mb-7">
           <a
             href="/assets/images/parties/ac-2022/0-Xa.webp"
             data-fancybox="media"
@@ -290,13 +295,15 @@ masonry: true
 <script>
   $(function () {
     var hash = window.location.hash;
-    hash && $('ul.nav a[href="' + hash + '"]').tab("show");
+    if (hash) {
+      var trigger = document.querySelector('ul.nav a[href="' + hash + '"]');
+      if (trigger) {
+        trigger.click();
+      }
+    }
 
-    $(".nav-pills a").click(function (e) {
-      $(this).tab("show");
-      var scrollmem = $("body").scrollTop() || $("html").scrollTop();
-      window.location.hash = this.hash;
-      $("html,body").scrollTop(scrollmem);
+    $(".nav-pills a").on("shown.bs.tab", function () {
+      history.replaceState(null, "", this.hash);
     });
   });
 </script>

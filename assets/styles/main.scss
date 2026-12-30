@@ -1,5 +1,35 @@
 ---
 ---
 
-@import "variables";
-@import "bootstrap/scss/bootstrap";
+@use "bootstrap/scss/bootstrap" with (
+  $spacers: (
+    13: 3.5rem,
+    14: 4rem,
+  ),
+  $theme-colors: (
+    "primary": (
+      "base": #5dde95,
+      "fg": #5dde95,
+      "fg-emphasis": color-mix(in oklch, #5dde95 85%, var(--fg-body)),
+      "bg": #5dde95,
+      "bg-subtle": color-mix(in oklch, #5dde95 20%, var(--bg-body)),
+      "bg-muted": color-mix(in oklch, #5dde95 30%, var(--bg-body)),
+      "border": color-mix(in oklch, #5dde95 50%, var(--bg-body)),
+      "focus-ring": color-mix(in oklch, #5dde95 65%, var(--bg-body)),
+      "contrast": #343a40,
+    ),
+  ),
+  $theme-bgs: (
+    "body": light-dark(var(--white), #121212),
+  ),
+  $theme-fgs: (
+    "body": light-dark(var(--gray-900), #fff),
+  ),
+  $progress-tokens: (
+    --progress-bar-color: var(--primary-contrast),
+  ),
+  $range-tokens: (
+    --range-track-fill-bg: transparent,
+  )
+);
+@use "custom";

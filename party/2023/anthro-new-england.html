@@ -14,10 +14,11 @@ fancybox: true
     font-family: "Subway";
     src: url("/assets/fonts/subway.ttf") format("truetype");
   }
-  .content .col-sm-6 {
+  .content .sm\:col-6 {
     margin-bottom: 50px !important;
   }
-  a {
+  .pre-content a,
+  .page a {
     color: #fff;
   }
   h1 {
@@ -52,7 +53,7 @@ fancybox: true
   }
 </style>
 <ul
-  class="nav nav-pills justify-content-center gmb"
+  class="nav nav-pills d-flex w-fit mx-auto mb-14"
   id="list-tab"
   role="tablist"
 >
@@ -60,7 +61,7 @@ fancybox: true
     <a
       class="nav-link"
       id="invite-list"
-      data-bs-toggle="list"
+      data-bs-toggle="tab"
       href="#invite"
       role="tab"
       >Invite</a
@@ -70,7 +71,7 @@ fancybox: true
     <a
       class="nav-link"
       id="food-list"
-      data-bs-toggle="list"
+      data-bs-toggle="tab"
       href="#food"
       role="tab"
       >Food</a
@@ -80,7 +81,7 @@ fancybox: true
     <a
       class="nav-link active"
       id="drink-list"
-      data-bs-toggle="list"
+      data-bs-toggle="tab"
       href="#drink"
       role="tab"
       >Drink</a
@@ -90,7 +91,7 @@ fancybox: true
     <a
       class="nav-link disabled"
       id="gallery-list"
-      data-bs-toggle="list"
+      data-bs-toggle="tab"
       href="#gallery"
       role="tab"
       >Gallery</a
@@ -98,7 +99,7 @@ fancybox: true
   </li>
 </ul>
 <div class="tab-content" id="nav-tabContent">
-  <div class="tab-pane fade" id="invite" role="tabpanel">
+  <div class="tab-pane" id="invite" role="tabpanel">
     <div class="container text-center">
       <a
         href="/assets/images/parties/ane-2023/poster.webp"
@@ -111,7 +112,7 @@ fancybox: true
       /></a>
     </div>
   </div>
-  <div class="tab-pane fade" id="food" role="tabpanel">
+  <div class="tab-pane" id="food" role="tabpanel">
     <div class="container text-center" style="padding: 0; position: relative">
       <div class="content container text-center rounded">
         <h1 class="d-inline-block" style="padding-top: 50px; font-size: 5em">
@@ -139,9 +140,8 @@ fancybox: true
           "
         />
         <div class="container">
-          <div class="row">
-            <div class="col-sm-3"></div>
-            <div class="col-sm-6">
+          <div class="row justify-content-center">
+            <div class="sm:col-6">
               <img
                 src="/assets/images/parties/ane-2023/sandwiches.webp"
                 alt="Sandwiches"
@@ -153,7 +153,7 @@ fancybox: true
             </div>
           </div>
           <div class="row">
-            <div class="col-sm-6">
+            <div class="sm:col-6">
               <img
                 src="/assets/images/parties/ane-2023/street-fruit.webp"
                 alt="Street Fruit"
@@ -163,7 +163,7 @@ fancybox: true
               <h3>Street Fruit</h3>
               mango, papaya, pineapple, watermelon
             </div>
-            <div class="col-sm-6">
+            <div class="sm:col-6">
               <img
                 src="/assets/images/parties/ane-2023/subway-churro.webp"
                 alt="Subway Churro"
@@ -178,7 +178,7 @@ fancybox: true
       </div>
     </div>
   </div>
-  <div class="tab-pane fade show active" id="drink" role="tabpanel">
+  <div class="tab-pane active" id="drink" role="tabpanel">
     <div class="container text-center" style="padding: 0; position: relative">
       <div class="content container text-center rounded">
         <h1 class="d-inline-block" style="padding-top: 50px; font-size: 5em">
@@ -206,9 +206,8 @@ fancybox: true
           "
         />
         <div class="container">
-          <div class="row">
-            <div class="col-sm-3"></div>
-            <div class="col-sm-6">
+          <div class="row justify-content-center">
+            <div class="sm:col-6">
               <img
                 src="/assets/images/parties/ane-2023/iced-t.webp"
                 alt="Iced T"
@@ -228,7 +227,7 @@ fancybox: true
             </div>
           </div>
           <div class="row">
-            <div class="col-sm-6">
+            <div class="sm:col-6">
               <img
                 src="/assets/images/parties/ane-2023/subway-juice.webp"
                 alt="Subway Juice"
@@ -238,7 +237,7 @@ fancybox: true
               <h3>Subway Juice</h3>
               vodka, green juice, lemon juice, agave nectar
             </div>
-            <div class="col-sm-6">
+            <div class="sm:col-6">
               <img
                 src="/assets/images/parties/ane-2023/redbird-daiquiri.webp"
                 alt="Redbird Daiquiri"
@@ -250,7 +249,7 @@ fancybox: true
             </div>
           </div>
           <div class="row">
-            <div class="col-sm-6">
+            <div class="sm:col-6">
               <img
                 src="/assets/images/parties/ane-2023/the-lionel.webp"
                 alt="The LIONel"
@@ -260,7 +259,7 @@ fancybox: true
               <h3>The <u>LION</u>el</h3>
               white cr&egrave;me de cacao, peppermint schnapps, half &amp; half
             </div>
-            <div class="col-sm-6">
+            <div class="sm:col-6">
               <img
                 src="/assets/images/parties/ane-2023/the-caboose.webp"
                 alt="The Caboose"
@@ -275,18 +274,20 @@ fancybox: true
       </div>
     </div>
   </div>
-  <div class="tab-pane fade" id="gallery" role="tabpanel"></div>
+  <div class="tab-pane" id="gallery" role="tabpanel"></div>
 </div>
 <script>
   $(function () {
     var hash = window.location.hash;
-    hash && $('ul.nav a[href="' + hash + '"]').tab("show");
+    if (hash) {
+      var trigger = document.querySelector('ul.nav a[href="' + hash + '"]');
+      if (trigger) {
+        trigger.click();
+      }
+    }
 
-    $(".nav-pills a").click(function (e) {
-      $(this).tab("show");
-      var scrollmem = $("body").scrollTop() || $("html").scrollTop();
-      window.location.hash = this.hash;
-      $("html,body").scrollTop(scrollmem);
+    $(".nav-pills a").on("shown.bs.tab", function () {
+      history.replaceState(null, "", this.hash);
     });
   });
 

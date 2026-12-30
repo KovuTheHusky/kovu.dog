@@ -7,58 +7,74 @@ masonry: true
 ---
 
 <div class="container">
-  <div class="card" style="margin-bottom: 66px">
+  <div class="card mb-14 overflow-hidden">
     <div class="card-body">
-      <h5 class="card-title">
+      <div
+        id="overlay"
+        class="position-absolute top-0 start-0 w-100 h-100 d-flex justify-content-center align-items-center bg-black bg-opacity-50 z-2"
+      >
+        <div
+          class="spinner-border fg-primary"
+          role="status"
+          style="--spinner-width: 3rem; --spinner-height: 3rem"
+        >
+          <span class="visually-hidden">Loading&mldr;</span>
+        </div>
+      </div>
+      <h4 class="card-title">
         Survival
-        <span id="status" class="badge bg-danger">Offline</span>
-      </h5>
-      <p class="card-text align-middle">
+        <span id="status" class="badge invisible">Loading&mldr;</span>
+      </h4>
+      <p class="card-text">
         A world started in version 1.4.5.6. No world download is available at
         this time.
       </p>
     </div>
-    <div class="row">
-      <div class="col-sm-6 col-left">
+    <div class="row g-0 border-top">
+      <div class="sm:col-6">
         <ul id="live" class="list-group list-group-flush">
           <li class="list-group-item d-flex justify-content-between">
-            Version<span id="version">Offline</span>
+            Version<span id="version"></span>
           </li>
         </ul>
       </div>
-      <div class="col-sm-6 col-right">
+      <div class="sm:col-6 col-right">
         <ul id="live-playerlist" class="list-group list-group-flush">
           <li
             id="playercount"
             class="list-group-item d-flex justify-content-between"
           >
-            Players<span id="players">Offline</span>
+            Players<span id="players"></span>
           </li>
         </ul>
       </div>
     </div>
-    <div class="card-body" style="border-top: 1px solid #808080">
+    <div class="card-body flex-row flex-wrap gap-2 border-top">
       <a
         href="steam://rungameid/105600//-j%2040.75.7.193"
-        class="btn btn-primary disabled remote"
+        class="btn-solid theme-primary disabled remote"
         >Connect</a
       >
       <a
         href="https://terraria.{{ site.hostname }}"
-        class="btn btn-secondary disabled"
+        class="btn-solid theme-secondary disabled"
         >Map</a
       >
-      <a href="https://discord.gg/MAsddFy6hv" class="btn btn-secondary"
+      <a href="https://discord.gg/MAsddFy6hv" class="btn-solid theme-secondary"
         >Discord</a
       >
     </div>
   </div>
 </div>
-<div id="timeline" class="gmb" style="height: 255px"></div>
+<div id="timeline" class="mb-14" style="height: 255px"></div>
 <div class="container">
-  <div id="masonry" class="row" data-masonry='{"percentPosition": true }'>
+  <div
+    id="masonry"
+    class="row"
+    data-masonry='{"percentPosition": true, "gutter": 24}'
+  >
     {% for world in site.data.terraria %}
-    <div class="col-sm-6 mb-4">
+    <div class="sm:col-6 mb-7">
       <div class="card">
         {% if world.image %}
         <img
@@ -68,51 +84,32 @@ masonry: true
         />
         {% endif %}
         <div class="card-body">
-          <h5 class="card-title">
-            {{ world.title }} {% if world.badge %}
-            <span class="badge bg-{{ world.badge.color }}"
-              >{{ world.badge.label }}</span
-            >
-            {% endif %} {% if world.icon %}
+          <h4 class="card-title d-flex justify-content-between">
+            <span>
+              {{ world.title }} {% if world.badge %}
+              <span class="badge theme-{{ world.badge.color }}"
+                >{{ world.badge.label }}</span
+              >
+              {% endif %}
+            </span>
+            {% if world.icon %}
             <img
-              class="float-right"
               src="/assets/images/{{ world.icon }}"
               alt="{{ world.title }}"
               style="width: 24px; height: 24px; vertical-align: top"
             />
             {% endif %}
-          </h5>
-          <p class="card-text align-middle">{{ world.description }}</p>
-          {% if world.list %}
-        </div>
-        <ul id="live" class="list-group list-group-flush">
-          {% for item in world.list %}
-          <li class="list-group-item d-flex justify-content-between">
-            {{ item.label }}<span
-              id="{{ item.id }}"
-              {%
-              if
-              item.popover
-              %}
-              data-bs-toggle="popover"
-              data-content="{{ item.popover }}"
-              data-html="true"
-              {%
-              endif
-              %}
-              >{{ item.text }}</span
+          </h4>
+          <p class="card-text">{{ world.description }}</p>
+          <div class="d-flex flex-wrap gap-2">
+            {% for button in world.buttons %}
+            <a
+              href="{{ button.link }}"
+              class="btn-solid {% if button.primary %}theme-primary{% else %}theme-secondary{% endif %}"
+              >{{ button.label }}</a
             >
-          </li>
-          {% endfor %}
-        </ul>
-        <div class="card-body">
-          {% endif %} {% for button in world.buttons %}
-          <a
-            href="{{ button.link }}"
-            class="btn {% if button.primary %}btn-primary{% else %}btn-secondary{% endif %}"
-            >{{ button.label }}</a
-          >
-          {% endfor %}
+            {% endfor %}
+          </div>
         </div>
       </div>
     </div>
@@ -218,10 +215,13 @@ masonry: true
 
   function refresh() {
     $.getJSON("https://api.{{ site.hostname }}/terraria.json", function (data) {
-      $("#status").text("Online");
+      $("#overlay").hide();
+      $("#status")
+        .text("Online")
+        .removeClass("invisible")
+        .addClass("theme-success")
+        .removeClass("theme-danger");
       $(".remote").removeClass("disabled");
-      $("#status").addClass("bg-success");
-      $("#status").removeClass("bg-danger");
       $("#version").text(data["serverversion"].substring(1));
       $("#players").text(data["playercount"] + " / " + data["maxplayers"]);
       var playernames = [];
@@ -242,20 +242,18 @@ masonry: true
       $.each(part, function (key, value) {
         $(".player-" + value).remove();
       });
-      if (data["playercount"] > 0) {
-        $("#playercount").css("border-bottom", "none");
-      } else {
-        $("#playercount").css("border-bottom", "1px solid rgba(0,0,0,.125)");
-      }
       players = playernames;
     }).fail(function () {
-      $("#status").text("Offline");
+      $("#overlay").hide();
+      $("#status")
+        .text("Offline")
+        .removeClass("invisible")
+        .addClass("theme-danger")
+        .removeClass("theme-success");
       $(".remote").addClass("disabled");
-      $("#status").addClass("bg-danger");
-      $("#status").removeClass("bg-success");
       $("#version").text("Offline");
       $("#players").text("Offline");
-      $(".player-").remove();
+      $(".player").remove();
     });
   }
 

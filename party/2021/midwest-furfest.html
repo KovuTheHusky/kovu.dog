@@ -10,7 +10,7 @@ fancybox: true
 ---
 
 <ul
-  class="nav nav-pills justify-content-center gmb"
+  class="nav nav-pills d-flex w-fit mx-auto mb-14"
   id="list-tab"
   role="tablist"
 >
@@ -18,7 +18,7 @@ fancybox: true
     <a
       class="nav-link active"
       id="invite-list"
-      data-bs-toggle="list"
+      data-bs-toggle="tab"
       href="#invite"
       role="tab"
       >Invite</a
@@ -28,7 +28,7 @@ fancybox: true
     <a
       class="nav-link disabled"
       id="drinks-list"
-      data-bs-toggle="list"
+      data-bs-toggle="tab"
       href="#drinks"
       role="tab"
       >Drinks</a
@@ -38,7 +38,7 @@ fancybox: true
     <a
       class="nav-link disabled"
       id="gallery-list"
-      data-bs-toggle="list"
+      data-bs-toggle="tab"
       href="#gallery"
       role="tab"
       >Gallery</a
@@ -46,7 +46,7 @@ fancybox: true
   </li>
 </ul>
 <div class="tab-content" id="nav-tabContent">
-  <div class="tab-pane fade show active" id="invite" role="tabpanel">
+  <div class="tab-pane active" id="invite" role="tabpanel">
     <div class="container text-center">
       <a href="/assets/images/parties/mff-2021/poster.webp" data-fancybox
         ><img
@@ -56,19 +56,21 @@ fancybox: true
       /></a>
     </div>
   </div>
-  <div class="tab-pane fade" id="drinks" role="tabpanel"></div>
-  <div class="tab-pane fade" id="gallery" role="tabpanel"></div>
+  <div class="tab-pane" id="drinks" role="tabpanel"></div>
+  <div class="tab-pane" id="gallery" role="tabpanel"></div>
 </div>
 <script>
   $(function () {
     var hash = window.location.hash;
-    hash && $('ul.nav a[href="' + hash + '"]').tab("show");
+    if (hash) {
+      var trigger = document.querySelector('ul.nav a[href="' + hash + '"]');
+      if (trigger) {
+        trigger.click();
+      }
+    }
 
-    $(".nav-pills a").click(function (e) {
-      $(this).tab("show");
-      var scrollmem = $("body").scrollTop() || $("html").scrollTop();
-      window.location.hash = this.hash;
-      $("html,body").scrollTop(scrollmem);
+    $(".nav-pills a").on("shown.bs.tab", function () {
+      history.replaceState(null, "", this.hash);
     });
   });
 </script>

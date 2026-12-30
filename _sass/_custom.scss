@@ -1,0 +1,336 @@
+@layer custom {
+  [data-masonry] {
+    margin-bottom: -24px;
+  }
+
+  ::-webkit-scrollbar {
+    width: 12px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #343a40;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: gray;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #fff;
+  }
+
+  html,
+  body {
+    height: 100%;
+  }
+
+  #playercount {
+    border-bottom: none !important;
+  }
+
+  .player {
+    border-top: none !important;
+    border-bottom: none !important;
+  }
+
+  .mapboxgl-canvas {
+    border: none !important;
+    outline: none !important;
+  }
+
+  .mapboxgl-popup-close-button {
+    display: none;
+  }
+
+  .mapboxgl-popup-content {
+    padding: 12px !important;
+  }
+
+  .mapboxgl-popup-tip {
+    margin: -1px;
+  }
+
+  .mapboxgl-ctrl-attrib a {
+    color: #000 !important;
+  }
+
+  .list-group-item a:hover span:last-child {
+    text-decoration: underline !important;
+  }
+
+  .page *:last-child {
+    margin-bottom: 0;
+  }
+
+  .post img {
+    margin: 0 auto;
+    display: block;
+  }
+
+  .post img[src*="Screen%20Shot"] {
+    zoom: 50%;
+  }
+
+  .post ol img {
+    margin-left: 0;
+  }
+
+  #timeline {
+    width: 100%;
+  }
+
+  #timeline rect,
+  #timeline path {
+    stroke-width: 0;
+  }
+
+  #timeline text {
+    fill: #fff;
+  }
+
+  #timeline svg g:first-of-type rect:not(:last-child) {
+    fill: #121212;
+  }
+
+  .tile-grid {
+    text-align: center;
+    font-size: 0;
+    display: grid;
+    grid-auto-rows: auto;
+    grid-auto-flow: dense;
+    vertical-align: middle;
+    padding: 0;
+    grid-gap: 12px;
+  }
+
+  .grid-about {
+    grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr));
+  }
+
+  .grid-about a:any-link {
+    color: #fff;
+    font-size: 1rem;
+    padding: 16px;
+    text-decoration: none;
+  }
+
+  .grid-about a:any-link img {
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    margin: 0;
+    vertical-align: middle;
+    pointer-events: none;
+    filter: invert(1);
+  }
+
+  .grid-about a:any-link span {
+    line-height: 100%;
+    margin-top: 8px;
+    display: block;
+    white-space: nowrap;
+  }
+
+  .grid-pokemon {
+    grid-template-columns: repeat(auto-fill, minmax(6rem, 1fr));
+  }
+
+  .grid-pokemon div {
+    font-size: 1rem;
+    padding: 16px;
+    text-decoration: none;
+  }
+
+  .grid-pokemon div.n {
+    filter: grayscale(100%) opacity(25%);
+  }
+
+  .grid-pokemon div span.pokemon-icon {
+    image-rendering: pixelated;
+  }
+
+  .grid-pokemon div .pokemon-medal-wrap {
+    position: relative;
+    display: block;
+    aspect-ratio: 1;
+    line-height: 0;
+  }
+
+  .grid-pokemon div img.pokemon-medal {
+    display: block;
+    width: 100%;
+    padding: 0;
+    margin: 0;
+  }
+
+  .medal-sparkle-star {
+    position: absolute;
+    width: 24%;
+    height: 24%;
+    pointer-events: none;
+    background-size: contain;
+    background-repeat: no-repeat;
+    opacity: 0;
+    will-change: transform, opacity;
+    animation: medal-sparkle var(--sparkle-duration, 7.2s) ease-in-out
+      var(--sparkle-delay, 0s) infinite;
+  }
+
+  .medal-gold .medal-sparkle-star {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cdefs%3E%3CradialGradient id='g'%3E%3Cstop offset='0%25' stop-color='%23fffbe6' stop-opacity='0.95'/%3E%3Cstop offset='45%25' stop-color='%23ffe066' stop-opacity='0.5'/%3E%3Cstop offset='100%25' stop-color='%23ffd54f' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='12' cy='12' r='11' fill='url(%23g)'/%3E%3Cpath d='M12 1 Q12.8 11.2 23 12 Q12.8 12.8 12 23 Q11.2 12.8 1 12 Q11.2 11.2 12 1 Z' fill='%23fffef5'/%3E%3C/svg%3E");
+  }
+
+  .medal-platinum .medal-sparkle-star {
+    width: 28%;
+    height: 28%;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cdefs%3E%3CradialGradient id='p'%3E%3Cstop offset='0%25' stop-color='%23ffffff' stop-opacity='1'/%3E%3Cstop offset='45%25' stop-color='%23b8f2ff' stop-opacity='0.65'/%3E%3Cstop offset='100%25' stop-color='%237ce8ff' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='12' cy='12' r='11.5' fill='url(%23p)'/%3E%3Cpath d='M12 0.5 Q13 11 23.5 12 Q13 13 12 23.5 Q11 13 0.5 12 Q11 11 12 0.5 Z' fill='%23ffffff'/%3E%3C/svg%3E");
+  }
+
+  @keyframes medal-sparkle {
+    0%,
+    28%,
+    100% {
+      opacity: 0;
+      transform: translate(-50%, -50%) scale(0) rotate(0deg);
+    }
+    48% {
+      opacity: 1;
+      transform: translate(-50%, -50%) scale(1) rotate(22deg);
+    }
+    76% {
+      opacity: 0.9;
+      transform: translate(-50%, -50%) scale(0.9) rotate(38deg);
+    }
+    96% {
+      opacity: 0;
+      transform: translate(-50%, -50%) scale(0) rotate(50deg);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .medal-sparkle-star {
+      display: none;
+      animation: none;
+    }
+  }
+
+  .grid-pokemon div span.pokemon-text {
+    margin-top: 8px;
+    display: block;
+    font-size: 50%;
+    line-height: 1;
+    white-space: nowrap;
+    margin-left: -28px;
+    margin-right: -28px;
+  }
+
+  .grid-pokemon div span.pokemon-subtext {
+    font-size: 75%;
+  }
+
+  #fursuit {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -999;
+    background: url("/assets/images/fursuit.webp") no-repeat center center fixed;
+    background-size: cover;
+  }
+
+  .repo-status-concept {
+    background-color: #fff;
+    color: #333 !important;
+  }
+
+  .repo-status-wip {
+    background-color: #dfb317;
+  }
+
+  .repo-status-suspended {
+    background-color: #fe7d37;
+  }
+
+  .repo-status-abandoned {
+    background-color: #e05d44;
+  }
+
+  .repo-status-active {
+    background-color: #4c1;
+  }
+
+  .repo-status-inactive {
+    background-color: #a4a61d;
+  }
+
+  .repo-status-unsupported {
+    background-color: #9f9f9f;
+  }
+
+  .repo-status-moved {
+    background-color: #e05d44;
+  }
+
+  .emoji {
+    height: 1em;
+    position: relative;
+    top: -4px;
+    vertical-align: bottom;
+  }
+
+  .icon-mask {
+    display: inline-block;
+    width: 1.25em;
+    height: 1.25em;
+    background-color: currentcolor;
+    mask: var(--icon) center / calc(1em * var(--icon-scale, 1)) no-repeat;
+  }
+
+  [data-bs-toggle="collapse"][aria-expanded="true"] .fa-plus,
+  [data-bs-toggle="collapse"][aria-expanded="false"] .fa-minus {
+    --fa-display: none;
+  }
+
+  .kovubow {
+    --angle: 0deg;
+    border: 2px solid;
+    border-image: conic-gradient(from var(--angle), #44d262, #76e9c8, #44d262) 1;
+    animation: 10s rotate linear infinite;
+  }
+
+  .rainbow {
+    --angle: 0deg;
+    border: 2px solid;
+    border-image: conic-gradient(
+        from var(--angle),
+        red,
+        yellow,
+        lime,
+        aqua,
+        blue,
+        magenta,
+        red
+      )
+      1;
+    animation: 10s rotate linear infinite;
+  }
+
+  @keyframes rotate {
+    to {
+      --angle: 360deg;
+    }
+  }
+
+  @media only screen and (min-width: 576px) {
+    .col-right {
+      border-left: var(--border-width) solid var(--border-color);
+    }
+  }
+}
+
+@property --angle {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}

@@ -7,24 +7,22 @@ permalink: /states
 
 <style id="visited"></style>
 <div class="container text-center">
-  <div class="input-group">
-    <span class="input-group-text">1990</span>
-    <input
-      type="range"
-      class="form-control"
-      min="1990"
-      max="{{ 'now' | date: '%Y' }}"
-      value="{{ 'now' | date: '%Y' }}"
-      id="slider"
-    />
-    <span class="input-group-text">{{ 'now' | date: "%Y" }}</span>
+  <div class="d-flex align-items-center gap-4">
+    <span class="fg-2">1990</span>
+    <div class="form-range">
+      <input
+        type="range"
+        class="form-range-input"
+        min="1990"
+        max="{{ 'now' | date: '%Y' }}"
+        value="{{ 'now' | date: '%Y' }}"
+        id="slider"
+      />
+    </div>
+    <span class="fg-2">{{ 'now' | date: "%Y" }}</span>
   </div>
-  <h3 id="slider-value" class="gmt">{{ 'now' | date: "%Y" }}</h3>
-  <svg
-    xmlns="http://www.w3.org/2000/svg"
-    viewBox="0 0 959 593"
-    style="width: 100%"
-  >
+  <h3 id="slider-value" class="mt-14">{{ 'now' | date: "%Y" }}</h3>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 959 593" class="w-100">
     <defs>
       <style>
         .state {
@@ -676,7 +674,7 @@ permalink: /states
       r="5"
     ></circle>
   </svg>
-  <div class="progress mt-2" style="height: 38px">
+  <div class="progress mt-4" style="height: 38px">
     <div id="progress" class="progress-bar" role="progressbar"></div>
   </div>
 </div>

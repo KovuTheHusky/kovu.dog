@@ -7,26 +7,23 @@ masonry: true
 ---
 
 <div class="container">
-  <div class="text-center mb-4">
+  <div class="text-center mb-7">
     Filter by
-    <div class="dropdown" style="display: inline-block !important">
+    <div class="d-inline-block">
       <button
-        class="btn btn-secondary dropdown-toggle"
+        class="btn-solid theme-secondary"
         type="button"
         id="filter-label"
-        data-bs-toggle="dropdown"
+        data-bs-toggle="menu"
+        data-bs-auto-close="outside"
         aria-expanded="false"
       >
         status
       </button>
-      <ul
-        class="dropdown-menu dropdown-menu-dark"
-        id="filter"
-        aria-labelledby="filter-label"
-      >
+      <ul class="menu" id="filter" aria-labelledby="filter-label">
         <li>
           <a
-            class="dropdown-item"
+            class="menu-item"
             href="#"
             id="active"
             onclick="
@@ -39,7 +36,7 @@ masonry: true
         </li>
         <li>
           <a
-            class="dropdown-item"
+            class="menu-item"
             href="#"
             id="inactive"
             onclick="
@@ -52,7 +49,7 @@ masonry: true
         </li>
         <li>
           <a
-            class="dropdown-item"
+            class="menu-item"
             href="#"
             id="unsupported"
             onclick="
@@ -65,7 +62,7 @@ masonry: true
         </li>
         <li>
           <a
-            class="dropdown-item"
+            class="menu-item"
             href="#"
             id="concept"
             onclick="
@@ -78,7 +75,7 @@ masonry: true
         </li>
         <li>
           <a
-            class="dropdown-item"
+            class="menu-item"
             href="#"
             id="wip"
             onclick="
@@ -91,7 +88,7 @@ masonry: true
         </li>
         <li>
           <a
-            class="dropdown-item"
+            class="menu-item"
             href="#"
             id="suspended"
             onclick="
@@ -104,7 +101,7 @@ masonry: true
         </li>
         <li>
           <a
-            class="dropdown-item"
+            class="menu-item"
             href="#"
             id="abandoned"
             onclick="
@@ -117,7 +114,7 @@ masonry: true
         </li>
         <li>
           <a
-            class="dropdown-item"
+            class="menu-item"
             href="#"
             id="moved"
             onclick="
@@ -130,7 +127,7 @@ masonry: true
         </li>
         <li>
           <a
-            class="dropdown-item"
+            class="menu-item"
             href="#"
             id="unknown"
             onclick="
@@ -146,10 +143,14 @@ masonry: true
     of project.
   </div>
 
-  <div id="masonry" class="row" data-masonry='{"percentPosition": true }'>
-    <div class="col-sm-6"></div>
+  <div
+    id="masonry"
+    class="row"
+    data-masonry='{"percentPosition": true, "gutter": 24}'
+  >
+    <div class="sm:col-6"></div>
     {% for status in site.data.projects.owned %} {% for project in status[1] %}
-    <div class="col-sm-6 mb-4 repo-status-{{ status[0] }}-filter">
+    <div class="sm:col-6 mb-7 repo-status-{{ status[0] }}-filter">
       <div class="card">
         {% if project.preview_video %}
         <video class="card-img-top" autoplay loop muted playsinline>
@@ -166,7 +167,7 @@ masonry: true
         />
         {% endif %}
         <div class="card-body">
-          <h5 class="card-title d-flex justify-content-between">
+          <h4 class="card-title d-flex justify-content-between">
             <span>
               {{ project.name }} {% if project.status %}
               <span class="badge repo-status-{{ project.status | downcase }}"
@@ -176,57 +177,48 @@ masonry: true
             </span>
             {% if project.icon %}
             <img
-              class="float-right"
               src="{{ project.icon | replace_first: '/assets/images/', '/images/' | replace_first: '/images/', '/assets/images/' }}"
               alt="{{ project.name }}"
               style="width: 24px; height: 24px; vertical-align: top"
             />
             {% endif %}
-          </h5>
+          </h4>
           <p class="card-text">{{ project.description }}</p>
-          <div class="d-flex justify-content-between">
-            <div style="display: inline-block">
+          <div class="d-flex justify-content-between align-items-center gap-2">
+            <div class="d-flex gap-2">
               {% if project.button %}
-              <a href="{{ project.button.href }}" class="btn btn-primary"
+              <a
+                href="{{ project.button.href }}"
+                class="btn-solid theme-primary"
                 >{{ project.button.text }}</a
-              >
-              {% endif %} {% if project.button == nil and project.source %}
-              <a href="{{ project.source }}" class="btn btn-secondary"
-                >Source</a
               >
               {% endif %}
             </div>
-            <div style="display: inline-block">
+            <div class="d-flex gap-2">
               {% if project.source %}
-              <a href="{{ project.source }}" class="btn btn-secondary">
-                <img
-                  src="{{ '@primer/octicons/build/svg/code-24.svg' | node_module_url }}"
-                  alt="Source"
-                  class="emoji octicons"
-                />
+              <a
+                href="{{ project.source }}"
+                class="btn-solid theme-secondary"
+                aria-label="Source"
+              >
+                <i class="fa-solid fa-code" aria-hidden="true"></i>
               </a>
               {% endif %} {% if project.stars != 0 %}
               <a
                 href="{{ project.source }}/stargazers"
-                class="btn btn-secondary"
+                class="btn-solid theme-secondary"
+                aria-label="Stars"
               >
-                <img
-                  src="{{ '@primer/octicons/build/svg/star-24.svg' | node_module_url }}"
-                  alt="Stars"
-                  class="emoji octicons"
-                />
+                <i class="fa-regular fa-star" aria-hidden="true"></i>
                 {{ project.stars }}
               </a>
               {% endif %} {% if project.forks != 0 %}
               <a
                 href="{{ project.source }}/network/members"
-                class="btn btn-secondary"
+                class="btn-solid theme-secondary"
+                aria-label="Forks"
               >
-                <img
-                  src="{{ '@primer/octicons/build/svg/repo-forked-24.svg' | node_module_url }}"
-                  alt="Forks"
-                  class="emoji octicons"
-                />
+                <i class="fa-solid fa-code-fork" aria-hidden="true"></i>
                 {{ project.forks }}
               </a>
               {% endif %}

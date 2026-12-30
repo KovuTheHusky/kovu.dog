@@ -348,7 +348,7 @@
   location: Dallas, Texas
 
 - name: Blue Ridge Furfare
-  url: https://blueridgefurfare.com
+  url: https://en.wikifur.com/wiki/Blue_Ridge_Furfare
   start_date: 2022-03-10
   end_date: 2022-03-13
   location: Asheville, North Carolina
@@ -366,7 +366,7 @@
   location: Boston, Massachusetts
 
 - name: Sin City Murr Con
-  url: https://sincitymurrcon.com
+  url: https://en.wikifur.com/wiki/Sin_City_Murr_Con
   start_date: 2022-02-04
   end_date: 2022-02-06
   location: Las Vegas, Nevada
@@ -402,7 +402,7 @@
   location: Minneapolis, Minnesota
 
 - name: IndyFurCon
-  url: https://indyfurcon.com
+  url: https://indyfurcon.org
   start_date: 2021-08-20
   end_date: 2021-08-22
   location: Indianapolis, Indiana

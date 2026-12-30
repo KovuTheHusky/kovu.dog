@@ -11,16 +11,6 @@ masonry: true
     height: 61.5px;
   }
 
-  .striped-overlay {
-    background-image: repeating-linear-gradient(
-      -45deg,
-      transparent,
-      transparent 10px,
-      rgba(0, 0, 0, 0.03) 10px,
-      rgba(0, 0, 0, 0.03) 20px
-    );
-  }
-
   .tickrate-background {
     background:
       repeating-linear-gradient(
@@ -58,40 +48,31 @@ masonry: true
   }
 </style>
 <div class="container">
-  <div class="card" style="margin-bottom: 66px">
-    <div class="card-body justify-content-center align-items-center">
-      <div id="overlay">
+  <div class="card mb-14 overflow-hidden">
+    <div class="card-body">
+      <div
+        id="overlay"
+        class="position-absolute top-0 start-0 w-100 h-100 d-flex justify-content-center align-items-center bg-black bg-opacity-50 z-2"
+      >
         <div
-          class="w-100 d-flex justify-content-center align-items-center h-100"
+          class="spinner-border fg-primary"
+          role="status"
+          style="--spinner-width: 3rem; --spinner-height: 3rem"
         >
-          <div
-            class="spinner-border text-primary"
-            role="status"
-            style="
-              margin: auto;
-              display: flex;
-              position: absolute;
-              width: 3rem;
-              height: 3rem;
-            "
-          >
-            <span class="visually-hidden">Loading&mldr;</span>
-          </div>
+          <span class="visually-hidden">Loading&mldr;</span>
         </div>
       </div>
-      <h5 class="card-title">
+      <h4 class="card-title">
         Survival
-        <span id="status" class="badge" style="visibility: hidden"
-          >Loading&mldr;</span
-        >
-      </h5>
-      <p class="card-text align-middle">
+        <span id="status" class="badge invisible">Loading&mldr;</span>
+      </h4>
+      <p class="card-text">
         A world started in version 1.21.11. No world download is available at
         this time, but a live map is.
       </p>
     </div>
-    <div class="row">
-      <div class="col-sm-6 col-left">
+    <div class="row g-0 border-top">
+      <div class="sm:col-6">
         <ul id="live" class="list-group list-group-flush">
           <li class="list-group-item d-flex justify-content-between">
             Version<span id="version"></span>
@@ -106,34 +87,30 @@ masonry: true
             Weather<span id="weather"></span>
           </li>
           <li
-            class="list-group-item d-flex justify-content-between"
-            style="border-bottom: 0"
+            class="list-group-item d-flex justify-content-between border-bottom-0"
           >
             Tickrate<span id="tickrate"></span>
           </li>
           <li
             id="tickrate-item"
-            class="list-group-item chart-background"
-            style="border-top: 0; padding-top: 0"
+            class="list-group-item chart-background border-top-0 pt-0"
           >
             <canvas id="tickrate-chart" height="30"></canvas>
           </li>
           <li
-            class="list-group-item d-flex justify-content-between"
-            style="border-bottom: 0"
+            class="list-group-item d-flex justify-content-between border-bottom-0"
           >
             Ticktime<span id="ticktime"></span>
           </li>
           <li
             id="ticktime-item"
-            class="list-group-item chart-background"
-            style="border-top: 0; padding-top: 0"
+            class="list-group-item chart-background border-top-0 pt-0"
           >
             <canvas id="ticktime-chart" height="30"></canvas>
           </li>
         </ul>
       </div>
-      <div class="col-sm-6 col-right">
+      <div class="sm:col-6 col-right">
         <ul id="live-playerlist" class="list-group list-group-flush">
           <li
             id="playercount"
@@ -144,31 +121,39 @@ masonry: true
         </ul>
       </div>
     </div>
-    <div class="card-body" style="border-top: 1px solid #808080">
+    <div class="card-body flex-row flex-wrap gap-2 border-top">
       <a
         href="#"
-        data-bs-toggle="modal"
+        data-bs-toggle="dialog"
         data-bs-target="#modal"
-        class="btn btn-primary disabled remote"
+        class="btn-solid theme-primary disabled remote"
         >Connect</a
       >
-      <a href="https://bluemap.{{ site.hostname }}" class="btn btn-secondary"
+      <a
+        href="https://bluemap.{{ site.hostname }}"
+        class="btn-solid theme-secondary"
         >Map</a
       >
-      <a href="https://plan.{{ site.hostname }}" class="btn btn-secondary"
+      <a
+        href="https://plan.{{ site.hostname }}"
+        class="btn-solid theme-secondary"
         >Metrics</a
       >
-      <a href="https://discord.gg/w3XaDVBF7K" class="btn btn-secondary"
+      <a href="https://discord.gg/w3XaDVBF7K" class="btn-solid theme-secondary"
         >Discord</a
       >
     </div>
   </div>
 </div>
-<div id="timeline" class="gmb" style="height: 378px"></div>
+<div id="timeline" class="mb-14" style="height: 378px"></div>
 <div class="container">
-  <div id="masonry" class="row" data-masonry='{"percentPosition": true }'>
+  <div
+    id="masonry"
+    class="row"
+    data-masonry='{"percentPosition": true, "gutter": 24}'
+  >
     {% for world in site.data.minecraft %}
-    <div class="col-sm-6 mb-4">
+    <div class="sm:col-6 mb-7">
       <div class="card">
         {% if world.image %}
         <img
@@ -178,52 +163,32 @@ masonry: true
         />
         {% endif %}
         <div class="card-body">
-          <h5 class="card-title">
-            {{ world.title }} {% if world.badge %}
-            <span class="badge bg-{{ world.badge.color }}"
-              >{{ world.badge.label }}</span
-            >
-            {% endif %} {% if world.icon %}
+          <h4 class="card-title d-flex justify-content-between">
+            <span>
+              {{ world.title }} {% if world.badge %}
+              <span class="badge theme-{{ world.badge.color }}"
+                >{{ world.badge.label }}</span
+              >
+              {% endif %}
+            </span>
+            {% if world.icon %}
             <img
-              class="float-right"
               src="/assets/images/{{ world.icon }}"
               alt="{{ world.title }}"
               style="width: 24px; height: 24px; vertical-align: top"
             />
             {% endif %}
-          </h5>
-          <p class="card-text align-middle">{{ world.description }}</p>
-        </div>
-        {% if world.list %}
-        <ul id="live" class="list-group list-group-flush">
-          {% for item in world.list %}
-          <li class="list-group-item d-flex justify-content-between">
-            {{ item.label }}<span
-              id="{{ item.id }}"
-              {%
-              if
-              item.popover
-              %}
-              data-bs-toggle="popover"
-              data-content="{{ item.popover }}"
-              data-html="true"
-              {%
-              endif
-              %}
-              >{{ item.text }}</span
+          </h4>
+          <p class="card-text">{{ world.description }}</p>
+          <div class="d-flex flex-wrap gap-2">
+            {% for button in world.buttons %}
+            <a
+              href="{{ button.link }}"
+              class="btn-solid {% if button.primary %}theme-primary{% else %}theme-secondary{% endif %}"
+              >{{ button.label }}</a
             >
-          </li>
-          {% endfor %}
-        </ul>
-        {% endif %}
-        <div class="card-body">
-          {% for button in world.buttons %}
-          <a
-            href="{{ button.link }}"
-            class="btn {% if button.primary %}btn-primary{% else %}btn-secondary{% endif %}"
-            >{{ button.label }}</a
-          >
-          {% endfor %}
+            {% endfor %}
+          </div>
         </div>
       </div>
     </div>
@@ -231,50 +196,43 @@ masonry: true
   </div>
 </div>
 
-<div
-  class="modal fade"
-  id="modal"
-  tabindex="-1"
-  role="dialog"
-  aria-labelledby="modalTitle"
-  aria-hidden="true"
->
-  <div class="modal-dialog modal-dialog-centered" role="document">
-    <div class="modal-content">
-      <div class="modal-header">
-        <h5 class="modal-title" id="modalTitle">Connect</h5>
-        <button
-          type="button"
-          class="btn-close"
-          data-bs-dismiss="modal"
-          aria-label="Close"
-        ></button>
-      </div>
-      <div class="modal-body">
-        <p class="mb-3">
-          To connect to the server, log into Minecraft, select Multiplayer from
-          the main menu, click the Add Server button, and enter the server
-          address below.
-        </p>
-        <div class="input-group">
-          <span class="input-group-text" style="min-width: 80px">Server</span>
-          <input
-            type="text"
-            class="form-control"
-            onclick="this.select()"
-            value="{{ site.hostname }}"
-            readonly
-          />
-        </div>
-      </div>
-      <div class="modal-footer">
-        <button type="button" class="btn btn-primary" data-bs-dismiss="modal">
-          Close
-        </button>
-      </div>
+<dialog class="dialog" id="modal" aria-labelledby="modalTitle">
+  <div class="dialog-header">
+    <h5 class="dialog-title" id="modalTitle">Connect</h5>
+    <button
+      type="button"
+      class="btn-close"
+      data-bs-dismiss="dialog"
+      aria-label="Close"
+    ></button>
+  </div>
+  <div class="dialog-body">
+    <p class="mb-5">
+      To connect to the server, log into Minecraft, select Multiplayer from the
+      main menu, click the Add Server button, and enter the server address
+      below.
+    </p>
+    <div class="input-group">
+      <span class="input-group-text" style="min-width: 80px">Server</span>
+      <input
+        type="text"
+        class="form-control"
+        onclick="this.select()"
+        value="{{ site.hostname }}"
+        readonly
+      />
     </div>
   </div>
-</div>
+  <div class="dialog-footer">
+    <button
+      type="button"
+      class="btn-solid theme-primary"
+      data-bs-dismiss="dialog"
+    >
+      Close
+    </button>
+  </div>
+</dialog>
 
 <script src="{{ 'chart.js/dist/chart.umd.js' | node_module_url }}"></script>
 
@@ -441,9 +399,9 @@ masonry: true
 
         $("#status")
           .text("Online")
-          .css("visibility", "visible")
-          .addClass("bg-success")
-          .removeClass("bg-danger");
+          .removeClass("invisible")
+          .addClass("theme-success")
+          .removeClass("theme-danger");
         $(".remote").removeClass("disabled");
 
         $("#tickrate-item").addClass("tickrate-background");
@@ -478,7 +436,7 @@ masonry: true
               value +
               '"><img src="https://crafthead.net/helm/' +
               value +
-              '/16" class="rounded me-1" style="width: 24px; height: 24px; image-rendering: pixelated;">' +
+              '/16" alt="" class="rounded me-1" style="width: 24px; height: 24px; image-rendering: pixelated;">' +
               value +
               "</li>",
           );
@@ -525,9 +483,9 @@ masonry: true
       $("#overlay").hide();
       $("#status")
         .text("Offline")
-        .css("visibility", "visible")
-        .addClass("bg-danger")
-        .removeClass("bg-success");
+        .removeClass("invisible")
+        .addClass("theme-danger")
+        .removeClass("theme-success");
       $(".remote").addClass("disabled");
 
       $("#tickrate-item").removeClass("tickrate-background");
@@ -536,7 +494,7 @@ masonry: true
       $("#tickrate, #ticktime, #version, #day, #time, #weather, #players").text(
         "Offline",
       );
-      $(".player-").remove();
+      $(".player").remove();
       if (charttickrate) {
         charttickrate.destroy();
         charttickrate = null;

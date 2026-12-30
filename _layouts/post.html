@@ -2,8 +2,10 @@
 layout: default
 ---
 
-<div class="text-center gmb">
+<div class="text-center mb-14">
   <h1>{{ page.title }}</h1>
   <p class="mb-0">{{ page.date | date: '%A, %-d %B %Y' }}</p>
 </div>
-<div class="post container gpb">{{ content }}</div>
+<div class="post prose d-flow-root space-y-7 container pb-14">
+  {{ content }}
+</div>

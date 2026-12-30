@@ -14,7 +14,7 @@ where: "caught", true %} {% assign dex = caught_pokemon.size | times: 100 |
 divided_by: all_pokemon.size | round %}
 
 <div class="container">
-  <div class="progress" style="height: 38px; margin-bottom: 12px">
+  <div class="progress mb-4" style="height: 38px">
     <div
       class="progress-bar"
       role="progressbar"
@@ -38,66 +38,59 @@ divided_by: all_pokemon.size | round %}
       Pokédex - {{ dex }}% ({{ caught_pokemon.size }}/{{ all_pokemon.size }})
     </div>
   </div>
-  <div class="text-center gmt" style="margin-bottom: 12px">
-    <label
-      style="height: 38px; line-height: 38px; vertical-align: middle; margin: 0"
-      >Show
-    </label>
-    <div class="dropdown" style="display: inline-block !important">
-      <button
-        class="btn btn-secondary dropdown-toggle"
-        type="button"
-        id="filter-caught"
-        data-bs-toggle="dropdown"
-        aria-haspopup="true"
-        aria-expanded="false"
-      >
-        all
-      </button>
-      <div
-        class="dropdown-menu dropdown-menu-dark"
-        aria-labelledby="filter-caught"
-      >
-        <a
-          class="dropdown-item"
-          href="#"
-          onclick="
-            window.location.hash = 'all';
-            return false;
-          "
-          >all</a
+  <div class="pokemon pokemon-pokedex mt-14">
+    <h3 class="text-center mb-9">Pokédex</h3>
+    <div class="text-center mb-7">
+      Show
+      <div class="d-inline-block">
+        <button
+          class="btn-solid theme-secondary"
+          type="button"
+          id="filter-caught"
+          data-bs-toggle="menu"
+          aria-expanded="false"
         >
-        <a
-          class="dropdown-item"
-          href="#"
-          onclick="
-            window.location.hash = 'caught';
-            return false;
-          "
-          >caught</a
-        >
-        <a
-          class="dropdown-item"
-          href="#"
-          onclick="
-            window.location.hash = 'uncaught';
-            return false;
-          "
-          >uncaught</a
-        >
+          all
+        </button>
+        <ul class="menu" aria-labelledby="filter-caught">
+          <li>
+            <a
+              class="menu-item"
+              href="#"
+              onclick="
+                window.location.hash = 'all';
+                return false;
+              "
+              >all</a
+            >
+          </li>
+          <li>
+            <a
+              class="menu-item"
+              href="#"
+              onclick="
+                window.location.hash = 'caught';
+                return false;
+              "
+              >caught</a
+            >
+          </li>
+          <li>
+            <a
+              class="menu-item"
+              href="#"
+              onclick="
+                window.location.hash = 'uncaught';
+                return false;
+              "
+              >uncaught</a
+            >
+          </li>
+        </ul>
       </div>
+      pokémon.
     </div>
-
-    <label
-      style="height: 38px; line-height: 38px; vertical-align: middle; margin: 0"
-    >
-      pokémon.</label
-    >
-  </div>
-
-  <div class="pokemon pokemon-pokedex">
-    <h3>Pokédex</h3>
-    <div class="grid grid-pokemon">
+    <div class="tile-grid grid-pokemon">
       {% for pokemon in site.data.pokemon %}
       <div class="{% if pokemon.caught %}c{% else %}n{% endif %}">
         <span class="pokemon-icon pokemon-{{ pokemon.id }}"></span>
@@ -111,9 +104,9 @@ divided_by: all_pokemon.size | round %}
     </div>
   </div>
 
-  <div class="pokemon pokemon-medals gmt">
-    <h3>Medals</h3>
-    <div class="grid grid-pokemon">
+  <div class="pokemon pokemon-medals mt-14">
+    <h3 class="text-center mb-9">Medals</h3>
+    <div class="tile-grid grid-pokemon">
       {% for medals in site.data.medals %} {% for medal in medals[1] %}
       <div>
         {% assign medal_tier = medal[1].rank %} {% if medals[0] == "other" %}{%
@@ -146,7 +139,7 @@ divided_by: all_pokemon.size | round %}
   </div>
 </div>
 
-<div class="container gmt text-center">
+<div class="container mt-14 text-center">
   <small
     >Icons by <a href="https://github.com/PokeAPI/sprites">PokeAPI</a>.</small
   >
@@ -169,7 +162,7 @@ divided_by: all_pokemon.size | round %}
   }
 
   function filter_all(caughtStatus) {
-    $("#filter-caught").html(" " + caughtStatus + " ");
+    $("#filter-caught").text(caughtStatus);
 
     var $all = $(".pokemon-pokedex .grid-pokemon > div");
     var $caught = $all.filter(".c");

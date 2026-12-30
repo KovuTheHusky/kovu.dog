@@ -19,10 +19,11 @@ masonry: true
     font-family: "Frightmare";
     src: url("/assets/fonts/frightmare.ttf") format("truetype");
   }
-  .content .col-sm-6 {
+  .content .sm\:col-6 {
     margin-bottom: 50px !important;
   }
-  a {
+  .pre-content a,
+  .page a {
     color: #fff;
   }
   h1 {
@@ -83,7 +84,7 @@ masonry: true
   }
 </style>
 <ul
-  class="nav nav-pills justify-content-center gmb"
+  class="nav nav-pills d-flex w-fit mx-auto mb-14"
   id="list-tab"
   role="tablist"
 >
@@ -91,7 +92,7 @@ masonry: true
     <a
       class="nav-link"
       id="invite-list"
-      data-bs-toggle="list"
+      data-bs-toggle="tab"
       href="#invite"
       role="tab"
       >Invite</a
@@ -101,7 +102,7 @@ masonry: true
     <a
       class="nav-link"
       id="food-list"
-      data-bs-toggle="list"
+      data-bs-toggle="tab"
       href="#food"
       role="tab"
       >Food</a
@@ -111,7 +112,7 @@ masonry: true
     <a
       class="nav-link"
       id="drink-list"
-      data-bs-toggle="list"
+      data-bs-toggle="tab"
       href="#drink"
       role="tab"
       >Drink</a
@@ -121,7 +122,7 @@ masonry: true
     <a
       class="nav-link active"
       id="gallery-list"
-      data-bs-toggle="list"
+      data-bs-toggle="tab"
       href="#gallery"
       role="tab"
       >Gallery</a
@@ -129,7 +130,7 @@ masonry: true
   </li>
 </ul>
 <div class="tab-content" id="nav-tabContent">
-  <div class="tab-pane fade" id="invite" role="tabpanel">
+  <div class="tab-pane" id="invite" role="tabpanel">
     <div class="container text-center">
       <a
         href="/assets/images/parties/fp-2022/poster.webp"
@@ -142,7 +143,7 @@ masonry: true
       /></a>
     </div>
   </div>
-  <div class="tab-pane fade" id="food" role="tabpanel">
+  <div class="tab-pane" id="food" role="tabpanel">
     <div class="container text-center" style="padding: 0; position: relative">
       <div class="content container text-center rounded">
         <h1 class="d-inline-block" style="padding-top: 50px; font-size: 5em">
@@ -170,9 +171,8 @@ masonry: true
           "
         />
         <div class="container">
-          <div class="row">
-            <div class="col-sm-3"></div>
-            <div class="col-sm-6">
+          <div class="row justify-content-center">
+            <div class="sm:col-6">
               <img
                 src="/assets/images/parties/fp-2022/pizza.webp"
                 alt="Pizza"
@@ -184,7 +184,7 @@ masonry: true
             </div>
           </div>
           <div class="row">
-            <div class="col-sm-6">
+            <div class="sm:col-6">
               <img
                 src="/assets/images/parties/fp-2022/candy-corn.webp"
                 alt="Candy Corn"
@@ -195,7 +195,7 @@ masonry: true
               vanilla vodka, orange vodka, butterscotch schnapps, sweetened
               condensed milk, gelatin, food coloring
             </div>
-            <div class="col-sm-6">
+            <div class="sm:col-6">
               <img
                 src="/assets/images/parties/fp-2022/goodie-bag.webp"
                 alt="Goodie Bag"
@@ -210,7 +210,7 @@ masonry: true
       </div>
     </div>
   </div>
-  <div class="tab-pane fade" id="drink" role="tabpanel">
+  <div class="tab-pane" id="drink" role="tabpanel">
     <div class="container text-center" style="padding: 0; position: relative">
       <div class="content container text-center rounded">
         <h1 class="d-inline-block" style="padding-top: 50px; font-size: 5em">
@@ -239,7 +239,7 @@ masonry: true
         />
         <div class="container">
           <div class="row">
-            <div class="col-sm-6">
+            <div class="sm:col-6">
               <img
                 src="/assets/images/parties/fp-2022/pumpkin-spice-latte.webp"
                 alt="Pumpkin Spice Latte"
@@ -250,7 +250,7 @@ masonry: true
               pumpkin liqueur, irish cream liqueur, vanilla vodka, cinnamon,
               nutmeg
             </div>
-            <div class="col-sm-6">
+            <div class="sm:col-6">
               <img
                 src="/assets/images/parties/fp-2022/black-cat.webp"
                 alt="Black Cat"
@@ -262,7 +262,7 @@ masonry: true
             </div>
           </div>
           <div class="row">
-            <div class="col-sm-6">
+            <div class="sm:col-6">
               <img
                 src="/assets/images/parties/fp-2022/pride-punch.webp"
                 alt="Pride Punch"
@@ -272,7 +272,7 @@ masonry: true
               <h3>Pride Punch</h3>
               grape vodka, raspberry liqueur, blue cura&ccedil;ao, sour mix
             </div>
-            <div class="col-sm-6">
+            <div class="sm:col-6">
               <img
                 src="/assets/images/parties/fp-2022/musky-husky.webp"
                 alt="Musky Husky"
@@ -284,7 +284,7 @@ masonry: true
             </div>
           </div>
           <div class="row">
-            <div class="col-sm-6">
+            <div class="sm:col-6">
               <img
                 src="/assets/images/parties/fp-2022/werewolf-piss.webp"
                 alt="Werewolf Piss"
@@ -294,7 +294,7 @@ masonry: true
               <h3>Werewolf Piss</h3>
               midori, vodka, orange juice, sprite
             </div>
-            <div class="col-sm-6">
+            <div class="sm:col-6">
               <img
                 src="/assets/images/parties/fp-2022/bloodshot.webp"
                 alt="Bloodshot"
@@ -309,15 +309,15 @@ masonry: true
       </div>
     </div>
   </div>
-  <div class="tab-pane fade show active" id="gallery" role="tabpanel">
+  <div class="tab-pane active" id="gallery" role="tabpanel">
     <div class="container text-center">
       <div
         id="masonry"
         class="row"
         style="z-index: 2"
-        data-masonry='{"percentPosition": true }'
+        data-masonry='{"percentPosition": true, "gutter": 24}'
       >
-        <div class="col-sm-4 mb-4">
+        <div class="sm:col-4 mb-7">
           <a
             href="/assets/images/parties/fp-2022/0-1.webp"
             data-fancybox="media"
@@ -327,7 +327,7 @@ masonry: true
               alt=""
           /></a>
         </div>
-        <div class="col-sm-4 mb-4">
+        <div class="sm:col-4 mb-7">
           <a
             href="/assets/images/parties/fp-2022/0-2.webp"
             data-fancybox="media"
@@ -337,7 +337,7 @@ masonry: true
               alt=""
           /></a>
         </div>
-        <div class="col-sm-4 mb-4">
+        <div class="sm:col-4 mb-7">
           <a
             href="/assets/images/parties/fp-2022/0-3.webp"
             data-fancybox="media"
@@ -355,13 +355,15 @@ masonry: true
 <script>
   $(function () {
     var hash = window.location.hash;
-    hash && $('ul.nav a[href="' + hash + '"]').tab("show");
+    if (hash) {
+      var trigger = document.querySelector('ul.nav a[href="' + hash + '"]');
+      if (trigger) {
+        trigger.click();
+      }
+    }
 
-    $(".nav-pills a").click(function (e) {
-      $(this).tab("show");
-      var scrollmem = $("body").scrollTop() || $("html").scrollTop();
-      window.location.hash = this.hash;
-      $("html,body").scrollTop(scrollmem);
+    $(".nav-pills a").on("shown.bs.tab", function () {
+      history.replaceState(null, "", this.hash);
     });
   });
 </script>
