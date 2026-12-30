@@ -29,57 +29,55 @@ permalink: /qr
       <div class="card">
         <div class="card-body">
           <h4 class="card-title">Light</h4>
-        </div>
-        <div class="card-body bg-white">
-          <div id="canvas-light"></div>
-        </div>
-        <div class="card-body flex-row flex-wrap gap-2">
-          <div class="d-inline-block">
-            <button
-              class="btn-solid theme-primary"
-              type="button"
-              id="download-light"
-              data-bs-toggle="menu"
-              aria-expanded="false"
-              disabled
-            >
-              Download
-            </button>
-            <ul class="menu" aria-labelledby="download-light">
-              <li>
-                <button
-                  type="button"
-                  class="menu-item"
-                  onclick="
-                    qrCodeLight.download({ name: 'qr', extension: 'svg' })
-                  "
-                >
-                  Scalable Vector Graphics (.svg)
-                </button>
-              </li>
-              <li>
-                <button
-                  type="button"
-                  class="menu-item"
-                  onclick="
-                    qrCodeLight.download({ name: 'qr', extension: 'webp' })
-                  "
-                >
-                  WebP Image (.webp)
-                </button>
-              </li>
-              <li>
-                <button
-                  type="button"
-                  class="menu-item"
-                  onclick="
-                    qrCodeLight.download({ name: 'qr', extension: 'png' })
-                  "
-                >
-                  Portable Network Graphics (.png)
-                </button>
-              </li>
-            </ul>
+          <div id="canvas-light" class="bg-white rounded overflow-hidden"></div>
+          <div class="d-flex flex-wrap gap-2">
+            <div class="d-inline-block">
+              <button
+                class="btn-solid theme-primary"
+                type="button"
+                id="download-light"
+                data-bs-toggle="menu"
+                aria-expanded="false"
+                disabled
+              >
+                Download
+              </button>
+              <ul class="menu" aria-labelledby="download-light">
+                <li>
+                  <button
+                    type="button"
+                    class="menu-item"
+                    onclick="
+                      qrCodeLight.download({ name: 'qr', extension: 'svg' })
+                    "
+                  >
+                    Scalable Vector Graphics (.svg)
+                  </button>
+                </li>
+                <li>
+                  <button
+                    type="button"
+                    class="menu-item"
+                    onclick="
+                      qrCodeLight.download({ name: 'qr', extension: 'webp' })
+                    "
+                  >
+                    WebP Image (.webp)
+                  </button>
+                </li>
+                <li>
+                  <button
+                    type="button"
+                    class="menu-item"
+                    onclick="
+                      qrCodeLight.download({ name: 'qr', extension: 'png' })
+                    "
+                  >
+                    Portable Network Graphics (.png)
+                  </button>
+                </li>
+              </ul>
+            </div>
           </div>
         </div>
       </div>
@@ -88,57 +86,55 @@ permalink: /qr
       <div class="card">
         <div class="card-body">
           <h4 class="card-title">Dark</h4>
-        </div>
-        <div class="card-body">
-          <div id="canvas-dark"></div>
-        </div>
-        <div class="card-body flex-row flex-wrap gap-2">
-          <div class="d-inline-block">
-            <button
-              class="btn-solid theme-primary"
-              type="button"
-              id="download-dark"
-              data-bs-toggle="menu"
-              aria-expanded="false"
-              disabled
-            >
-              Download
-            </button>
-            <ul class="menu" aria-labelledby="download-dark">
-              <li>
-                <button
-                  type="button"
-                  class="menu-item"
-                  onclick="
-                    qrCodeDark.download({ name: 'qr', extension: 'svg' })
-                  "
-                >
-                  Scalable Vector Graphics (.svg)
-                </button>
-              </li>
-              <li>
-                <button
-                  type="button"
-                  class="menu-item"
-                  onclick="
-                    qrCodeDark.download({ name: 'qr', extension: 'webp' })
-                  "
-                >
-                  WebP Image (.webp)
-                </button>
-              </li>
-              <li>
-                <button
-                  type="button"
-                  class="menu-item"
-                  onclick="
-                    qrCodeDark.download({ name: 'qr', extension: 'png' })
-                  "
-                >
-                  Portable Network Graphics (.png)
-                </button>
-              </li>
-            </ul>
+          <div id="canvas-dark" class="bg-black rounded overflow-hidden"></div>
+          <div class="d-flex flex-wrap gap-2">
+            <div class="d-inline-block">
+              <button
+                class="btn-solid theme-primary"
+                type="button"
+                id="download-dark"
+                data-bs-toggle="menu"
+                aria-expanded="false"
+                disabled
+              >
+                Download
+              </button>
+              <ul class="menu" aria-labelledby="download-dark">
+                <li>
+                  <button
+                    type="button"
+                    class="menu-item"
+                    onclick="
+                      qrCodeDark.download({ name: 'qr', extension: 'svg' })
+                    "
+                  >
+                    Scalable Vector Graphics (.svg)
+                  </button>
+                </li>
+                <li>
+                  <button
+                    type="button"
+                    class="menu-item"
+                    onclick="
+                      qrCodeDark.download({ name: 'qr', extension: 'webp' })
+                    "
+                  >
+                    WebP Image (.webp)
+                  </button>
+                </li>
+                <li>
+                  <button
+                    type="button"
+                    class="menu-item"
+                    onclick="
+                      qrCodeDark.download({ name: 'qr', extension: 'png' })
+                    "
+                  >
+                    Portable Network Graphics (.png)
+                  </button>
+                </li>
+              </ul>
+            </div>
           </div>
         </div>
       </div>

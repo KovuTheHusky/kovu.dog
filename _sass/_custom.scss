@@ -54,7 +54,7 @@
     color: #000 !important;
   }
 
-  .list-group-item a:hover span.float-end {
+  .list-group-item a:hover span:last-child {
     text-decoration: underline !important;
   }
 
@@ -129,17 +129,6 @@
     margin-top: 8px;
     display: block;
     white-space: nowrap;
-  }
-
-  .grid-about a.big:any-link {
-    grid-column: span 2;
-    grid-row: span 2;
-    padding: 48px;
-  }
-
-  .grid-about a.big:any-link img {
-    width: 64px;
-    height: 64px;
   }
 
   .grid-pokemon {

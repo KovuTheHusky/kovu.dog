@@ -177,7 +177,6 @@ masonry: true
             </span>
             {% if project.icon %}
             <img
-              class="float-end"
               src="{{ project.icon | replace_first: '/assets/images/', '/images/' | replace_first: '/images/', '/assets/images/' }}"
               alt="{{ project.name }}"
               style="width: 24px; height: 24px; vertical-align: top"
@@ -185,17 +184,13 @@ masonry: true
             {% endif %}
           </h4>
           <p class="card-text">{{ project.description }}</p>
-          <div class="d-flex justify-content-between align-items-center">
+          <div class="d-flex justify-content-between align-items-center gap-2">
             <div class="d-flex gap-2">
               {% if project.button %}
               <a
                 href="{{ project.button.href }}"
                 class="btn-solid theme-primary"
                 >{{ project.button.text }}</a
-              >
-              {% endif %} {% if project.button == nil and project.source %}
-              <a href="{{ project.source }}" class="btn-solid theme-secondary"
-                >Source</a
               >
               {% endif %}
             </div>

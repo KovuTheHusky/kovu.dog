@@ -11,16 +11,6 @@ masonry: true
     height: 61.5px;
   }
 
-  .striped-overlay {
-    background-image: repeating-linear-gradient(
-      -45deg,
-      transparent,
-      transparent 10px,
-      rgba(0, 0, 0, 0.03) 10px,
-      rgba(0, 0, 0, 0.03) 20px
-    );
-  }
-
   .tickrate-background {
     background:
       repeating-linear-gradient(
@@ -188,15 +178,15 @@ masonry: true
             {% endif %}
           </h4>
           <p class="card-text align-middle">{{ world.description }}</p>
-        </div>
-        <div class="card-body flex-row flex-wrap gap-2">
-          {% for button in world.buttons %}
-          <a
-            href="{{ button.link }}"
-            class="btn-solid {% if button.primary %}theme-primary{% else %}theme-secondary{% endif %}"
-            >{{ button.label }}</a
-          >
-          {% endfor %}
+          <div class="d-flex flex-wrap gap-2">
+            {% for button in world.buttons %}
+            <a
+              href="{{ button.link }}"
+              class="btn-solid {% if button.primary %}theme-primary{% else %}theme-secondary{% endif %}"
+              >{{ button.label }}</a
+            >
+            {% endfor %}
+          </div>
         </div>
       </div>
     </div>

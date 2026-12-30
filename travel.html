@@ -920,7 +920,7 @@ permalink: /travel
       html = `
         <div class="text-center fg-black">
           <h6 class="mb-0">${props.name || "Unknown Station"} ${renderFlagImg(props.flagId)}</h6>
-          ${props.code ? `<p class="m-0 fg-3" style="font-size: 0.85em;">${props.code}</p>` : ""}
+          ${props.code ? `<p class="m-0 fg-3 small">${props.code}</p>` : ""}
         </div>`;
     } else if (layerId === "ferry-route-lines" || layerId === "ferry-wake") {
       html = `
