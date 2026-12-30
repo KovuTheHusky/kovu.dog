@@ -92,6 +92,21 @@
       });
     </script>
     {% endif %}
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const navbarNav = document.getElementById("navbarNav");
+        const collapses = navbarNav.querySelectorAll(".collapse");
+        const enableTransitions = () =>
+          collapses.forEach((el) => el.classList.remove("collapse-instant"));
+
+        navbarNav.addEventListener("shown.bs.drawer", enableTransitions);
+        navbarNav.addEventListener("show.bs.collapse", enableTransitions);
+        navbarNav.addEventListener("hide.bs.collapse", enableTransitions);
+        navbarNav.addEventListener("hidden.bs.drawer", () => {
+          collapses.forEach((el) => el.classList.add("collapse-instant"));
+        });
+      });
+    </script>
   </head>
   <body>
     <nav class="navbar bg-transparent pe-none z-fixed">
@@ -171,7 +186,9 @@
                 </button>
                 <hr class="flex-grow-1 my-0 fade nav-furry show" />
               </div>
-              <nav class="nav flex-column collapse nav-furry show">
+              <nav
+                class="nav flex-column collapse collapse-instant nav-furry show"
+              >
                 <a
                   class="nav-link justify-content-start{% if page.url == '/fursona' %} active{% endif %}"
                   href="/fursona"
@@ -226,7 +243,9 @@
                 </button>
                 <hr class="flex-grow-1 my-0 fade nav-gamer show" />
               </div>
-              <nav class="nav flex-column collapse nav-gamer show">
+              <nav
+                class="nav flex-column collapse collapse-instant nav-gamer show"
+              >
                 <a
                   class="nav-link justify-content-start{% if page.url == '/minecraft' %} active{% endif %}"
                   href="/minecraft"
@@ -294,7 +313,7 @@
                 />
               </div>
               <nav
-                class="nav flex-column collapse nav-more{% if is_more %} show{% endif %}"
+                class="nav flex-column collapse collapse-instant nav-more{% if is_more %} show{% endif %}"
               >
                 <a
                   class="nav-link justify-content-start{% if page.url == '/countries' %} active{% endif %}"
