@@ -742,6 +742,27 @@ permalink: /travel
     });
 
     const FLIGHT_WIDTH = 2;
+    const FLIGHT_HITBOX_WIDTH = 4;
+
+    map.addLayer({
+      id: "route-lines-past-hitbox",
+      type: "line",
+      source: "flight-routes-past",
+      paint: {
+        "line-opacity": 0,
+        "line-width": FLIGHT_HITBOX_WIDTH,
+      },
+    });
+
+    map.addLayer({
+      id: "route-lines-future-hitbox",
+      type: "line",
+      source: "flight-routes-future",
+      paint: {
+        "line-opacity": 0,
+        "line-width": FLIGHT_HITBOX_WIDTH,
+      },
+    });
 
     map.addLayer({
       id: "route-lines-past",
@@ -788,6 +809,8 @@ permalink: /travel
     "places-icons",
     "airport-points",
     "airport-points-flags",
+    "route-lines-past-hitbox",
+    "route-lines-future-hitbox",
     "route-lines-past",
     "route-lines-future-solid",
     "route-lines-future-dashed",
@@ -964,6 +987,8 @@ permalink: /travel
   const TOGGLE_GROUPS = {
     "toggle-places": ["places-dots", "places-icons"],
     "toggle-flights": [
+      "route-lines-past-hitbox",
+      "route-lines-future-hitbox",
       "route-lines-past",
       "route-lines-future-solid",
       "route-lines-future-dashed",
