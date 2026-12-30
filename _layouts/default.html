@@ -94,17 +94,19 @@
     {% endif %}
   </head>
   <body>
-    <nav class="navbar bg-transparent">
+    <nav class="navbar bg-transparent pe-none z-fixed">
       <div class="container-fluid">
-        <a class="navbar-brand" href="/">
+        <a class="navbar-brand pe-auto py-0" href="/">
           <img
             src="/assets/images/avatar.webp"
             alt="{{ site.title }}"
-            class="h-100 rounded-circle"
+            width="50"
+            height="50"
+            class="rounded-circle"
           />
         </a>
         <button
-          class="btn-icon navbar-toggler bg-2"
+          class="btn-icon navbar-toggler bg-2 pe-auto"
           type="button"
           data-bs-toggle="drawer"
           data-bs-target="#navbarNav"
@@ -114,7 +116,7 @@
           <span class="navbar-toggler-icon" aria-hidden="true"></span>
         </button>
         <dialog
-          class="drawer drawer-end"
+          class="drawer drawer-end pe-auto"
           id="navbarNav"
           aria-labelledby="navbarNavLabel"
         >
