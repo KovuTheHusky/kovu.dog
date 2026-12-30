@@ -308,9 +308,45 @@
     vertical-align: bottom;
   }
 
+  .kovubow {
+    --angle: 0deg;
+    border: 2px solid;
+    border-image: conic-gradient(from var(--angle), #44d262, #76e9c8, #44d262) 1;
+    animation: 10s rotate linear infinite;
+  }
+
+  .rainbow {
+    --angle: 0deg;
+    border: 2px solid;
+    border-image: conic-gradient(
+        from var(--angle),
+        red,
+        yellow,
+        lime,
+        aqua,
+        blue,
+        magenta,
+        red
+      )
+      1;
+    animation: 10s rotate linear infinite;
+  }
+
+  @keyframes rotate {
+    to {
+      --angle: 360deg;
+    }
+  }
+
   @media only screen and (min-width: 576px) {
     .col-right {
       border-left: var(--border-width) solid var(--border-color);
     }
   }
+}
+
+@property --angle {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
 }
