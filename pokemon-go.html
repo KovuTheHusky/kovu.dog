@@ -38,55 +38,58 @@ divided_by: all_pokemon.size | round %}
       Pokédex - {{ dex }}% ({{ caught_pokemon.size }}/{{ all_pokemon.size }})
     </div>
   </div>
-  <div
-    class="d-flex justify-content-center align-items-center gap-2 mt-14 mb-4"
-  >
-    Show
-    <div class="d-inline-block">
-      <button
-        class="btn-solid theme-secondary"
-        type="button"
-        id="filter-caught"
-        data-bs-toggle="menu"
-        aria-expanded="false"
-      >
-        all
-      </button>
-      <div class="menu" aria-labelledby="filter-caught">
-        <a
-          class="menu-item"
-          href="#"
-          onclick="
-            window.location.hash = 'all';
-            return false;
-          "
-          >all</a
+  <div class="pokemon pokemon-pokedex mt-14">
+    <h3 class="text-center mb-9">Pokédex</h3>
+    <div class="text-center mb-7">
+      Show
+      <div class="d-inline-block">
+        <button
+          class="btn-solid theme-secondary"
+          type="button"
+          id="filter-caught"
+          data-bs-toggle="menu"
+          aria-expanded="false"
         >
-        <a
-          class="menu-item"
-          href="#"
-          onclick="
-            window.location.hash = 'caught';
-            return false;
-          "
-          >caught</a
-        >
-        <a
-          class="menu-item"
-          href="#"
-          onclick="
-            window.location.hash = 'uncaught';
-            return false;
-          "
-          >uncaught</a
-        >
+          all
+        </button>
+        <ul class="menu" aria-labelledby="filter-caught">
+          <li>
+            <a
+              class="menu-item"
+              href="#"
+              onclick="
+                window.location.hash = 'all';
+                return false;
+              "
+              >all</a
+            >
+          </li>
+          <li>
+            <a
+              class="menu-item"
+              href="#"
+              onclick="
+                window.location.hash = 'caught';
+                return false;
+              "
+              >caught</a
+            >
+          </li>
+          <li>
+            <a
+              class="menu-item"
+              href="#"
+              onclick="
+                window.location.hash = 'uncaught';
+                return false;
+              "
+              >uncaught</a
+            >
+          </li>
+        </ul>
       </div>
+      pokémon.
     </div>
-    pokémon.
-  </div>
-
-  <div class="pokemon pokemon-pokedex">
-    <h3 class="my-4 border-bottom">Pokédex</h3>
     <div class="tile-grid grid-pokemon">
       {% for pokemon in site.data.pokemon %}
       <div class="{% if pokemon.caught %}c{% else %}n{% endif %}">
@@ -102,7 +105,7 @@ divided_by: all_pokemon.size | round %}
   </div>
 
   <div class="pokemon pokemon-medals mt-14">
-    <h3 class="my-4 border-bottom">Medals</h3>
+    <h3 class="text-center mb-9">Medals</h3>
     <div class="tile-grid grid-pokemon">
       {% for medals in site.data.medals %} {% for medal in medals[1] %}
       <div>
@@ -159,7 +162,7 @@ divided_by: all_pokemon.size | round %}
   }
 
   function filter_all(caughtStatus) {
-    $("#filter-caught").html(" " + caughtStatus + " ");
+    $("#filter-caught").text(caughtStatus);
 
     var $all = $(".pokemon-pokedex .grid-pokemon > div");
     var $caught = $all.filter(".c");

@@ -25,7 +25,7 @@ masonry: true
         Survival
         <span id="status" class="badge invisible">Loading&mldr;</span>
       </h4>
-      <p class="card-text align-middle">
+      <p class="card-text">
         A world started in version 1.4.5.6. No world download is available at
         this time.
       </p>
@@ -84,21 +84,23 @@ masonry: true
         />
         {% endif %}
         <div class="card-body">
-          <h4 class="card-title">
-            {{ world.title }} {% if world.badge %}
-            <span class="badge theme-{{ world.badge.color }}"
-              >{{ world.badge.label }}</span
-            >
-            {% endif %} {% if world.icon %}
+          <h4 class="card-title d-flex justify-content-between">
+            <span>
+              {{ world.title }} {% if world.badge %}
+              <span class="badge theme-{{ world.badge.color }}"
+                >{{ world.badge.label }}</span
+              >
+              {% endif %}
+            </span>
+            {% if world.icon %}
             <img
-              class="float-end"
               src="/assets/images/{{ world.icon }}"
               alt="{{ world.title }}"
               style="width: 24px; height: 24px; vertical-align: top"
             />
             {% endif %}
           </h4>
-          <p class="card-text align-middle">{{ world.description }}</p>
+          <p class="card-text">{{ world.description }}</p>
           <div class="d-flex flex-wrap gap-2">
             {% for button in world.buttons %}
             <a
