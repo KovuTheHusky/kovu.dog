@@ -9,7 +9,7 @@ masonry: true
 <div class="container">
   <div class="text-center mb-7">
     Filter by
-    <div style="display: inline-block !important">
+    <div class="d-inline-block">
       <button
         class="btn-solid theme-secondary"
         type="button"
@@ -185,8 +185,8 @@ masonry: true
             {% endif %}
           </h5>
           <p class="card-text">{{ project.description }}</p>
-          <div class="d-flex justify-content-between">
-            <div style="display: inline-block">
+          <div class="d-flex justify-content-between align-items-center">
+            <div class="d-flex gap-2">
               {% if project.button %}
               <a
                 href="{{ project.button.href }}"
@@ -199,7 +199,7 @@ masonry: true
               >
               {% endif %}
             </div>
-            <div style="display: inline-block">
+            <div class="d-flex gap-2">
               {% if project.source %}
               <a href="{{ project.source }}" class="btn-solid theme-secondary">
                 <img

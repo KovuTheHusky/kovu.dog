@@ -58,32 +58,23 @@ masonry: true
   }
 </style>
 <div class="container">
-  <div class="card mb-14">
+  <div class="card mb-14 overflow-hidden">
     <div class="card-body">
-      <div id="overlay">
+      <div
+        id="overlay"
+        class="position-absolute top-0 start-0 w-100 h-100 d-flex justify-content-center align-items-center bg-black bg-opacity-50 z-2"
+      >
         <div
-          class="w-100 d-flex justify-content-center align-items-center h-100"
+          class="spinner-border fg-primary"
+          role="status"
+          style="--spinner-width: 3rem; --spinner-height: 3rem"
         >
-          <div
-            class="spinner-border fg-primary"
-            role="status"
-            style="
-              margin: auto;
-              display: flex;
-              position: absolute;
-              width: 3rem;
-              height: 3rem;
-            "
-          >
-            <span class="visually-hidden">Loading&mldr;</span>
-          </div>
+          <span class="visually-hidden">Loading&mldr;</span>
         </div>
       </div>
       <h5 class="card-title">
         Survival
-        <span id="status" class="badge" style="visibility: hidden"
-          >Loading&mldr;</span
-        >
+        <span id="status" class="badge invisible">Loading&mldr;</span>
       </h5>
       <p class="card-text align-middle">
         A world started in version 1.21.11. No world download is available at
@@ -91,7 +82,7 @@ masonry: true
       </p>
     </div>
     <div class="row g-0 border-top">
-      <div class="sm:col-6 col-left">
+      <div class="sm:col-6">
         <ul id="live" class="list-group list-group-flush">
           <li class="list-group-item d-flex justify-content-between">
             Version<span id="version"></span>
@@ -106,28 +97,24 @@ masonry: true
             Weather<span id="weather"></span>
           </li>
           <li
-            class="list-group-item d-flex justify-content-between"
-            style="border-bottom: 0"
+            class="list-group-item d-flex justify-content-between border-bottom-0"
           >
             Tickrate<span id="tickrate"></span>
           </li>
           <li
             id="tickrate-item"
-            class="list-group-item chart-background"
-            style="border-top: 0; padding-top: 0"
+            class="list-group-item chart-background border-top-0 pt-0"
           >
             <canvas id="tickrate-chart" height="30"></canvas>
           </li>
           <li
-            class="list-group-item d-flex justify-content-between"
-            style="border-bottom: 0"
+            class="list-group-item d-flex justify-content-between border-bottom-0"
           >
             Ticktime<span id="ticktime"></span>
           </li>
           <li
             id="ticktime-item"
-            class="list-group-item chart-background"
-            style="border-top: 0; padding-top: 0"
+            class="list-group-item chart-background border-top-0 pt-0"
           >
             <canvas id="ticktime-chart" height="30"></canvas>
           </li>
@@ -442,7 +429,7 @@ masonry: true
 
         $("#status")
           .text("Online")
-          .css("visibility", "visible")
+          .removeClass("invisible")
           .addClass("theme-success")
           .removeClass("theme-danger");
         $(".remote").removeClass("disabled");
@@ -526,7 +513,7 @@ masonry: true
       $("#overlay").hide();
       $("#status")
         .text("Offline")
-        .css("visibility", "visible")
+        .removeClass("invisible")
         .addClass("theme-danger")
         .removeClass("theme-success");
       $(".remote").addClass("disabled");
