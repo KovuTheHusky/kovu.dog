@@ -2,6 +2,7 @@ title: KovuTheHusky
 description: "A personal website for KovuTheHusky."
 permalink: /post/:year/:month/:day/:title
 hostname: "kovu.dog"
+url: "https://kovu.dog"
 
 defaults:
   - scope:
