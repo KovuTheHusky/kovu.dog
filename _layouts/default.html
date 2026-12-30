@@ -165,13 +165,23 @@
                 <a
                   class="nav-link justify-content-start{% if page.url == '/fursona' %} active{% endif %}"
                   href="/fursona"
-                  ><i class="fa-solid fa-fw fa-palette" aria-hidden="true"></i
+                  ><span
+                    class="icon-mask"
+                    style="
+                      --icon: url('{{ '@mdi/svg/svg/dog.svg' | node_module_url }}');
+                      --icon-scale: 1.25;
+                    "
+                    aria-hidden="true"
+                  ></span
                   >Fursona</a
                 >
                 <a
                   class="nav-link justify-content-start{% if page.url == '/fursuit' %} active{% endif %}"
                   href="/fursuit"
-                  ><i class="fa-solid fa-fw fa-paw" aria-hidden="true"></i
+                  ><i
+                    class="fa-brands fa-fw fa-black-tie"
+                    aria-hidden="true"
+                  ></i
                   >Fursuit</a
                 >
                 <a
@@ -200,31 +210,45 @@
                 <a
                   class="nav-link justify-content-start{% if page.url == '/minecraft' %} active{% endif %}"
                   href="/minecraft"
-                  ><i class="fa-solid fa-fw fa-cube" aria-hidden="true"></i
+                  ><span
+                    class="icon-mask"
+                    style="
+                      --icon: url(&quot;/assets/images/minecraft.svg&quot;);
+                    "
+                    aria-hidden="true"
+                  ></span
                   >Minecraft</a
                 >
                 <a
                   class="nav-link justify-content-start{% if page.url == '/terraria' %} active{% endif %}"
                   href="/terraria"
-                  ><i class="fa-solid fa-fw fa-tree" aria-hidden="true"></i
+                  ><span
+                    class="icon-mask"
+                    style="--icon: url(&quot;/assets/images/terraria.svg&quot;)"
+                    aria-hidden="true"
+                  ></span
                   >Terraria</a
                 >
                 <a
                   class="nav-link justify-content-start{% if page.url == '/counter-strike' %} active{% endif %}"
                   href="/counter-strike"
-                  ><i
-                    class="fa-solid fa-fw fa-crosshairs"
+                  ><span
+                    class="icon-mask"
+                    style="--icon: url('{{ 'simple-icons/icons/counterstrike.svg' | node_module_url }}')"
                     aria-hidden="true"
-                  ></i
+                  ></span
                   >Counter-Strike</a
                 >
                 <a
                   class="nav-link justify-content-start{% if page.url == '/pokemon-go' %} active{% endif %}"
                   href="/pokemon-go"
-                  ><i
-                    class="fa-solid fa-fw fa-circle-dot"
+                  ><span
+                    class="icon-mask"
+                    style="
+                      --icon: url(&quot;/assets/images/pokemongo.svg&quot;);
+                    "
                     aria-hidden="true"
-                  ></i
+                  ></span
                   >Pokémon GO</a
                 >
               </nav>

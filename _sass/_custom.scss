@@ -290,6 +290,14 @@
     vertical-align: bottom;
   }
 
+  .icon-mask {
+    display: inline-block;
+    width: 1.25em;
+    height: 1.25em;
+    background-color: currentcolor;
+    mask: var(--icon) center / calc(1em * var(--icon-scale, 1)) no-repeat;
+  }
+
   .kovubow {
     --angle: 0deg;
     border: 2px solid;

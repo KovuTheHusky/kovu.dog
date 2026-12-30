@@ -6,6 +6,7 @@
       "dependencies": {
         "@fancyapps/ui": "^6.1.15",
         "@fortawesome/fontawesome-free": "^7.3.1",
+        "@mdi/svg": "^7.4.47",
         "@twemoji/api": "^17.0.3",
         "balloons-js": "^0.0.3",
         "bootstrap": "^6.0.0-alpha.2",
@@ -100,6 +101,8 @@
     "@img/sharp-win32-x64": ["@img/sharp-win32-x64@0.35.6", "", { "os": "win32", "cpu": "x64" }, "sha512-EUgDbmorr4LYwGXHxhioVad3HkCu3kFVuuDzIQqEKrk6XwOCxXEIgqQchMdZpzfb1rnWLa/jDlC2ZLU5hz6zNQ=="],
 
     "@kurkle/color": ["@kurkle/color@0.6.6", "", {}, "sha512-Bd1NjGyoe27ExXRIBu13YymFP6k/wFxpUkX97Z3RlofLFV43nECB2G8vETZzcZzz2Ct2oRzwYElX65lxyi5UNg=="],
+
+    "@mdi/svg": ["@mdi/svg@7.4.47", "", {}, "sha512-WQ2gDll12T9WD34fdRFgQVgO8bag3gavrAgJ0frN4phlwdJARpE6gO1YvLEMJR0KKgoc+/Ea/A0Pp11I00xBvw=="],
 
     "@shopify/liquid-html-parser": ["@shopify/liquid-html-parser@2.13.0", "", { "dependencies": { "line-column": "^1.0.2" } }, "sha512-XKNDILfPDSnl9D7xBNSigm3foG1e8/yH+l9+mrjb5JX5vEuQGGms53YLftuEKykljnb6t4po5WH/VecQzewtvA=="],
 
