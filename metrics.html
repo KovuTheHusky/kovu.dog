@@ -6,16 +6,101 @@ permalink: /metrics
 ---
 
 <div class="container">
-  <h3>Bluesky</h3>
-  <canvas id="bluesky" height="150"></canvas>
-  <h3 class="mt-14">X</h3>
-  <canvas id="x" height="150"></canvas>
-  <h3 class="mt-14">TikTok</h3>
-  <canvas id="tiktok" height="150"></canvas>
-  <h3 class="mt-14">Twitch</h3>
-  <canvas id="twitch" height="150"></canvas>
-  <h3 class="mt-14">YouTube</h3>
-  <canvas id="youtube" height="150"></canvas>
+  <div class="row gy-7">
+    <div class="sm:col-6">
+      <div class="card">
+        <div class="card-body">
+          <h4 class="card-title">Bluesky</h4>
+        </div>
+        <div class="card-body">
+          <div class="position-relative ratio-16x9">
+            <canvas id="bluesky"></canvas>
+          </div>
+        </div>
+        <div class="card-body flex-row flex-wrap gap-2">
+          <a
+            href="https://bsky.app/profile/kovu.dog"
+            class="btn-solid theme-primary"
+            >View</a
+          >
+        </div>
+      </div>
+    </div>
+    <div class="sm:col-6">
+      <div class="card">
+        <div class="card-body">
+          <h4 class="card-title">X</h4>
+        </div>
+        <div class="card-body">
+          <div class="position-relative ratio-16x9">
+            <canvas id="x"></canvas>
+          </div>
+        </div>
+        <div class="card-body flex-row flex-wrap gap-2">
+          <a href="https://x.com/kovuthehusky" class="btn-solid theme-primary"
+            >View</a
+          >
+        </div>
+      </div>
+    </div>
+    <div class="sm:col-6">
+      <div class="card">
+        <div class="card-body">
+          <h4 class="card-title">TikTok</h4>
+        </div>
+        <div class="card-body">
+          <div class="position-relative ratio-16x9">
+            <canvas id="tiktok"></canvas>
+          </div>
+        </div>
+        <div class="card-body flex-row flex-wrap gap-2">
+          <a
+            href="https://tiktok.com/@kovuthehusky"
+            class="btn-solid theme-primary"
+            >View</a
+          >
+        </div>
+      </div>
+    </div>
+    <div class="sm:col-6">
+      <div class="card">
+        <div class="card-body">
+          <h4 class="card-title">Twitch</h4>
+        </div>
+        <div class="card-body">
+          <div class="position-relative ratio-16x9">
+            <canvas id="twitch"></canvas>
+          </div>
+        </div>
+        <div class="card-body flex-row flex-wrap gap-2">
+          <a
+            href="https://twitch.tv/kovuthehusky"
+            class="btn-solid theme-primary"
+            >View</a
+          >
+        </div>
+      </div>
+    </div>
+    <div class="sm:col-6">
+      <div class="card">
+        <div class="card-body">
+          <h4 class="card-title">YouTube</h4>
+        </div>
+        <div class="card-body">
+          <div class="position-relative ratio-16x9">
+            <canvas id="youtube"></canvas>
+          </div>
+        </div>
+        <div class="card-body flex-row flex-wrap gap-2">
+          <a
+            href="https://youtube.com/c/kovuthehusky"
+            class="btn-solid theme-primary"
+            >View</a
+          >
+        </div>
+      </div>
+    </div>
+  </div>
 </div>
 <script src="{{ 'chart.js/dist/chart.umd.js' | node_module_url }}"></script>
 <script src="{{ 'chartjs-plugin-annotation/dist/chartjs-plugin-annotation.min.js' | node_module_url }}"></script>
@@ -45,6 +130,7 @@ permalink: /metrics
   }
 
   const options = {
+    maintainAspectRatio: false,
     animation: {
       duration: 0,
     },
