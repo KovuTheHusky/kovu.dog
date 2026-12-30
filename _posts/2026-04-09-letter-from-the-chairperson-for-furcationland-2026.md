@@ -13,7 +13,7 @@ The New England furry community is truly special. I felt that magic before I eve
 
 Putting together an event like this as an unpaid volunteer is a massive undertaking. There are moments when the sheer amount of blood, sweat, and tears can feel overwhelming. I’ve certainly gotten emotional, and I’ve watched my staff—my family—push themselves to the limit because of how much they love what they do. In the hardest moments, it’s easy to ask, “Is it really worth it? Will anyone notice the effort?” But the second we are on the ground making this convention happen for all of you, the answer becomes incredibly clear.
 
-<div class="col-md-4 col-6 float-start text-center ps-1 pe-1 ms-1 me-1">
+<div class="md:col-4 col-6 float-start text-center ps-1 pe-1 ms-1 me-1">
   <img src="/assets/images/posts/letter-from-the-chairperson-for-furcationland-2026-2.webp" alt="letter-from-the-chairperson-for-furcationland-2026-2" class="w-100 rounded">
 </div>
 

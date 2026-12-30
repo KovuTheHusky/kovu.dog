@@ -11,7 +11,7 @@ There's something uniquely fascinating about this fandom. It allows us to explor
 
 The friends I've made and the deeper connections I've forged this past year have helped me dig out of the hole I had found myself in. Even when it doesn’t feel like it, it’s going to be okay.
 
-<div class="col-md-4 col-6 float-start text-center ps-1 pe-1 ms-1 me-1">
+<div class="md:col-4 col-6 float-start text-center ps-1 pe-1 ms-1 me-1">
   <img src="/assets/images/posts/letter-from-the-chairperson-for-furcationland-2025-2.webp" alt="letter-from-the-chairperson-for-furcationland-2025-1" class="w-100 rounded">
 </div>
 

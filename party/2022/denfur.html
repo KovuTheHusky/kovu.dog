@@ -19,7 +19,7 @@ masonry: true
     font-family: "Waltograph";
     src: url("/assets/fonts/waltograph.otf") format("opentype");
   }
-  .content .col-sm-6 {
+  .content .sm\:col-6 {
     margin-bottom: 50px !important;
   }
   a {
@@ -50,16 +50,12 @@ masonry: true
     display: inline-block;
   }
 </style>
-<ul
-  class="nav nav-pills justify-content-center gmb"
-  id="list-tab"
-  role="tablist"
->
+<ul class="nav nav-pills d-flex w-fit mx-auto gmb" id="list-tab" role="tablist">
   <li class="nav-item">
     <a
       class="nav-link"
       id="invite-list"
-      data-bs-toggle="list"
+      data-bs-toggle="tab"
       href="#invite"
       role="tab"
       >Invite</a
@@ -69,7 +65,7 @@ masonry: true
     <a
       class="nav-link"
       id="drinks-list"
-      data-bs-toggle="list"
+      data-bs-toggle="tab"
       href="#drinks"
       role="tab"
       >Drinks</a
@@ -79,7 +75,7 @@ masonry: true
     <a
       class="nav-link active"
       id="gallery-list"
-      data-bs-toggle="list"
+      data-bs-toggle="tab"
       href="#gallery"
       role="tab"
       >Gallery</a
@@ -87,7 +83,7 @@ masonry: true
   </li>
 </ul>
 <div class="tab-content" id="nav-tabContent">
-  <div class="tab-pane fade" id="invite" role="tabpanel">
+  <div class="tab-pane" id="invite" role="tabpanel">
     <div class="container text-center">
       <a href="/assets/images/parties/df-2022/poster.webp" data-fancybox
         ><img
@@ -97,15 +93,15 @@ masonry: true
       /></a>
     </div>
   </div>
-  <div class="tab-pane fade" id="drinks" role="tabpanel">
+  <div class="tab-pane" id="drinks" role="tabpanel">
     <div class="content container text-center rounded">
       <h1
-        class="d-none d-md-inline-block mb-0"
+        class="d-none md:d-inline-block mb-0"
         style="padding-top: 50px; font-size: 5em"
       >
         Cocktails
       </h1>
-      <h1 class="d-md-none mb-0" style="padding-top: 50px; font-size: 5em">
+      <h1 class="md:d-none mb-0" style="padding-top: 50px; font-size: 5em">
         Cock<br />tails
       </h1>
       <div style="font-size: 0.75em">
@@ -131,8 +127,8 @@ masonry: true
       />
       <div class="container">
         <div class="row">
-          <div class="col-sm-3"></div>
-          <div class="col-sm-6">
+          <div class="sm:col-3"></div>
+          <div class="sm:col-6">
             <img
               src="/assets/images/parties/df-2022/alice.webp"
               alt="Alice"
@@ -144,7 +140,7 @@ masonry: true
           </div>
         </div>
         <div class="row">
-          <div class="col-sm-6">
+          <div class="sm:col-6">
             <img
               src="/assets/images/parties/df-2022/the-caterpillar.webp"
               alt="The Caterpillar"
@@ -154,7 +150,7 @@ masonry: true
             <h3>The Caterpillar</h3>
             spiced rum, blue cura&ccedil;ao, pineapple juice, ginger beer
           </div>
-          <div class="col-sm-6">
+          <div class="sm:col-6">
             <img
               src="/assets/images/parties/df-2022/cheshire-cat.webp"
               alt="Cheshire Cat"
@@ -166,7 +162,7 @@ masonry: true
           </div>
         </div>
         <div class="row">
-          <div class="col-sm-6">
+          <div class="sm:col-6">
             <img
               src="/assets/images/parties/df-2022/march-hare.webp"
               alt="March Hare"
@@ -176,7 +172,7 @@ masonry: true
             <h3>March Hare</h3>
             tequila, vodka, white rum, cointreau, gin, sweet &amp; sour, cola
           </div>
-          <div class="col-sm-6">
+          <div class="sm:col-6">
             <img
               src="/assets/images/parties/df-2022/white-rabbit.webp"
               alt="White Rabbit"
@@ -190,10 +186,14 @@ masonry: true
       </div>
     </div>
   </div>
-  <div class="tab-pane fade show active" id="gallery" role="tabpanel">
+  <div class="tab-pane active" id="gallery" role="tabpanel">
     <div class="container text-center">
-      <div id="masonry" class="row" data-masonry='{"percentPosition": true }'>
-        <div class="col-sm-4 mb-4">
+      <div
+        id="masonry"
+        class="row"
+        data-masonry='{"percentPosition": true, "gutter": 24}'
+      >
+        <div class="sm:col-4 mb-7">
           <a
             href="/assets/images/parties/df-2022/0-0000.webp"
             data-fancybox="media"
@@ -210,13 +210,15 @@ masonry: true
 <script>
   $(function () {
     var hash = window.location.hash;
-    hash && $('ul.nav a[href="' + hash + '"]').tab("show");
+    if (hash) {
+      var trigger = document.querySelector('ul.nav a[href="' + hash + '"]');
+      if (trigger) {
+        trigger.click();
+      }
+    }
 
-    $(".nav-pills a").click(function (e) {
-      $(this).tab("show");
-      var scrollmem = $("body").scrollTop() || $("html").scrollTop();
-      window.location.hash = this.hash;
-      $("html,body").scrollTop(scrollmem);
+    $(".nav-pills a").on("shown.bs.tab", function () {
+      history.replaceState(null, "", this.hash);
     });
   });
 </script>

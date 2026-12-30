@@ -10,14 +10,14 @@ permalink: /counter-strike
     <div class="card-body">
       <h5 class="card-title">
         10man
-        <span id="status" class="badge bg-danger">Offline</span>
+        <span id="status" class="badge theme-danger">Offline</span>
       </h5>
       <p class="card-text align-middle">
         A server that runs MatchZy for playing 10man scrimmage matches.
       </p>
     </div>
-    <div class="row">
-      <div class="col-sm-6 col-left">
+    <div class="row g-0">
+      <div class="sm:col-6 col-left">
         <ul id="live" class="list-group list-group-flush">
           <li class="list-group-item d-flex justify-content-between">
             Version<span id="version">Offline</span>
@@ -43,7 +43,7 @@ permalink: /counter-strike
           </li>
         </ul>
       </div>
-      <div class="col-sm-6 col-right">
+      <div class="sm:col-6 col-right">
         <ul id="live-playerlist" class="list-group list-group-flush">
           <li
             id="playercount"
@@ -54,13 +54,16 @@ permalink: /counter-strike
         </ul>
       </div>
     </div>
-    <div class="card-body" style="border-top: 1px solid #808080">
+    <div
+      class="card-body flex-row flex-wrap gap-2"
+      style="border-top: 1px solid #808080"
+    >
       <a
         href="steam://connect/40.75.7.193:27015/derp"
-        class="btn btn-primary disabled remote"
+        class="btn-solid theme-primary disabled remote"
         >Connect</a
       >
-      <a href="https://discord.gg/6s92ew7gsy" class="btn btn-secondary"
+      <a href="https://discord.gg/6s92ew7gsy" class="btn-solid theme-secondary"
         >Discord</a
       >
     </div>
@@ -82,8 +85,8 @@ permalink: /counter-strike
       function (data) {
         $("#status").text("Online");
         $(".remote").removeClass("disabled");
-        $("#status").addClass("bg-success");
-        $("#status").removeClass("bg-danger");
+        $("#status").addClass("theme-success");
+        $("#status").removeClass("theme-danger");
         $("#version").text(data["Info"]["Version"]);
         $("#map").text(data["Info"]["MapName"]);
         $("#map-image").attr("src", data["Info"]["MapImage"]);
@@ -120,8 +123,8 @@ permalink: /counter-strike
     ).fail(function () {
       $("#status").text("Offline");
       $(".remote").addClass("disabled");
-      $("#status").addClass("bg-danger");
-      $("#status").removeClass("bg-success");
+      $("#status").addClass("theme-danger");
+      $("#status").removeClass("theme-success");
       $("#version").text("Offline");
       $("#map").text("Offline");
       $("#map-image-container").hide();

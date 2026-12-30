@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-bs-theme="dark">
   <head>
     <meta charset="utf-8" />
     <meta name="color-scheme" content="only dark" />
@@ -48,8 +48,8 @@
     {% feed_meta %}
     <script src="{{ 'jquery/dist/jquery.min.js' | node_module_url }}"></script>
     <script
+      type="module"
       src="{{ 'bootstrap/dist/js/bootstrap.bundle.min.js' | node_module_url }}"
-      defer
     ></script>
     {% if page.clipboard %}
     <script src="{{ 'clipboard/dist/clipboard.min.js' | node_module_url }}"></script>
@@ -94,7 +94,7 @@
     {% endif %}
   </head>
   <body>
-    <nav class="navbar navbar-dark bg-transparent">
+    <nav class="navbar bg-transparent">
       <div class="container-fluid">
         <a class="navbar-brand" href="/">
           <img
@@ -103,82 +103,111 @@
             class="h-100 rounded-circle"
           />
         </a>
-        <div class="dropdown">
-          <button
-            class="navbar-toggler bg-dark"
-            type="button"
-            data-bs-toggle="dropdown"
-            aria-label="Navigation"
-          >
-            <span class="navbar-toggler-icon"></span>
-          </button>
-          <div class="dropdown-menu dropdown-menu-dark dropdown-menu-end">
-            <a
-              class="dropdown-item{% if page.url == '/' %} active{% endif %}"
-              href="/"
-              >About</a
-            >
-            <a
-              class="dropdown-item{% if page.url == '/posts' or page.layout == 'post' or page.layout == 'post-image' %} active{% endif %}"
-              href="/posts"
-              >Posts</a
-            >
-            <a
-              class="dropdown-item{% if page.url == '/projects' %} active{% endif %}"
-              href="/projects"
-              >Projects</a
-            >
-            <a
-              class="dropdown-item{% if page.url == '/travel' %} active{% endif %}"
-              href="/travel"
-              >Travel</a
-            >
-            <div class="dropdown-divider"></div>
-            <h6 class="dropdown-header">Furry</h6>
-            <a
-              class="dropdown-item{% if page.url == '/fursona' %} active{% endif %}"
-              href="/fursona"
-              >Fursona</a
-            >
-            <a
-              class="dropdown-item{% if page.url == '/fursuit' %} active{% endif %}"
-              href="/fursuit"
-              >Fursuit</a
-            >
-            <a
-              class="dropdown-item{% if page.url == '/conventions' %} active{% endif %}"
-              href="/conventions"
-              >Conventions</a
-            >
-            <a
-              class="dropdown-item{% if page.url == '/parties' or page.layout == 'party' %} active{% endif %}"
-              href="/parties"
-              >Parties</a
-            >
-            <div class="dropdown-divider"></div>
-            <h6 class="dropdown-header">Gamer</h6>
-            <a
-              class="dropdown-item{% if page.url == '/minecraft' %} active{% endif %}"
-              href="/minecraft"
-              >Minecraft</a
-            >
-            <a
-              class="dropdown-item{% if page.url == '/terraria' %} active{% endif %}"
-              href="/terraria"
-              >Terraria</a
-            >
-            <a
-              class="dropdown-item{% if page.url == '/counter-strike' %} active{% endif %}"
-              href="/counter-strike"
-              >Counter-Strike</a
-            >
-            <a
-              class="dropdown-item{% if page.url == '/pokemon-go' %} active{% endif %}"
-              href="/pokemon-go"
-              >Pokémon GO</a
-            >
+        <button
+          class="btn-icon navbar-toggler bg-2"
+          type="button"
+          data-bs-toggle="drawer"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon" aria-hidden="true"></span>
+        </button>
+        <dialog
+          class="drawer drawer-end"
+          id="navbarNav"
+          aria-labelledby="navbarNavLabel"
+        >
+          <div class="drawer-header">
+            <h5 class="drawer-title" id="navbarNavLabel">{{ site.title }}</h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="drawer"
+              aria-label="Close"
+            ></button>
           </div>
-        </div>
+          <div class="drawer-body">
+            <nav class="nav flex-column">
+              <a
+                class="nav-link justify-content-start{% if page.url == '/' %} active{% endif %}"
+                href="/"
+                >About</a
+              >
+              <a
+                class="nav-link justify-content-start{% if page.url == '/posts' or page.layout == 'post' or page.layout == 'post-image' %} active{% endif %}"
+                href="/posts"
+                >Posts</a
+              >
+              <a
+                class="nav-link justify-content-start{% if page.url == '/projects' %} active{% endif %}"
+                href="/projects"
+                >Projects</a
+              >
+              <a
+                class="nav-link justify-content-start{% if page.url == '/travel' %} active{% endif %}"
+                href="/travel"
+                >Travel</a
+              >
+            </nav>
+            <div>
+              <div class="d-flex align-items-center gap-3 px-4 mb-2">
+                <h6 class="fg-3 mb-0">Furry</h6>
+                <hr class="flex-grow-1 my-0" />
+              </div>
+              <nav class="nav flex-column">
+                <a
+                  class="nav-link justify-content-start{% if page.url == '/fursona' %} active{% endif %}"
+                  href="/fursona"
+                  >Fursona</a
+                >
+                <a
+                  class="nav-link justify-content-start{% if page.url == '/fursuit' %} active{% endif %}"
+                  href="/fursuit"
+                  >Fursuit</a
+                >
+                <a
+                  class="nav-link justify-content-start{% if page.url == '/conventions' %} active{% endif %}"
+                  href="/conventions"
+                  >Conventions</a
+                >
+                <a
+                  class="nav-link justify-content-start{% if page.url == '/parties' or page.layout == 'party' %} active{% endif %}"
+                  href="/parties"
+                  >Parties</a
+                >
+              </nav>
+            </div>
+            <div>
+              <div class="d-flex align-items-center gap-3 px-4 mb-2">
+                <h6 class="fg-3 mb-0">Gamer</h6>
+                <hr class="flex-grow-1 my-0" />
+              </div>
+              <nav class="nav flex-column">
+                <a
+                  class="nav-link justify-content-start{% if page.url == '/minecraft' %} active{% endif %}"
+                  href="/minecraft"
+                  >Minecraft</a
+                >
+                <a
+                  class="nav-link justify-content-start{% if page.url == '/terraria' %} active{% endif %}"
+                  href="/terraria"
+                  >Terraria</a
+                >
+                <a
+                  class="nav-link justify-content-start{% if page.url == '/counter-strike' %} active{% endif %}"
+                  href="/counter-strike"
+                  >Counter-Strike</a
+                >
+                <a
+                  class="nav-link justify-content-start{% if page.url == '/pokemon-go' %} active{% endif %}"
+                  href="/pokemon-go"
+                  >Pokémon GO</a
+                >
+              </nav>
+            </div>
+          </div>
+        </dialog>
       </div>
     </nav>
     {{ content }}

@@ -25,7 +25,7 @@ clipboard: true
     <a href="https://babyfurcon.com">Babyfur Con</a> &amp;
     <a href="https://connecticon.org">ConnectiCon</a>.
   </h1>
-  <div class="grid grid-about">
+  <div class="tile-grid grid-about">
     <a
       href="https://bsky.app/profile/kovu.dog"
       style="background-color: #0285ff"
@@ -119,7 +119,7 @@ clipboard: true
       href="#"
       style="background-color: #e60012"
       class="more"
-      data-bs-toggle="modal"
+      data-bs-toggle="dialog"
       data-bs-target="#nintendoswitch"
     >
       <img src="/assets/images/nintendoswitch.svg" alt="Nintendo Switch" />
@@ -129,7 +129,7 @@ clipboard: true
       href="#"
       style="background-color: #ff0000"
       class="more"
-      data-bs-toggle="modal"
+      data-bs-toggle="dialog"
       data-bs-target="#pokemongo"
     >
       <img src="/assets/images/pokemongo.svg" alt="Pokémon GO" />
@@ -232,7 +232,7 @@ clipboard: true
       $('.more').show();
       $(this).parent().hide();
     "
-    class="btn btn-dark text-light"
+    class="btn bg-2 fg-white"
   >
     More
   </button>
@@ -240,47 +240,39 @@ clipboard: true
 <div class="container gmt gpb text-center">
   <small>Icons by <a href="https://simpleicons.org">Simple Icons</a>.</small>
 </div>
-<div class="modal fade" id="nintendoswitch" tabindex="-1" role="dialog">
-  <div class="modal-dialog modal-dialog-centered" role="document">
-    <div class="modal-content">
-      <div class="modal-body">
-        <button
-          type="button"
-          class="btn btn-lg btn-light text-dark text-center w-100"
-          data-clipboard-text="039410160826"
-          onmouseenter="$(this).html(copy)"
-          onmouseleave="$(this).text('SW-0394-1016-0826')"
-          onclick="$(this).html(check)"
-        >
-          SW-0394-1016-0826
-        </button>
-      </div>
-    </div>
+<dialog class="dialog" id="nintendoswitch">
+  <div class="dialog-body">
+    <button
+      type="button"
+      class="btn btn-lg bg-white fg-black text-center w-100"
+      data-clipboard-text="039410160826"
+      onmouseenter="$(this).html(copy)"
+      onmouseleave="$(this).text('SW-0394-1016-0826')"
+      onclick="$(this).html(check)"
+    >
+      SW-0394-1016-0826
+    </button>
   </div>
-</div>
-<div class="modal fade" id="pokemongo" tabindex="-1" role="dialog">
-  <div class="modal-dialog modal-dialog-centered" role="document">
-    <div class="modal-content">
-      <div class="modal-body">
-        <img
-          src="/assets/images/pokemongo-qr.svg"
-          class="rounded"
-          alt="812195417331"
-        />
-        <button
-          type="button"
-          class="btn btn-lg btn-light text-dark text-center w-100 mt-3"
-          data-clipboard-text="812195417331"
-          onmouseenter="$(this).html(copy)"
-          onmouseleave="$(this).text('8121 9541 7331')"
-          onclick="$(this).html(check)"
-        >
-          8121 9541 7331
-        </button>
-      </div>
-    </div>
+</dialog>
+<dialog class="dialog" id="pokemongo">
+  <div class="dialog-body">
+    <img
+      src="/assets/images/pokemongo-qr.svg"
+      class="rounded w-100"
+      alt="812195417331"
+    />
+    <button
+      type="button"
+      class="btn btn-lg bg-white fg-black text-center w-100 mt-5"
+      data-clipboard-text="812195417331"
+      onmouseenter="$(this).html(copy)"
+      onmouseleave="$(this).text('8121 9541 7331')"
+      onclick="$(this).html(check)"
+    >
+      8121 9541 7331
+    </button>
   </div>
-</div>
+</dialog>
 <script>
   $(document).ready(function () {
     $.ajaxSetup({ cache: false });

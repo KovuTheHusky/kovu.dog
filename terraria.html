@@ -11,22 +11,22 @@ masonry: true
     <div class="card-body">
       <h5 class="card-title">
         Survival
-        <span id="status" class="badge bg-danger">Offline</span>
+        <span id="status" class="badge theme-danger">Offline</span>
       </h5>
       <p class="card-text align-middle">
         A world started in version 1.4.5.6. No world download is available at
         this time.
       </p>
     </div>
-    <div class="row">
-      <div class="col-sm-6 col-left">
+    <div class="row g-0">
+      <div class="sm:col-6 col-left">
         <ul id="live" class="list-group list-group-flush">
           <li class="list-group-item d-flex justify-content-between">
             Version<span id="version">Offline</span>
           </li>
         </ul>
       </div>
-      <div class="col-sm-6 col-right">
+      <div class="sm:col-6 col-right">
         <ul id="live-playerlist" class="list-group list-group-flush">
           <li
             id="playercount"
@@ -37,18 +37,21 @@ masonry: true
         </ul>
       </div>
     </div>
-    <div class="card-body" style="border-top: 1px solid #808080">
+    <div
+      class="card-body flex-row flex-wrap gap-2"
+      style="border-top: 1px solid #808080"
+    >
       <a
         href="steam://rungameid/105600//-j%2040.75.7.193"
-        class="btn btn-primary disabled remote"
+        class="btn-solid theme-primary disabled remote"
         >Connect</a
       >
       <a
         href="https://terraria.{{ site.hostname }}"
-        class="btn btn-secondary disabled"
+        class="btn-solid theme-secondary disabled"
         >Map</a
       >
-      <a href="https://discord.gg/MAsddFy6hv" class="btn btn-secondary"
+      <a href="https://discord.gg/MAsddFy6hv" class="btn-solid theme-secondary"
         >Discord</a
       >
     </div>
@@ -56,9 +59,13 @@ masonry: true
 </div>
 <div id="timeline" class="gmb" style="height: 255px"></div>
 <div class="container">
-  <div id="masonry" class="row" data-masonry='{"percentPosition": true }'>
+  <div
+    id="masonry"
+    class="row"
+    data-masonry='{"percentPosition": true, "gutter": 24}'
+  >
     {% for world in site.data.terraria %}
-    <div class="col-sm-6 mb-4">
+    <div class="sm:col-6 mb-7">
       <div class="card">
         {% if world.image %}
         <img
@@ -70,12 +77,12 @@ masonry: true
         <div class="card-body">
           <h5 class="card-title">
             {{ world.title }} {% if world.badge %}
-            <span class="badge bg-{{ world.badge.color }}"
+            <span class="badge theme-{{ world.badge.color }}"
               >{{ world.badge.label }}</span
             >
             {% endif %} {% if world.icon %}
             <img
-              class="float-right"
+              class="float-end"
               src="/assets/images/{{ world.icon }}"
               alt="{{ world.title }}"
               style="width: 24px; height: 24px; vertical-align: top"
@@ -105,14 +112,18 @@ masonry: true
           </li>
           {% endfor %}
         </ul>
-        <div class="card-body">
-          {% endif %} {% for button in world.buttons %}
-          <a
-            href="{{ button.link }}"
-            class="btn {% if button.primary %}btn-primary{% else %}btn-secondary{% endif %}"
-            >{{ button.label }}</a
-          >
-          {% endfor %}
+        <div class="card-body flex-row flex-wrap gap-2">
+          {% else %}
+          <div class="d-flex flex-wrap gap-2">
+            {% endif %} {% for button in world.buttons %}
+            <a
+              href="{{ button.link }}"
+              class="btn-solid {% if button.primary %}theme-primary{% else %}theme-secondary{% endif %}"
+              >{{ button.label }}</a
+            >
+            {% endfor %}{% unless world.list %}
+          </div>
+          {% endunless %}
         </div>
       </div>
     </div>
@@ -220,8 +231,8 @@ masonry: true
     $.getJSON("https://api.{{ site.hostname }}/terraria.json", function (data) {
       $("#status").text("Online");
       $(".remote").removeClass("disabled");
-      $("#status").addClass("bg-success");
-      $("#status").removeClass("bg-danger");
+      $("#status").addClass("theme-success");
+      $("#status").removeClass("theme-danger");
       $("#version").text(data["serverversion"].substring(1));
       $("#players").text(data["playercount"] + " / " + data["maxplayers"]);
       var playernames = [];
@@ -251,8 +262,8 @@ masonry: true
     }).fail(function () {
       $("#status").text("Offline");
       $(".remote").addClass("disabled");
-      $("#status").addClass("bg-danger");
-      $("#status").removeClass("bg-success");
+      $("#status").addClass("theme-danger");
+      $("#status").removeClass("theme-success");
       $("#version").text("Offline");
       $("#players").text("Offline");
       $(".player-").remove();

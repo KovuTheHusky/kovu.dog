@@ -1,5 +1,43 @@
 ---
 ---
 
-@import "variables";
-@import "bootstrap/scss/bootstrap";
+@use "bootstrap/scss/bootstrap" with (
+  $theme-colors: (
+    "primary": (
+      "base": #5dde95,
+      "fg": #5dde95,
+      "fg-emphasis": color-mix(in oklch, #5dde95 85%, #fff),
+      "bg": #5dde95,
+      "bg-subtle": color-mix(in oklch, #5dde95 20%, #121212),
+      "bg-muted": color-mix(in oklch, #5dde95 30%, #121212),
+      "border": color-mix(in oklch, #5dde95 50%, #121212),
+      "focus-ring": color-mix(in oklch, #5dde95 65%, #121212),
+      "contrast": #343a40,
+    ),
+  ),
+  $theme-bgs: (
+    "body": #121212,
+  ),
+  $theme-fgs: (
+    "body": #fff,
+  ),
+  $form-control-tokens: (
+    --control-bg: #000,
+    --control-disabled-bg: #343a40,
+    --control-border-color: #6c757d,
+    --control-placeholder-color: #ced4da,
+  ),
+  $input-group-addon-tokens: (
+    --input-group-addon-bg: #343a40,
+  ),
+  $dialog-tokens: (
+    --dialog-bg: #343a40,
+    --dialog-border-color: #808080,
+    --dialog-header-border-color: #808080,
+    --dialog-footer-border-color: #808080,
+  ),
+  $progress-tokens: (
+    --progress-bar-color: var(--primary-contrast),
+  )
+);
+@use "variables";

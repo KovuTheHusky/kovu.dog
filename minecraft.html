@@ -65,7 +65,7 @@ masonry: true
           class="w-100 d-flex justify-content-center align-items-center h-100"
         >
           <div
-            class="spinner-border text-primary"
+            class="spinner-border fg-primary"
             role="status"
             style="
               margin: auto;
@@ -90,8 +90,8 @@ masonry: true
         this time, but a live map is.
       </p>
     </div>
-    <div class="row">
-      <div class="col-sm-6 col-left">
+    <div class="row g-0">
+      <div class="sm:col-6 col-left">
         <ul id="live" class="list-group list-group-flush">
           <li class="list-group-item d-flex justify-content-between">
             Version<span id="version"></span>
@@ -133,7 +133,7 @@ masonry: true
           </li>
         </ul>
       </div>
-      <div class="col-sm-6 col-right">
+      <div class="sm:col-6 col-right">
         <ul id="live-playerlist" class="list-group list-group-flush">
           <li
             id="playercount"
@@ -144,21 +144,28 @@ masonry: true
         </ul>
       </div>
     </div>
-    <div class="card-body" style="border-top: 1px solid #808080">
+    <div
+      class="card-body flex-row flex-wrap gap-2"
+      style="border-top: 1px solid #808080"
+    >
       <a
         href="#"
-        data-bs-toggle="modal"
+        data-bs-toggle="dialog"
         data-bs-target="#modal"
-        class="btn btn-primary disabled remote"
+        class="btn-solid theme-primary disabled remote"
         >Connect</a
       >
-      <a href="https://bluemap.{{ site.hostname }}" class="btn btn-secondary"
+      <a
+        href="https://bluemap.{{ site.hostname }}"
+        class="btn-solid theme-secondary"
         >Map</a
       >
-      <a href="https://plan.{{ site.hostname }}" class="btn btn-secondary"
+      <a
+        href="https://plan.{{ site.hostname }}"
+        class="btn-solid theme-secondary"
         >Metrics</a
       >
-      <a href="https://discord.gg/w3XaDVBF7K" class="btn btn-secondary"
+      <a href="https://discord.gg/w3XaDVBF7K" class="btn-solid theme-secondary"
         >Discord</a
       >
     </div>
@@ -166,9 +173,13 @@ masonry: true
 </div>
 <div id="timeline" class="gmb" style="height: 378px"></div>
 <div class="container">
-  <div id="masonry" class="row" data-masonry='{"percentPosition": true }'>
+  <div
+    id="masonry"
+    class="row"
+    data-masonry='{"percentPosition": true, "gutter": 24}'
+  >
     {% for world in site.data.minecraft %}
-    <div class="col-sm-6 mb-4">
+    <div class="sm:col-6 mb-7">
       <div class="card">
         {% if world.image %}
         <img
@@ -180,12 +191,12 @@ masonry: true
         <div class="card-body">
           <h5 class="card-title">
             {{ world.title }} {% if world.badge %}
-            <span class="badge bg-{{ world.badge.color }}"
+            <span class="badge theme-{{ world.badge.color }}"
               >{{ world.badge.label }}</span
             >
             {% endif %} {% if world.icon %}
             <img
-              class="float-right"
+              class="float-end"
               src="/assets/images/{{ world.icon }}"
               alt="{{ world.title }}"
               style="width: 24px; height: 24px; vertical-align: top"
@@ -216,11 +227,11 @@ masonry: true
           {% endfor %}
         </ul>
         {% endif %}
-        <div class="card-body">
+        <div class="card-body flex-row flex-wrap gap-2">
           {% for button in world.buttons %}
           <a
             href="{{ button.link }}"
-            class="btn {% if button.primary %}btn-primary{% else %}btn-secondary{% endif %}"
+            class="btn-solid {% if button.primary %}theme-primary{% else %}theme-secondary{% endif %}"
             >{{ button.label }}</a
           >
           {% endfor %}
@@ -231,50 +242,43 @@ masonry: true
   </div>
 </div>
 
-<div
-  class="modal fade"
-  id="modal"
-  tabindex="-1"
-  role="dialog"
-  aria-labelledby="modalTitle"
-  aria-hidden="true"
->
-  <div class="modal-dialog modal-dialog-centered" role="document">
-    <div class="modal-content">
-      <div class="modal-header">
-        <h5 class="modal-title" id="modalTitle">Connect</h5>
-        <button
-          type="button"
-          class="btn-close"
-          data-bs-dismiss="modal"
-          aria-label="Close"
-        ></button>
-      </div>
-      <div class="modal-body">
-        <p class="mb-3">
-          To connect to the server, log into Minecraft, select Multiplayer from
-          the main menu, click the Add Server button, and enter the server
-          address below.
-        </p>
-        <div class="input-group">
-          <span class="input-group-text" style="min-width: 80px">Server</span>
-          <input
-            type="text"
-            class="form-control"
-            onclick="this.select()"
-            value="{{ site.hostname }}"
-            readonly
-          />
-        </div>
-      </div>
-      <div class="modal-footer">
-        <button type="button" class="btn btn-primary" data-bs-dismiss="modal">
-          Close
-        </button>
-      </div>
+<dialog class="dialog" id="modal" aria-labelledby="modalTitle">
+  <div class="dialog-header">
+    <h5 class="dialog-title" id="modalTitle">Connect</h5>
+    <button
+      type="button"
+      class="btn-close"
+      data-bs-dismiss="dialog"
+      aria-label="Close"
+    ></button>
+  </div>
+  <div class="dialog-body">
+    <p class="mb-5">
+      To connect to the server, log into Minecraft, select Multiplayer from the
+      main menu, click the Add Server button, and enter the server address
+      below.
+    </p>
+    <div class="input-group">
+      <span class="input-group-text" style="min-width: 80px">Server</span>
+      <input
+        type="text"
+        class="form-control"
+        onclick="this.select()"
+        value="{{ site.hostname }}"
+        readonly
+      />
     </div>
   </div>
-</div>
+  <div class="dialog-footer">
+    <button
+      type="button"
+      class="btn-solid theme-primary"
+      data-bs-dismiss="dialog"
+    >
+      Close
+    </button>
+  </div>
+</dialog>
 
 <script src="{{ 'chart.js/dist/chart.umd.js' | node_module_url }}"></script>
 
@@ -442,8 +446,8 @@ masonry: true
         $("#status")
           .text("Online")
           .css("visibility", "visible")
-          .addClass("bg-success")
-          .removeClass("bg-danger");
+          .addClass("theme-success")
+          .removeClass("theme-danger");
         $(".remote").removeClass("disabled");
 
         $("#tickrate-item").addClass("tickrate-background");
@@ -526,8 +530,8 @@ masonry: true
       $("#status")
         .text("Offline")
         .css("visibility", "visible")
-        .addClass("bg-danger")
-        .removeClass("bg-success");
+        .addClass("theme-danger")
+        .removeClass("theme-success");
       $(".remote").addClass("disabled");
 
       $("#tickrate-item").removeClass("tickrate-background");

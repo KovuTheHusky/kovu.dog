@@ -19,7 +19,7 @@ masonry: true
     font-family: "Morpheus";
     src: url("/assets/fonts/morpheus.ttf") format("truetype");
   }
-  .content .col-sm-6 {
+  .content .sm\:col-6 {
     margin-bottom: 50px !important;
   }
   a {
@@ -49,16 +49,12 @@ masonry: true
       inset black 0 0 0 0px;
   }
 </style>
-<ul
-  class="nav nav-pills justify-content-center gmb"
-  id="list-tab"
-  role="tablist"
->
+<ul class="nav nav-pills d-flex w-fit mx-auto gmb" id="list-tab" role="tablist">
   <li class="nav-item">
     <a
       class="nav-link"
       id="invite-list"
-      data-bs-toggle="list"
+      data-bs-toggle="tab"
       href="#invite"
       role="tab"
       >Invite</a
@@ -68,7 +64,7 @@ masonry: true
     <a
       class="nav-link"
       id="drinks-list"
-      data-bs-toggle="list"
+      data-bs-toggle="tab"
       href="#drinks"
       role="tab"
       >Drinks</a
@@ -78,7 +74,7 @@ masonry: true
     <a
       class="nav-link active"
       id="gallery-list"
-      data-bs-toggle="list"
+      data-bs-toggle="tab"
       href="#gallery"
       role="tab"
       >Gallery</a
@@ -86,7 +82,7 @@ masonry: true
   </li>
 </ul>
 <div class="tab-content" id="nav-tabContent">
-  <div class="tab-pane fade" id="invite" role="tabpanel">
+  <div class="tab-pane" id="invite" role="tabpanel">
     <div class="container text-center">
       <a href="/assets/images/parties/fwa-2022/poster.webp" data-fancybox
         ><img
@@ -96,7 +92,7 @@ masonry: true
       /></a>
     </div>
   </div>
-  <div class="tab-pane fade" id="drinks" role="tabpanel">
+  <div class="tab-pane" id="drinks" role="tabpanel">
     <div class="content container text-center rounded">
       <h1 style="padding-top: 50px; font-size: 5em">Potions</h1>
       Stickers by <a href="https://t.me/dingerfox">@dingerfox</a>&mldr;<br />
@@ -114,7 +110,7 @@ masonry: true
       />
       <div class="container">
         <div class="row">
-          <div class="col-sm-6">
+          <div class="sm:col-6">
             <img
               src="/assets/images/parties/fwa-2022/health.webp"
               alt="Health"
@@ -130,7 +126,7 @@ masonry: true
             <br />
             vodka, cranberry juice
           </div>
-          <div class="col-sm-6">
+          <div class="sm:col-6">
             <img
               src="/assets/images/parties/fwa-2022/fire-resistance.webp"
               alt="Fire Resistance"
@@ -148,7 +144,7 @@ masonry: true
           </div>
         </div>
         <div class="row">
-          <div class="col-sm-6">
+          <div class="sm:col-6">
             <img
               src="/assets/images/parties/fwa-2022/strength.webp"
               alt="Strength"
@@ -165,7 +161,7 @@ masonry: true
             rum, banana liqueur, galliano, orange juice, pineapple juice, lime
             juice
           </div>
-          <div class="col-sm-6">
+          <div class="sm:col-6">
             <img
               src="/assets/images/parties/fwa-2022/agility.webp"
               alt="Agility"
@@ -183,7 +179,7 @@ masonry: true
           </div>
         </div>
         <div class="row">
-          <div class="col-sm-6">
+          <div class="sm:col-6">
             <img
               src="/assets/images/parties/fwa-2022/mana.webp"
               alt="Mana"
@@ -199,7 +195,7 @@ masonry: true
             <br />
             vodka, blue cura&ccedil;ao, lemonade
           </div>
-          <div class="col-sm-6">
+          <div class="sm:col-6">
             <img
               src="/assets/images/parties/fwa-2022/intellect.webp"
               alt="Intellect"
@@ -218,7 +214,7 @@ masonry: true
           </div>
         </div>
         <div class="row">
-          <div class="col-sm-6">
+          <div class="sm:col-6">
             <img
               src="/assets/images/parties/fwa-2022/spirit.webp"
               alt="Spirit"
@@ -234,7 +230,7 @@ masonry: true
             <br />
             rum, cream of coconut, pineapple juice
           </div>
-          <div class="col-sm-6">
+          <div class="sm:col-6">
             <img
               src="/assets/images/parties/fwa-2022/poison.webp"
               alt="Poison"
@@ -254,10 +250,14 @@ masonry: true
       </div>
     </div>
   </div>
-  <div class="tab-pane fade show active" id="gallery" role="tabpanel">
+  <div class="tab-pane active" id="gallery" role="tabpanel">
     <div class="container text-center">
-      <div id="masonry" class="row" data-masonry='{"percentPosition": true }'>
-        <div class="col-sm-4 mb-4">
+      <div
+        id="masonry"
+        class="row"
+        data-masonry='{"percentPosition": true, "gutter": 24}'
+      >
+        <div class="sm:col-4 mb-7">
           <a
             href="/assets/images/parties/fwa-2022/-0-0925.webp"
             data-fancybox="media"
@@ -267,7 +267,7 @@ masonry: true
               alt=""
           /></a>
         </div>
-        <div class="col-sm-4 mb-4">
+        <div class="sm:col-4 mb-7">
           <a
             href="/assets/images/parties/fwa-2022/-1-0926a.mp4"
             data-fancybox="media"
@@ -277,7 +277,7 @@ masonry: true
               alt=""
           /></a>
         </div>
-        <div class="col-sm-4 mb-4">
+        <div class="sm:col-4 mb-7">
           <a
             href="/assets/images/parties/fwa-2022/0-0924.webp"
             data-fancybox="media"
@@ -287,7 +287,7 @@ masonry: true
               alt=""
           /></a>
         </div>
-        <div class="col-sm-4 mb-4">
+        <div class="sm:col-4 mb-7">
           <a
             href="/assets/images/parties/fwa-2022/0-0925a.webp"
             data-fancybox="media"
@@ -297,7 +297,7 @@ masonry: true
               alt=""
           /></a>
         </div>
-        <div class="col-sm-4 mb-4">
+        <div class="sm:col-4 mb-7">
           <a
             href="/assets/images/parties/fwa-2022/0-0926.webp"
             data-fancybox="media"
@@ -307,7 +307,7 @@ masonry: true
               alt=""
           /></a>
         </div>
-        <div class="col-sm-4 mb-4">
+        <div class="sm:col-4 mb-7">
           <a
             href="/assets/images/parties/fwa-2022/0-0928.webp"
             data-fancybox="media"
@@ -317,7 +317,7 @@ masonry: true
               alt=""
           /></a>
         </div>
-        <div class="col-sm-4 mb-4">
+        <div class="sm:col-4 mb-7">
           <a
             href="/assets/images/parties/fwa-2022/0-1035.webp"
             data-fancybox="media"
@@ -327,7 +327,7 @@ masonry: true
               alt=""
           /></a>
         </div>
-        <div class="col-sm-4 mb-4">
+        <div class="sm:col-4 mb-7">
           <a
             href="/assets/images/parties/fwa-2022/1-0246.webp"
             data-fancybox="media"
@@ -337,7 +337,7 @@ masonry: true
               alt=""
           /></a>
         </div>
-        <div class="col-sm-4 mb-4">
+        <div class="sm:col-4 mb-7">
           <a
             href="/assets/images/parties/fwa-2022/1-0246a.webp"
             data-fancybox="media"
@@ -347,7 +347,7 @@ masonry: true
               alt=""
           /></a>
         </div>
-        <div class="col-sm-4 mb-4">
+        <div class="sm:col-4 mb-7">
           <a
             href="/assets/images/parties/fwa-2022/1-0246b.webp"
             data-fancybox="media"
@@ -364,13 +364,15 @@ masonry: true
 <script>
   $(function () {
     var hash = window.location.hash;
-    hash && $('ul.nav a[href="' + hash + '"]').tab("show");
+    if (hash) {
+      var trigger = document.querySelector('ul.nav a[href="' + hash + '"]');
+      if (trigger) {
+        trigger.click();
+      }
+    }
 
-    $(".nav-pills a").click(function (e) {
-      $(this).tab("show");
-      var scrollmem = $("body").scrollTop() || $("html").scrollTop();
-      window.location.hash = this.hash;
-      $("html,body").scrollTop(scrollmem);
+    $(".nav-pills a").on("shown.bs.tab", function () {
+      history.replaceState(null, "", this.hash);
     });
   });
 </script>

@@ -18,7 +18,7 @@ fancybox: true
     font-family: "Frightmare";
     src: url("/assets/fonts/frightmare.ttf") format("truetype");
   }
-  .content .col-sm-6 {
+  .content .sm\:col-6 {
     margin-bottom: 50px !important;
   }
   a {
@@ -81,16 +81,12 @@ fancybox: true
     }
   }
 </style>
-<ul
-  class="nav nav-pills justify-content-center gmb"
-  id="list-tab"
-  role="tablist"
->
+<ul class="nav nav-pills d-flex w-fit mx-auto gmb" id="list-tab" role="tablist">
   <li class="nav-item">
     <a
       class="nav-link"
       id="invite-list"
-      data-bs-toggle="list"
+      data-bs-toggle="tab"
       href="#invite"
       role="tab"
       >Invite</a
@@ -100,7 +96,7 @@ fancybox: true
     <a
       class="nav-link active"
       id="drink-list"
-      data-bs-toggle="list"
+      data-bs-toggle="tab"
       href="#drink"
       role="tab"
       >Drink</a
@@ -110,7 +106,7 @@ fancybox: true
     <a
       class="nav-link disabled"
       id="gallery-list"
-      data-bs-toggle="list"
+      data-bs-toggle="tab"
       href="#gallery"
       role="tab"
       >Gallery</a
@@ -118,7 +114,7 @@ fancybox: true
   </li>
 </ul>
 <div class="tab-content" id="nav-tabContent">
-  <div class="tab-pane fade" id="invite" role="tabpanel">
+  <div class="tab-pane" id="invite" role="tabpanel">
     <div class="container text-center">
       <a
         href="/assets/images/parties/fp-2023/poster.webp"
@@ -131,7 +127,7 @@ fancybox: true
       /></a>
     </div>
   </div>
-  <div class="tab-pane fade show active" id="drink" role="tabpanel">
+  <div class="tab-pane active" id="drink" role="tabpanel">
     <div class="container text-center" style="padding: 0; position: relative">
       <div class="content container text-center rounded">
         <h1 class="d-inline-block" style="padding-top: 50px; font-size: 5em">
@@ -161,7 +157,7 @@ fancybox: true
         />
         <div class="container">
           <div class="row">
-            <div class="col-sm-6">
+            <div class="sm:col-6">
               <img
                 src="/assets/images/parties/fp-2023/musky-husky.webp"
                 alt="Musky Husky"
@@ -171,7 +167,7 @@ fancybox: true
               <h3>Musky Husky</h3>
               midori, white rum, vodka, lemonade
             </div>
-            <div class="col-sm-6">
+            <div class="sm:col-6">
               <img
                 src="/assets/images/parties/fp-2023/reakie-creek.webp"
                 alt="Reakie Creek"
@@ -183,7 +179,7 @@ fancybox: true
             </div>
           </div>
           <div class="row">
-            <div class="col-sm-6">
+            <div class="sm:col-6">
               <img
                 src="/assets/images/parties/fp-2023/vampire-blood.webp"
                 alt="Vampire Blood"
@@ -193,7 +189,7 @@ fancybox: true
               <h3>Vampire Blood</h3>
               vodka, cointreau, pomegranite juice, lime juice
             </div>
-            <div class="col-sm-6">
+            <div class="sm:col-6">
               <img
                 src="/assets/images/parties/fp-2023/campfire-smores.webp"
                 alt="Campfire S'mores"
@@ -208,19 +204,21 @@ fancybox: true
       </div>
     </div>
   </div>
-  <div class="tab-pane fade" id="gallery" role="tabpanel"></div>
+  <div class="tab-pane" id="gallery" role="tabpanel"></div>
 </div>
 <div class="storm"></div>
 <script>
   $(function () {
     var hash = window.location.hash;
-    hash && $('ul.nav a[href="' + hash + '"]').tab("show");
+    if (hash) {
+      var trigger = document.querySelector('ul.nav a[href="' + hash + '"]');
+      if (trigger) {
+        trigger.click();
+      }
+    }
 
-    $(".nav-pills a").click(function (e) {
-      $(this).tab("show");
-      var scrollmem = $("body").scrollTop() || $("html").scrollTop();
-      window.location.hash = this.hash;
-      $("html,body").scrollTop(scrollmem);
+    $(".nav-pills a").on("shown.bs.tab", function () {
+      history.replaceState(null, "", this.hash);
     });
   });
 </script>
