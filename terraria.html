@@ -21,10 +21,10 @@ masonry: true
           <span class="visually-hidden">Loading&mldr;</span>
         </div>
       </div>
-      <h5 class="card-title">
+      <h4 class="card-title">
         Survival
         <span id="status" class="badge invisible">Loading&mldr;</span>
-      </h5>
+      </h4>
       <p class="card-text align-middle">
         A world started in version 1.4.5.6. No world download is available at
         this time.
@@ -84,7 +84,7 @@ masonry: true
         />
         {% endif %}
         <div class="card-body">
-          <h5 class="card-title">
+          <h4 class="card-title">
             {{ world.title }} {% if world.badge %}
             <span class="badge theme-{{ world.badge.color }}"
               >{{ world.badge.label }}</span
@@ -97,7 +97,7 @@ masonry: true
               style="width: 24px; height: 24px; vertical-align: top"
             />
             {% endif %}
-          </h5>
+          </h4>
           <p class="card-text align-middle">{{ world.description }}</p>
           <div class="d-flex flex-wrap gap-2">
             {% for button in world.buttons %}

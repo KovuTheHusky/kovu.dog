@@ -167,7 +167,7 @@ masonry: true
         />
         {% endif %}
         <div class="card-body">
-          <h5 class="card-title d-flex justify-content-between">
+          <h4 class="card-title d-flex justify-content-between">
             <span>
               {{ project.name }} {% if project.status %}
               <span class="badge repo-status-{{ project.status | downcase }}"
@@ -183,7 +183,7 @@ masonry: true
               style="width: 24px; height: 24px; vertical-align: top"
             />
             {% endif %}
-          </h5>
+          </h4>
           <p class="card-text">{{ project.description }}</p>
           <div class="d-flex justify-content-between align-items-center">
             <div class="d-flex gap-2">
