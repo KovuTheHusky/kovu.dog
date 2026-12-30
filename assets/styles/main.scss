@@ -21,21 +21,6 @@
   $theme-fgs: (
     "body": #fff,
   ),
-  $form-control-tokens: (
-    --control-bg: #000,
-    --control-disabled-bg: #343a40,
-    --control-border-color: #6c757d,
-    --control-placeholder-color: #ced4da,
-  ),
-  $input-group-addon-tokens: (
-    --input-group-addon-bg: #343a40,
-  ),
-  $dialog-tokens: (
-    --dialog-bg: #343a40,
-    --dialog-border-color: #808080,
-    --dialog-header-border-color: #808080,
-    --dialog-footer-border-color: #808080,
-  ),
   $progress-tokens: (
     --progress-bar-color: var(--primary-contrast),
   )

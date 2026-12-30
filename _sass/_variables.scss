@@ -60,16 +60,6 @@
     max-width: 1140px !important;
   }
 
-  .card,
-  .list-group-item {
-    background-color: #343a40 !important;
-    border-color: #808080 !important;
-  }
-
-  .list-group-flush {
-    border-top: 1px solid #808080 !important;
-  }
-
   #playercount {
     border-bottom: none !important;
   }
@@ -422,8 +412,7 @@
     }
 
     .col-right {
-      padding-left: 0 !important;
-      border-left: 1px solid #808080;
+      border-left: var(--border-width) solid var(--border-color);
     }
   }
 }
