@@ -7,11 +7,23 @@ masonry: true
 ---
 
 <div class="container">
-  <div class="card mb-14">
+  <div class="card mb-14 overflow-hidden">
     <div class="card-body">
+      <div
+        id="overlay"
+        class="position-absolute top-0 start-0 w-100 h-100 d-flex justify-content-center align-items-center bg-black bg-opacity-50 z-2"
+      >
+        <div
+          class="spinner-border fg-primary"
+          role="status"
+          style="--spinner-width: 3rem; --spinner-height: 3rem"
+        >
+          <span class="visually-hidden">Loading&mldr;</span>
+        </div>
+      </div>
       <h5 class="card-title">
         Survival
-        <span id="status" class="badge theme-danger">Offline</span>
+        <span id="status" class="badge invisible">Loading&mldr;</span>
       </h5>
       <p class="card-text align-middle">
         A world started in version 1.4.5.6. No world download is available at
@@ -22,7 +34,7 @@ masonry: true
       <div class="sm:col-6">
         <ul id="live" class="list-group list-group-flush">
           <li class="list-group-item d-flex justify-content-between">
-            Version<span id="version">Offline</span>
+            Version<span id="version"></span>
           </li>
         </ul>
       </div>
@@ -32,7 +44,7 @@ masonry: true
             id="playercount"
             class="list-group-item d-flex justify-content-between"
           >
-            Players<span id="players">Offline</span>
+            Players<span id="players"></span>
           </li>
         </ul>
       </div>
@@ -226,10 +238,13 @@ masonry: true
 
   function refresh() {
     $.getJSON("https://api.{{ site.hostname }}/terraria.json", function (data) {
-      $("#status").text("Online");
+      $("#overlay").hide();
+      $("#status")
+        .text("Online")
+        .removeClass("invisible")
+        .addClass("theme-success")
+        .removeClass("theme-danger");
       $(".remote").removeClass("disabled");
-      $("#status").addClass("theme-success");
-      $("#status").removeClass("theme-danger");
       $("#version").text(data["serverversion"].substring(1));
       $("#players").text(data["playercount"] + " / " + data["maxplayers"]);
       var playernames = [];
@@ -257,10 +272,13 @@ masonry: true
       }
       players = playernames;
     }).fail(function () {
-      $("#status").text("Offline");
+      $("#overlay").hide();
+      $("#status")
+        .text("Offline")
+        .removeClass("invisible")
+        .addClass("theme-danger")
+        .removeClass("theme-success");
       $(".remote").addClass("disabled");
-      $("#status").addClass("theme-danger");
-      $("#status").removeClass("theme-success");
       $("#version").text("Offline");
       $("#players").text("Offline");
       $(".player-").remove();

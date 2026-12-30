@@ -6,11 +6,23 @@ permalink: /counter-strike
 ---
 
 <div class="container">
-  <div class="card">
+  <div class="card overflow-hidden">
     <div class="card-body">
+      <div
+        id="overlay"
+        class="position-absolute top-0 start-0 w-100 h-100 d-flex justify-content-center align-items-center bg-black bg-opacity-50 z-2"
+      >
+        <div
+          class="spinner-border fg-primary"
+          role="status"
+          style="--spinner-width: 3rem; --spinner-height: 3rem"
+        >
+          <span class="visually-hidden">Loading&mldr;</span>
+        </div>
+      </div>
       <h5 class="card-title">
         10man
-        <span id="status" class="badge theme-danger">Offline</span>
+        <span id="status" class="badge invisible">Loading&mldr;</span>
       </h5>
       <p class="card-text align-middle">
         A server that runs MatchZy for playing 10man scrimmage matches.
@@ -20,12 +32,12 @@ permalink: /counter-strike
       <div class="sm:col-6">
         <ul id="live" class="list-group list-group-flush">
           <li class="list-group-item d-flex justify-content-between">
-            Version<span id="version">Offline</span>
+            Version<span id="version"></span>
           </li>
           <li
             class="list-group-item d-flex justify-content-between border-bottom-0"
           >
-            Map<span id="map">Offline</span>
+            Map<span id="map"></span>
           </li>
           <li
             id="map-image-container"
@@ -47,7 +59,7 @@ permalink: /counter-strike
             id="playercount"
             class="list-group-item d-flex justify-content-between"
           >
-            Players<span id="players">Offline</span>
+            Players<span id="players"></span>
           </li>
         </ul>
       </div>
@@ -78,10 +90,13 @@ permalink: /counter-strike
     $.getJSON(
       "https://api.{{ site.hostname }}/counter-strike.json",
       function (data) {
-        $("#status").text("Online");
+        $("#overlay").hide();
+        $("#status")
+          .text("Online")
+          .removeClass("invisible")
+          .addClass("theme-success")
+          .removeClass("theme-danger");
         $(".remote").removeClass("disabled");
-        $("#status").addClass("theme-success");
-        $("#status").removeClass("theme-danger");
         $("#version").text(data["Info"]["Version"]);
         $("#map").text(data["Info"]["MapName"]);
         $("#map-image").attr("src", data["Info"]["MapImage"]);
@@ -116,10 +131,13 @@ permalink: /counter-strike
         players = playernames;
       },
     ).fail(function () {
-      $("#status").text("Offline");
+      $("#overlay").hide();
+      $("#status")
+        .text("Offline")
+        .removeClass("invisible")
+        .addClass("theme-danger")
+        .removeClass("theme-success");
       $(".remote").addClass("disabled");
-      $("#status").addClass("theme-danger");
-      $("#status").removeClass("theme-success");
       $("#version").text("Offline");
       $("#map").text("Offline");
       $("#map-image-container").hide();
